@@ -19,9 +19,9 @@ const publicDir = path.join(root, "public");
 const font = (file) => fs.readFileSync(path.join(fontsDir, file));
 
 const fonts = [
-	{ data: font("newsreader-regular.ttf"), name: "Newsreader", style: "normal", weight: 400 },
-	{ data: font("newsreader-semibold.ttf"), name: "Newsreader", style: "normal", weight: 600 },
-	{ data: font("newsreader-italic.ttf"), name: "Newsreader", style: "italic", weight: 400 },
+	{ data: font("montserrat-regular.woff"), name: "Montserrat", style: "normal", weight: 400 },
+	{ data: font("montserrat-semibold.woff"), name: "Montserrat", style: "normal", weight: 600 },
+	{ data: font("montserrat-italic.woff"), name: "Montserrat", style: "italic", weight: 400 },
 	{ data: font("jetbrainsmono-regular.ttf"), name: "JetBrains Mono", style: "normal", weight: 400 },
 ];
 
@@ -86,22 +86,22 @@ const CARDS = [
 const titleSize = (t) => (t.length > 28 ? 64 : t.length > 18 ? 76 : 88);
 
 const markup = (c) =>
-	html(`<div tw="flex flex-col w-full h-full px-20 py-16" style="background-color: #1a1715; font-family: Newsreader;">
-		<p tw="text-2xl mb-8 tracking-widest uppercase" style="font-family: JetBrains Mono; color: #c89761;">
+	html(`<div tw="flex flex-col w-full h-full px-20 py-16" style="background-color: #151612; font-family: Montserrat;">
+		<p tw="text-2xl mb-8 tracking-widest uppercase" style="font-family: JetBrains Mono; color: #BFFA37;">
 			${c.eyebrow}
 		</p>
-		<h1 tw="leading-tight mb-8" style="font-size: ${titleSize(c.title)}px; color: #fbf6ec; font-weight: 600;">
+		<h1 tw="leading-tight mb-8" style="font-size: ${titleSize(c.title)}px; color: #E0E0E0; font-weight: 600;">
 			${c.title}
 		</h1>
-		<p tw="text-3xl leading-snug" style="color: #a89c8a; max-width: 900px;">
+		<p tw="text-3xl leading-snug" style="color: #82837E; max-width: 900px;">
 			${c.subtitle}
 		</p>
 		<div tw="flex flex-1"></div>
 		<div tw="flex justify-between items-end w-full">
-			<p tw="text-xl tracking-wide" style="font-family: JetBrains Mono; color: #6b5e4f;">
+			<p tw="text-xl tracking-wide" style="font-family: JetBrains Mono; color: #5e6f3d;">
 				Sebastien Albert
 			</p>
-			<p tw="text-lg tracking-wide" style="font-family: JetBrains Mono; color: #6b5e4f;">
+			<p tw="text-lg tracking-wide" style="font-family: JetBrains Mono; color: #5e6f3d;">
 				${HOST}
 			</p>
 		</div>
