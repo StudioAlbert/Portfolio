@@ -30,8 +30,8 @@ export default {
 				textMuted: "hsl(var(--theme-text-muted) / <alpha-value>)",
 			},
 			fontFamily: {
-				sans: ["Montserrat Variable", ...fontFamily.sans],
-				serif: ["Montserrat Variable", ...fontFamily.sans],
+				sans: ["Source Sans 3 Variable", ...fontFamily.sans],
+				serif: [...fontFamily.serif],
 			},
 			transitionProperty: {
 				height: "height",
