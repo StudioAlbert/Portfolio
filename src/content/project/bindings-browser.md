@@ -135,14 +135,3 @@ le Play, et chaque champ, pastille et barre du panneau suit.
 Le dépôt produit à chaque tag un paquet UPM en artefact de CI, attaché à la release. On télécharge
 le `.tgz`, puis `Window ▸ Package Manager ▸ + ▸ Install package from tarball`. L'assembly est
 Editor-only et non auto-référencée : rien ne part dans les builds.
-
-## Notes techniques
-
-- Le scan lit le **texte** des UXML, pas les assets importés : un binding est trouvé même si le
-  document ne compile pas.
-- Les groupes de convertisseurs sont cherchés parmi ceux réellement enregistrés dans l'éditeur,
-  pas parmi ceux écrits dans le code.
-- Les colonnes sont cliquables : document et élément ouvrent UI Builder, la propriété source et le
-  convertisseur ouvrent l'IDE sur la déclaration.
-- Outil écrit en pilotant l'éditeur Unity depuis la CLI : évaluation de C# contre le domaine
-  vivant, entrée en Play mode, relecture des styles résolus et du texte des labels.
