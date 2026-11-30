@@ -47,8 +47,8 @@ avant qu'on appuie sur Play.
 
 <style>
   .verdicts {
-    --v-functional: #2f7a4f;
-    --v-warning: #9a6612;
+    --v-functional: #2e784e;
+    --v-warning: #916011;
     --v-unverified: hsl(var(--theme-text-muted));
     --v-broken: #b0392c;
     display: grid;
