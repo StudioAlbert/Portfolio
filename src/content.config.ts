@@ -48,6 +48,9 @@ const project = defineCollection({
 		z.object({
 			title: z.string().max(120),
 			description: z.string().min(10).max(200),
+			// Accroche affichee sous le titre, avant la description. Les retours a la ligne
+			// sont conserves. Optionnelle : sans elle, le titre est suivi de la description.
+			hook: z.string().max(300).optional(),
 			// Carte social (Open Graph). Chemin vers une image dans /public
 			// (ex. "/og/mon-projet.png" ou un screenshot du jeu). Sinon : fallback social-card.png.
 			ogImage: z.string().optional(),
@@ -101,6 +104,8 @@ const project = defineCollection({
 			// Par défaut on retombe sur demoUrl.
 			demoFallbackUrl: z.string().optional(),
 			repoUrl: z.string().url().optional(),
+			// Lien documentation affiche en carte a cote du depot (ex. page "Technical overview").
+			docsUrl: z.string().url().optional(),
 			featured: z.boolean().default(false),
 			draft: z.boolean().default(false),
 		}),

@@ -17,6 +17,13 @@ const t = useTranslations(lang);
 const { Content } = await render(entry);
 const data = entry.data;
 
+// Carte dépôt : "owner/name" extrait de l'URL GitHub, sinon l'hôte (GitLab, Codeberg…).
+const repoLabel = data.repoUrl
+	? new URL(data.repoUrl).hostname === "github.com"
+		? new URL(data.repoUrl).pathname.replace(/^\/|\.git$|\/$/g, "")
+		: new URL(data.repoUrl).hostname
+	: undefined;
+
 // Lien de secours sous la démo — opt-in : ne s'affiche que si `demoFallbackUrl` est explicitement défini.
 const demoFallbackHref = data.demoFallbackUrl;
 const isItch = demoFallbackHref?.includes("itch.io");
@@ -30,13 +37,25 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 	<article class="project">
 		<header>
 			<h1>{data.title}</h1>
+			{data.hook && <p class="hook">{data.hook}</p>}
 			<p class="desc">{data.description}</p>
 			{data.stack.length > 0 && (
 				<p class="stack">{data.stack.join(" · ")}</p>
 			)}
-			{(data.repoUrl || data.demoUrl) && (
+			{(data.repoUrl || data.docsUrl || data.demoUrl) && (
 				<p class="links">
-					{data.repoUrl && <a href={data.repoUrl} rel="noreferrer" target="_blank">Repo</a>}
+					{data.repoUrl && (
+						<a class="repo-card" href={data.repoUrl} rel="noreferrer" target="_blank">
+							<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+							<span class="repo-card__name">{repoLabel}</span>
+						</a>
+					)}
+					{data.docsUrl && (
+						<a class="repo-card" href={data.docsUrl} rel="noreferrer" target="_blank">
+							<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+							<span class="repo-card__name">Technical overview</span>
+						</a>
+					)}
 					{data.demoUrl && (
 						<a href={data.demoUrl} rel="noreferrer" target="_blank">{t("project.demo")}</a>
 					)}
@@ -82,9 +101,33 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 	.project > header,
 	.project > .body { max-width: var(--reading-width); }
 	.project h1 { font-family: var(--font-display); font-size: 34px; font-weight: 600; line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 10px; }
+	.hook {
+		font-family: var(--font-body);
+		font-size: 18px;
+		font-style: italic;
+		line-height: 1.7;
+		white-space: pre-line;
+		color: hsl(var(--theme-text-muted));
+		margin: 0 0 14px;
+	}
 	.desc { font-family: var(--font-body); font-size: 17.5px; line-height: 1.7; margin: 0 0 12px; }
 	.stack { font-size: 14px; opacity: 0.75; margin: 0 0 8px; }
-	.links { display: flex; gap: 16px; margin: 0 0 28px; }
+	.links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0 0 28px; }
+	.repo-card {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 7px 12px;
+		border: 1px solid var(--hairline);
+		border-radius: 6px;
+		background: var(--paper);
+		font-family: var(--font-mono);
+		font-size: 13px;
+		text-decoration: none;
+	}
+	.repo-card:hover { border-color: hsl(var(--theme-accent)); }
+	.repo-card svg { width: 16px; height: 16px; fill: currentColor; flex: none; }
+	.repo-card__name { overflow-wrap: anywhere; }
 	.demo {
 		position: relative;
 		width: 100%;
