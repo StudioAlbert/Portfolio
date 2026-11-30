@@ -1,7 +1,7 @@
 import JetBrainsMono from "@/assets/fonts/jetbrainsmono-regular.ttf";
-import NewsreaderItalic from "@/assets/fonts/newsreader-italic.ttf";
-import NewsreaderRegular from "@/assets/fonts/newsreader-regular.ttf";
-import NewsreaderSemiBold from "@/assets/fonts/newsreader-semibold.ttf";
+import MontserratItalic from "@/assets/fonts/montserrat-italic.woff";
+import MontserratRegular from "@/assets/fonts/montserrat-regular.woff";
+import MontserratSemiBold from "@/assets/fonts/montserrat-semibold.woff";
 import { getAllPosts } from "@/data/post";
 import { siteConfig } from "@/site-config";
 import { formatBylineDate, formatEyebrowDate } from "@/utils/date";
@@ -13,9 +13,9 @@ import { html } from "satori-html";
 
 const ogOptions: SatoriOptions = {
 	fonts: [
-		{ data: Buffer.from(NewsreaderRegular), name: "Newsreader", style: "normal", weight: 400 },
-		{ data: Buffer.from(NewsreaderSemiBold), name: "Newsreader", style: "normal", weight: 600 },
-		{ data: Buffer.from(NewsreaderItalic), name: "Newsreader", style: "italic", weight: 400 },
+		{ data: Buffer.from(MontserratRegular), name: "Montserrat", style: "normal", weight: 400 },
+		{ data: Buffer.from(MontserratSemiBold), name: "Montserrat", style: "normal", weight: 600 },
+		{ data: Buffer.from(MontserratItalic), name: "Montserrat", style: "italic", weight: 400 },
 		{ data: Buffer.from(JetBrainsMono), name: "JetBrains Mono", style: "normal", weight: 400 },
 	],
 	height: 630,
@@ -38,22 +38,22 @@ const markup = (props: {
 	tagsLine: string;
 	host: string;
 }) =>
-	html`<div tw="flex flex-col w-full h-full px-20 py-16" style="background-color: #1a1715; font-family: Newsreader;">
-		<p tw="text-2xl mb-10 tracking-widest uppercase" style="font-family: JetBrains Mono; color: #c89761;">
+	html`<div tw="flex flex-col w-full h-full px-20 py-16" style="background-color: #151612; font-family: Montserrat;">
+		<p tw="text-2xl mb-10 tracking-widest uppercase" style="font-family: JetBrains Mono; color: #BFFA37;">
 			${props.eyebrow}
 		</p>
-		<h1 tw="${titleClass(props.title)}" style="color: #fbf6ec; font-weight: 600;">
+		<h1 tw="${titleClass(props.title)}" style="color: #E0E0E0; font-weight: 600;">
 			${props.title}
 		</h1>
-		<p tw="text-2xl mb-4" style="font-family: JetBrains Mono; color: #a89c8a;">
+		<p tw="text-2xl mb-4" style="font-family: JetBrains Mono; color: #82837E;">
 			${props.byline}
 		</p>
-		<p tw="text-xl tracking-wider uppercase" style="font-family: JetBrains Mono; color: #c89761;">
+		<p tw="text-xl tracking-wider uppercase" style="font-family: JetBrains Mono; color: #BFFA37;">
 			${props.tagsLine}
 		</p>
 		<div tw="flex flex-1"></div>
 		<div tw="flex justify-end w-full">
-			<p tw="text-lg tracking-wide" style="font-family: JetBrains Mono; color: #6b5e4f;">
+			<p tw="text-lg tracking-wide" style="font-family: JetBrains Mono; color: #5e6f3d;">
 				${props.host}
 			</p>
 		</div>

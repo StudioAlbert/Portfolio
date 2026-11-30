@@ -47,8 +47,8 @@ avant qu'on appuie sur Play.
 
 <style>
   .verdicts {
-    --v-functional: #2f7a4f;
-    --v-warning: #9a6612;
+    --v-functional: #2e784e;
+    --v-warning: #916011;
     --v-unverified: hsl(var(--theme-text-muted));
     --v-broken: #b0392c;
     display: grid;
@@ -95,23 +95,7 @@ avant qu'on appuie sur Play.
   }
 </style>
 
-## Ce qui est vérifié
-
-Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties : champs publics ou
-`[SerializeField]`, propriétés portant `[CreateProperty]`, moins `[DontCreateProperty]`. Une faute
-de frappe donne un « did you mean » construit sur la vraie liste des membres.
-
-Les conversions sont vérifiées elles aussi, dans la mesure du possible : un groupe de
-convertisseurs qui n'existe nulle part rend la ligne *Broken*, un groupe construit dans le code
-mais jamais passé à `ConverterGroups.RegisterConverterGroup` la rend *Warning* — il sera ignoré en
-silence à l'exécution. Ce que l'outil ne fait pas, c'est inspecter le contenu d'un groupe : quels
-types il convertit réellement n'est pas vérifié.
-
-Les templates sont suivis à travers `<ui:Instance>`, donc les bindings d'un template sont validés
-contre la source que son hôte fournit — et restent rapportés une seule fois, sous le document le
-plus profond.
-
-## Prouvé contre une fixture
+## Demo scene
 
 Le dépôt embarque une scène de démo construite pour que les quatre verdicts coexistent :
 **13 functional, 2 warnings, 2 unverified, 4 broken**, 21 bindings. **C'est un test de régression
@@ -126,19 +110,23 @@ le Play, et chaque champ, pastille et barre du panneau suit.
 
 ![Édition de la source dans l'Inspector pendant que le panneau suit](/projects/bindings-browser/demo-scene.gif)
 
+## Ce qui est vérifié
+
+Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties :
+
+- les champs publics ou `[SerializeField]` ;
+- les propriétés portant `[CreateProperty]` ;
+- moins tout ce que marque `[DontCreateProperty]`.
+
+Les conversions automatiques (les `ConverterGroups` d'UI Toolkit) sont largement utilisées et
+font l'objet de vérifications et d'avertissements spécifiques.
+
+Les templates sont suivis à travers `<ui:Instance>`, donc les bindings d'un template sont validés
+contre la source que son hôte fournit — et restent rapportés une seule fois, sous le document le
+plus profond.
+
 ## Installation
 
 Le dépôt produit à chaque tag un paquet UPM en artefact de CI, attaché à la release. On télécharge
 le `.tgz`, puis `Window ▸ Package Manager ▸ + ▸ Install package from tarball`. L'assembly est
 Editor-only et non auto-référencée : rien ne part dans les builds.
-
-## Notes techniques
-
-- Le scan lit le **texte** des UXML, pas les assets importés : un binding est trouvé même si le
-  document ne compile pas.
-- Les groupes de convertisseurs sont cherchés parmi ceux réellement enregistrés dans l'éditeur,
-  pas parmi ceux écrits dans le code.
-- Les colonnes sont cliquables : document et élément ouvrent UI Builder, la propriété source et le
-  convertisseur ouvrent l'IDE sur la déclaration.
-- Outil écrit en pilotant l'éditeur Unity depuis la CLI : évaluation de C# contre le domaine
-  vivant, entrée en Play mode, relecture des styles résolus et du texte des labels.

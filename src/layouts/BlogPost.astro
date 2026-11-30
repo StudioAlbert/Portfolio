@@ -231,13 +231,13 @@ const giscusThemes = import.meta.env.PROD
 		display: inline-block;
 		font-family: var(--font-mono);
 		font-size: 11.5px;
-		color: #c14a2b;
+		color: hsl(var(--theme-accent));
 		margin-bottom: 12px;
 		letter-spacing: 0.08em;
 	}
 
 	.post-title {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-weight: 500;
 		font-size: clamp(28px, 5.5vw, 46px);
 		letter-spacing: -0.022em;
@@ -254,7 +254,7 @@ const giscusThemes = import.meta.env.PROD
 	}
 
 	.byline {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-style: italic;
 		font-size: 16.5px;
 		color: hsl(var(--theme-text-muted));
@@ -341,7 +341,7 @@ const giscusThemes = import.meta.env.PROD
 	.pager-link.next .pager-eyebrow::after { content: " →"; }
 	.pager-title {
 		display: block;
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-size: 17.5px;
 		line-height: 1.3;
 		font-weight: 500;
@@ -439,7 +439,7 @@ const giscusThemes = import.meta.env.PROD
 
 <style is:global>
 	.post-article {
-		font-family: var(--font-serif);
+		font-family: var(--font-body);
 		color: hsl(var(--theme-text));
 	}
 
@@ -453,7 +453,7 @@ const giscusThemes = import.meta.env.PROD
 		overflow-wrap: anywhere;
 	}
 	.post-article > p:first-of-type::first-letter {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-style: italic;
 		font-weight: 500;
 		color: hsl(var(--theme-accent));
@@ -474,7 +474,7 @@ const giscusThemes = import.meta.env.PROD
 	}
 
 	.post-article h2 {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-weight: 500;
 		font-size: 27px;
 		line-height: 1.22;
@@ -485,7 +485,7 @@ const giscusThemes = import.meta.env.PROD
 		overflow-wrap: anywhere;
 	}
 	.post-article h3 {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-weight: 500;
 		font-style: italic;
 		font-size: 20px;
@@ -497,7 +497,7 @@ const giscusThemes = import.meta.env.PROD
 		overflow-wrap: anywhere;
 	}
 	.post-article h4 {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-weight: 500;
 		font-size: 17.5px;
 		line-height: 1.35;
@@ -721,7 +721,7 @@ const giscusThemes = import.meta.env.PROD
 		width: 100%;
 	}
 	.post-article figcaption {
-		font-family: var(--font-serif);
+		font-family: var(--font-body);
 		font-style: italic;
 		font-size: 14.5px;
 		color: hsl(var(--theme-text) / 0.72);
@@ -744,7 +744,7 @@ const giscusThemes = import.meta.env.PROD
 		border-collapse: collapse;
 		margin: 28px 0;
 		font-size: 15.5px;
-		font-family: var(--font-sans);
+		font-family: var(--font-body);
 	}
 	.post-article th,
 	.post-article td {

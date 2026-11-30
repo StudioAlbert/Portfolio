@@ -1,7 +1,8 @@
 /* `@import` must precede all other rules. */
-@import "@fontsource-variable/newsreader/wght.css";
-@import "@fontsource-variable/newsreader/wght-italic.css";
-@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/montserrat/wght.css";
+@import "@fontsource-variable/montserrat/wght-italic.css";
+@import "@fontsource-variable/source-sans-3/wght.css";
+@import "@fontsource-variable/source-sans-3/wght-italic.css";
 @import "@fontsource-variable/jetbrains-mono/wght.css";
 @import "katex/dist/katex.min.css";
 
@@ -20,12 +21,21 @@
 	}
 }
 
+/*
+ * Palette: STABILO BOSS by ycc2106 (2010) — colourlovers.com/palette/1200388/STABILO-BOSS
+ * silver-fence #82837E · bionic-worker #94B053 · blimey #BDEB07 · stabilo-boss #BFFA37 · average-joe #E0E0E0
+ * Licence CC-BY-NC-SA 3.0. The palette has no dark tone, so ink, surfaces and
+ * hairlines are derived in its hue family (~75deg); the neons are used as
+ * highlighter washes rather than text, which is what they are legible as.
+ */
+
 /* `--theme-*` are hsl-channel for Tailwind alpha utilities; `--paper`/`--hairline`/`--faint`/`--accent-soft` are direct colors. */
 
 @layer base {
 	:root {
-		--font-serif: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
-		--font-sans: "Inter Variable", -apple-system, system-ui, sans-serif;
+		/* Montserrat is a display face: titles only. Body copy and UI chrome use Source Sans 3. */
+		--font-display: "Montserrat Variable", -apple-system, system-ui, sans-serif;
+		--font-body: "Source Sans 3 Variable", -apple-system, system-ui, sans-serif;
 		--font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, monospace;
 
 		/* Layout tokens — shared across home, posts archive, and article pages */
@@ -38,37 +48,37 @@
 	:root[data-theme="light"] {
 		color-scheme: light;
 		/* hsl-channel format — see tailwind.config.ts color mapping */
-		--theme-bg: 37deg 47% 93%;            /* #f6f1e6 */
-		--theme-text: 28deg 16% 13%;          /* #25201b */
-		--theme-text-muted: 25deg 14% 26%;    /* #4a4239 */
-		--theme-accent: 17deg 60% 34%;        /* #8a4423 */
-		--theme-accent-2: 28deg 16% 13%;      /* same as ink */
-		--theme-link: 17deg 60% 34%;          /* same as accent */
-		--theme-quote: 17deg 60% 34%;         /* same as accent */
+		--theme-bg: 0deg 0% 88%;              /* #E0E0E0 average-joe */
+		--theme-text: 75deg 9% 12%;           /* #1f2219 — derived ink (palette has no dark) */
+		--theme-text-muted: 75deg 6% 29%;     /* #464b42 — derived */
+		--theme-accent: 78deg 48% 26%;        /* #4f6222 — bionic-worker deepened to 5:1 */
+		--theme-accent-2: 75deg 9% 12%;       /* same as ink */
+		--theme-link: 78deg 48% 26%;          /* same as accent */
+		--theme-quote: 78deg 48% 26%;         /* same as accent */
 
 		/* Concrete-color palette tokens (see file header for rationale) */
-		--paper: #fbf6ec;
-		--hairline: #d9cfb9;
-		--faint: #b8ad9b;
-		--accent-soft: rgba(138, 68, 35, 0.1);
-		--accent-soft-strong: rgba(138, 68, 35, 0.18);
+		--paper: #ededeb;
+		--hairline: #c2c4bd;
+		--faint: #a0a29b;                     /* #82837E silver-fence, lightened */
+		--accent-soft: rgba(189, 235, 7, 0.18);          /* #BDEB07 blimey wash */
+		--accent-soft-strong: rgba(191, 250, 55, 0.55);  /* #BFFA37 highlighter stroke */
 	}
 
 	:root[data-theme="dark"] {
 		color-scheme: dark;
-		--theme-bg: 20deg 9% 7%;              /* #131110 */
-		--theme-text: 42deg 35% 92%;          /* #f4f0e3 */
-		--theme-text-muted: 36deg 18% 73%;    /* #c8c1ae */
-		--theme-accent: 30deg 49% 59%;        /* #c89761 */
-		--theme-accent-2: 42deg 35% 92%;      /* same as ink */
-		--theme-link: 30deg 49% 59%;          /* same as accent */
-		--theme-quote: 30deg 49% 59%;         /* same as accent */
+		--theme-bg: 75deg 10% 8%;             /* #151612 — derived */
+		--theme-text: 0deg 0% 88%;            /* #E0E0E0 average-joe */
+		--theme-text-muted: 72deg 3% 53%;     /* #878881 — silver-fence eclairci : brut il tombe a 4,4:1 sur --paper */
+		--theme-accent: 78deg 95% 60%;        /* #BFFA37 stabilo-boss */
+		--theme-accent-2: 0deg 0% 88%;        /* same as ink */
+		--theme-link: 78deg 95% 60%;          /* same as accent */
+		--theme-quote: 78deg 95% 60%;         /* same as accent */
 
-		--paper: #1a1715;
-		--hairline: #2a2622;
-		--faint: #4f4a42;
-		--accent-soft: rgba(200, 151, 97, 0.12);
-		--accent-soft-strong: rgba(200, 151, 97, 0.22);
+		--paper: #1c1e17;
+		--hairline: #2b2e24;
+		--faint: #5e6f3d;                     /* #94B053 bionic-worker, darkened */
+		--accent-soft: rgba(189, 235, 7, 0.12);          /* #BDEB07 blimey wash */
+		--accent-soft-strong: rgba(191, 250, 55, 0.24);  /* #BFFA37 stabilo-boss */
 	}
 }
 
@@ -110,7 +120,7 @@
 }
 
 .section-label {
-	font-family: var(--font-sans);
+	font-family: var(--font-body);
 	font-size: 11.5px;
 	font-weight: 500;
 	letter-spacing: 0.14em;
@@ -186,7 +196,7 @@
 	padding-bottom: 38px;
 }
 .timeline .post-title {
-	font-family: var(--font-serif);
+	font-family: var(--font-display);
 	font-weight: 500;
 	font-size: 18.5px;
 	color: hsl(var(--theme-text));
@@ -290,7 +300,7 @@ ul.work-list .head {
 	margin-bottom: 6px;
 }
 ul.work-list .name {
-	font-family: var(--font-serif);
+	font-family: var(--font-display);
 	font-size: 21px;
 	font-weight: 600;
 	letter-spacing: -0.012em;

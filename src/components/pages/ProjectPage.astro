@@ -100,9 +100,9 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 	/* Texte lisible (largeur de lecture) ; seule la démo occupe toute la largeur */
 	.project > header,
 	.project > .body { max-width: var(--reading-width); }
-	.project h1 { font-family: var(--font-serif); font-size: 34px; font-weight: 600; line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 10px; }
+	.project h1 { font-family: var(--font-display); font-size: 34px; font-weight: 600; line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 10px; }
 	.hook {
-		font-family: var(--font-serif);
+		font-family: var(--font-body);
 		font-size: 18px;
 		font-style: italic;
 		line-height: 1.7;
@@ -110,7 +110,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 		color: hsl(var(--theme-text-muted));
 		margin: 0 0 14px;
 	}
-	.desc { font-family: var(--font-serif); font-size: 17.5px; line-height: 1.7; margin: 0 0 12px; }
+	.desc { font-family: var(--font-body); font-size: 17.5px; line-height: 1.7; margin: 0 0 12px; }
 	.stack { font-size: 14px; opacity: 0.75; margin: 0 0 8px; }
 	.links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0 0 28px; }
 	.repo-card {
@@ -147,7 +147,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 	.body :global(img) { max-width: 100%; height: auto; border-radius: 4px; }
 	/* Sous-titres de section (## …) — plus grands que le corps de texte */
 	.body :global(h2) {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-size: 24px;
 		font-weight: 600;
 		line-height: 1.3;
@@ -155,7 +155,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 		margin: 40px 0 14px;
 	}
 	.body :global(h3) {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
 		font-size: 20px;
 		font-weight: 600;
 		line-height: 1.35;
