@@ -115,7 +115,7 @@ Les templates sont suivis à travers `<ui:Instance>`, donc les bindings d'un tem
 contre la source que son hôte fournit — et restent rapportés une seule fois, sous le document le
 plus profond.
 
-## Prouvé contre une fixture
+## Demo scene
 
 Le dépôt embarque une scène de démo construite pour que les quatre verdicts coexistent :
 **13 functional, 2 warnings, 2 unverified, 4 broken**, 21 bindings. **C'est un test de régression

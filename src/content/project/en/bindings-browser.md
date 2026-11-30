@@ -113,7 +113,7 @@ not checked.
 Templates are followed through `<ui:Instance>`, so a template's bindings are validated against
 the source its host provides — and are still reported once, under the deepest document.
 
-## Proved against a fixture
+## Demo scene
 
 The repository ships a demo scene built so that all four verdicts coexist: **13 functional,
 2 warnings, 2 unverified, 4 broken**, 21 bindings. **It is a regression test you read with your
