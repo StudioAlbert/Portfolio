@@ -97,9 +97,13 @@ avant qu'on appuie sur Play.
 
 ## Ce qui est vérifié
 
-Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties : champs publics ou
-`[SerializeField]`, propriétés portant `[CreateProperty]`, moins `[DontCreateProperty]`. Une faute
-de frappe donne un « did you mean » construit sur la vraie liste des membres.
+Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties :
+
+- les champs publics ou `[SerializeField]` ;
+- les propriétés portant `[CreateProperty]` ;
+- moins tout ce que marque `[DontCreateProperty]`.
+
+Une faute de frappe donne un « did you mean » construit sur la vraie liste des membres.
 
 Les conversions sont vérifiées elles aussi, dans la mesure du possible : un groupe de
 convertisseurs qui n'existe nulle part rend la ligne *Broken*, un groupe construit dans le code
