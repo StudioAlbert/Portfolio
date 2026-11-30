@@ -68,7 +68,7 @@
 		color-scheme: dark;
 		--theme-bg: 75deg 10% 8%;             /* #151612 — derived */
 		--theme-text: 0deg 0% 88%;            /* #E0E0E0 average-joe */
-		--theme-text-muted: 72deg 2% 50%;     /* #82837E silver-fence */
+		--theme-text-muted: 72deg 3% 53%;     /* #878881 — silver-fence eclairci : brut il tombe a 4,4:1 sur --paper */
 		--theme-accent: 78deg 95% 60%;        /* #BFFA37 stabilo-boss */
 		--theme-accent-2: 0deg 0% 88%;        /* same as ink */
 		--theme-link: 78deg 95% 60%;          /* same as accent */
