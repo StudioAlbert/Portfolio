@@ -95,26 +95,6 @@ avant qu'on appuie sur Play.
   }
 </style>
 
-## Ce qui est vérifié
-
-Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties :
-
-- les champs publics ou `[SerializeField]` ;
-- les propriétés portant `[CreateProperty]` ;
-- moins tout ce que marque `[DontCreateProperty]`.
-
-Une faute de frappe donne un « did you mean » construit sur la vraie liste des membres.
-
-Les conversions sont vérifiées elles aussi, dans la mesure du possible : un groupe de
-convertisseurs qui n'existe nulle part rend la ligne *Broken*, un groupe construit dans le code
-mais jamais passé à `ConverterGroups.RegisterConverterGroup` la rend *Warning* — il sera ignoré en
-silence à l'exécution. Ce que l'outil ne fait pas, c'est inspecter le contenu d'un groupe : quels
-types il convertit réellement n'est pas vérifié.
-
-Les templates sont suivis à travers `<ui:Instance>`, donc les bindings d'un template sont validés
-contre la source que son hôte fournit — et restent rapportés une seule fois, sous le document le
-plus profond.
-
 ## Demo scene
 
 Le dépôt embarque une scène de démo construite pour que les quatre verdicts coexistent :
@@ -129,6 +109,21 @@ La scène sert aussi à voir les bindings travailler : on édite la source dans 
 le Play, et chaque champ, pastille et barre du panneau suit.
 
 ![Édition de la source dans l'Inspector pendant que le panneau suit](/projects/bindings-browser/demo-scene.gif)
+
+## Ce qui est vérifié
+
+Le chemin est parcouru morceau par morceau selon les règles d'Unity.Properties :
+
+- les champs publics ou `[SerializeField]` ;
+- les propriétés portant `[CreateProperty]` ;
+- moins tout ce que marque `[DontCreateProperty]`.
+
+Les conversions automatiques (les `ConverterGroups` d'UI Toolkit) sont largement utilisées et
+font l'objet de vérifications et d'avertissements spécifiques.
+
+Les templates sont suivis à travers `<ui:Instance>`, donc les bindings d'un template sont validés
+contre la source que son hôte fournit — et restent rapportés une seule fois, sous le document le
+plus profond.
 
 ## Installation
 

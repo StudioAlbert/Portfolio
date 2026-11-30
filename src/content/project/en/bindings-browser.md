@@ -94,25 +94,6 @@ resolves every binding against the real types, and returns a verdict before you 
   }
 </style>
 
-## What gets checked
-
-The path is walked piece by piece, following the Unity.Properties rules:
-
-- public fields, or fields marked `[SerializeField]`;
-- properties carrying `[CreateProperty]`;
-- minus anything marked `[DontCreateProperty]`.
-
-A typo gets a "did you mean" built from the real list of members.
-
-Conversions are checked too, as far as that is possible: a converter group that exists nowhere
-makes the row *Broken*, a group built in code but never passed to
-`ConverterGroups.RegisterConverterGroup` makes it *Warning* — it will be silently ignored at
-runtime. What the tool does not do is look inside a group: which types it actually converts is
-not checked.
-
-Templates are followed through `<ui:Instance>`, so a template's bindings are validated against
-the source its host provides — and are still reported once, under the deepest document.
-
 ## Demo scene
 
 The repository ships a demo scene built so that all four verdicts coexist: **13 functional,
@@ -127,6 +108,20 @@ The scene also serves to watch the bindings work: you edit the source in the Ins
 Play, and every field, pill and bar in the panel follows.
 
 ![Editing the source in the Inspector while the panel follows](/projects/bindings-browser/demo-scene.gif)
+
+## What gets checked
+
+The path is walked piece by piece, following the Unity.Properties rules:
+
+- public fields, or fields marked `[SerializeField]`;
+- properties carrying `[CreateProperty]`;
+- minus anything marked `[DontCreateProperty]`.
+
+Automatic conversions (UI Toolkit's `ConverterGroups`) are widely used, and get checks
+and warnings of their own.
+
+Templates are followed through `<ui:Instance>`, so a template's bindings are validated against
+the source its host provides — and are still reported once, under the deepest document.
 
 ## Installation
 
