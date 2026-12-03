@@ -27,10 +27,9 @@ alongside an agent**, and that the repository is built for that.
 
 ## What I tooled
 
-**Rules live where the files are.** Eight `CLAUDE.md` files instead of one: one per area —
-decks, exercise sheets, widgets, the site build, the schema generators, the kanban, the
-companion projects. The agent loads the one for the folder it touches, and context stays
-short.
+**Eight `CLAUDE.md` files** to publish decks, exercise sheets, widgets and diagrams, run
+the review process, and more. The agent loads the one for the folder it touches, and
+context stays short.
 
 **A skill for the recurring procedure.** Processing one session — read its review sheet,
 fix the linked slides and exercise, tick the checklist, advance the status, rebuild the

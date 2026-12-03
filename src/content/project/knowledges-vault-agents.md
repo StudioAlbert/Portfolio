@@ -27,10 +27,9 @@ produite en binôme avec un agent**, et que le dépôt est conçu pour ça.
 
 ## Ce que j'ai outillé
 
-**Les règles vivent là où sont les fichiers.** Huit `CLAUDE.md` plutôt qu'un seul : un par
-domaine — decks, exercices, widgets, build du site, générateurs de schémas, kanban,
-projets compagnons. L'agent charge celui du dossier qu'il touche, et le contexte reste
-court.
+**Huit `CLAUDE.md`** pour la publication des decks, des exercices, des widgets, des
+schémas, le process de review, etc. L'agent charge celui du dossier qu'il touche, et le
+contexte reste court.
 
 **Une skill pour la procédure récurrente.** Traiter une séance — lire sa fiche de
 révision, corriger les slides et l'exercice liés, cocher la checklist, faire avancer le
