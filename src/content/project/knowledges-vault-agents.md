@@ -22,8 +22,8 @@ idée directrice : un cours se tient comme du code.
 104 decks reveal.js, 86 fiches d'exercices, 181 notes de séance, 37 énoncés de projet,
 25 widgets interactifs, 20 projets compagnons en sous-modules.
 
-L'intérêt du projet n'est pas la quantité de notes : c'est que **la majeure partie a été
-produite en binôme avec un agent**, et que le dépôt est conçu pour ça.
+**La majeure partie a été produite en binôme avec un agent**, et le dépôt est conçu pour
+ça.
 
 ## Ce que j'ai outillé
 

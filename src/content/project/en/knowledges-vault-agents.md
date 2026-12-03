@@ -22,8 +22,7 @@ a course is maintained like code.
 104 reveal.js decks, 86 exercise sheets, 181 session notes, 37 project briefs, 25
 interactive widgets, 20 companion projects as submodules.
 
-The point of the project is not the volume of notes: it is that **most of it was produced
-alongside an agent**, and that the repository is built for that.
+**Most of it was produced alongside an agent**, and the repository is built for that.
 
 ## What I tooled
 
