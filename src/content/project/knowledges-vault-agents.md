@@ -27,9 +27,8 @@ produite en binôme avec un agent**, et que le dépôt est conçu pour ça.
 
 ## Ce que j'ai outillé
 
-**Huit `CLAUDE.md`** pour la publication des decks, des exercices, des widgets, des
-schémas, le process de review, etc. L'agent charge celui du dossier qu'il touche, et le
-contexte reste court.
+Utilisation de huit `CLAUDE.md` pour la publication des decks, des exercices, des widgets,
+des schémas, le process de review, etc.
 
 **Une skill pour la procédure récurrente.** Traiter une séance — lire sa fiche de
 révision, corriger les slides et l'exercice liés, cocher la checklist, faire avancer le
