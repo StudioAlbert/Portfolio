@@ -22,15 +22,13 @@ idée directrice : un cours se tient comme du code.
 104 decks reveal.js, 86 fiches d'exercices, 181 notes de séance, 37 énoncés de projet,
 25 widgets interactifs, 20 projets compagnons en sous-modules.
 
-L'intérêt du projet n'est pas la quantité de notes : c'est que **la majeure partie a été
-produite en binôme avec un agent**, et que le dépôt est conçu pour ça.
+**La majeure partie a été produite en binôme avec un agent**, et le dépôt est conçu pour
+ça.
 
 ## Ce que j'ai outillé
 
-**Les règles vivent là où sont les fichiers.** Huit `CLAUDE.md` plutôt qu'un seul : un par
-domaine — decks, exercices, widgets, build du site, générateurs de schémas, kanban,
-projets compagnons. L'agent charge celui du dossier qu'il touche, et le contexte reste
-court.
+Utilisation de huit `CLAUDE.md` pour la publication des decks, des exercices, des widgets,
+des schémas, le process de review, etc.
 
 **Une skill pour la procédure récurrente.** Traiter une séance — lire sa fiche de
 révision, corriger les slides et l'exercice liés, cocher la checklist, faire avancer le
@@ -44,13 +42,12 @@ de départ, tests unitaires avec autograding en CI, solution de référence, bar
 n'écrit pas « un cours » : il applique un cadre que je peux défendre devant un conseil
 pédagogique.
 
-**Des contraintes de forme écrites noir sur blanc.** Quatre puces maximum par slide ; un
+**Une skill donnant des instructions de rédaction concise.** Quatre puces maximum par slide ; un
 exemple de code seul sur sa slide ; un schéma seul sur sa slide. Ces limites tiennent en
-trois lignes de `CLAUDE.md` et rendent la sortie régulière d'un deck à l'autre — ce
-qu'aucun prompt ponctuel n'obtient.
+trois lignes de `CLAUDE.md` et rendent la sortie régulière d'un deck à l'autre.
 
 **Du travail en parallèle.** Les chantiers longs — refonte d'un module, sujet d'examen,
-fiches de formative — partent sur leur propre branche dans un worktree git, une session
+fiches de formative — partent sur leur propre branche, une session
 par chantier, revues et fusionnées séparément.
 
 ## Ce que les agents ont construit

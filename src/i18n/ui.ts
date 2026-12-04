@@ -45,6 +45,23 @@ const fr = {
 	"projects.title": "Projets",
 	"projects.intro": "Sélection de projets — jeux Unity, expérimentations, prototypes.",
 
+	// Bandes accueil / Projets. HTML autorisé dans heroLead (rendu via set:html).
+	"home.heroLead":
+		"<strong>Sebastien Albert</strong> est un <strong>programmeur gameplay &amp; IA</strong> qui conçoit des <strong>systèmes temps réel</strong> pour le jeu et la simulation <strong>depuis plus de 10 ans</strong>.",
+	"home.heroAside":
+		"…et qui préfère écrire un outil plutôt que chercher deux fois la même chose.",
+	"home.ctaProjects": "Voir les projets",
+	"home.ctaResume": "Le CV",
+	"home.featured": "Projets à la une",
+	"home.allProjects": "Tous les projets",
+	"home.teachingTitle": "Activité pédagogique",
+	"home.contactTitle": "On en parle ?",
+	"home.contactText": "Un projet, un poste, une masterclass : écrivez-moi.",
+	"bands.cta": "Voir le projet",
+	"bands.interactive": "Widget interactif",
+
+	"post.deckTitle": "Diaporama",
+	"post.deckFullscreen": "Ouvrir en plein écran",
 	"project.demo": "Démo",
 	"project.demoTitle": "Démo jouable",
 	"project.fallbackPrompt": "L'aperçu ne se charge pas ?",
@@ -96,6 +113,22 @@ const en: Record<UIKey, string> = {
 	"projects.title": "Projects",
 	"projects.intro": "Selected projects — Unity games, experiments, prototypes.",
 
+	"home.heroLead":
+		"<strong>Sebastien Albert</strong> is a <strong>gameplay &amp; AI programmer</strong> building <strong>real-time systems</strong> for games and simulation <strong>for over 10 years</strong>.",
+	"home.heroAside":
+		"…and would rather write a tool than look for the same thing twice.",
+	"home.ctaProjects": "See the projects",
+	"home.ctaResume": "Résumé",
+	"home.featured": "Featured projects",
+	"home.allProjects": "All projects",
+	"home.teachingTitle": "Teaching",
+	"home.contactTitle": "Let's talk?",
+	"home.contactText": "A project, a position, a masterclass: drop me a line.",
+	"bands.cta": "View project",
+	"bands.interactive": "Interactive widget",
+
+	"post.deckTitle": "Slide deck",
+	"post.deckFullscreen": "Open full screen",
 	"project.demo": "Demo",
 	"project.demoTitle": "Playable demo",
 	"project.fallbackPrompt": "Preview not loading?",

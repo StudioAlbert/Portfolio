@@ -1,0 +1,307 @@
+---
+/*
+ * Bande projet pleine largeur (accueil + page Projets).
+ * Inspirée de la mise en page "un jeu par bande" : titre centré, média d'un côté,
+ * accroche + un seul bouton de l'autre ; les bandes alternent fond neutre / surligneur.
+ */
+import type { Lang } from "@/i18n/ui";
+import { getEntrySlug, localizePath, useTranslations } from "@/i18n/utils";
+import { withBase } from "@/utils/path";
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+	project: CollectionEntry<"project">;
+	lang: Lang;
+	/** Position dans la liste : pilote l'alternance des couleurs et du côté du média. */
+	index: number;
+	/** Couleur de la première bande (pour enchaîner après un hero de couleur). */
+	startWith?: "plain" | "accent";
+	/** Affiche la stack sous l'accroche. */
+	showStack?: boolean;
+}
+
+const { project, lang, index, startWith = "plain", showStack = true } = Astro.props;
+const t = useTranslations(lang);
+const data = project.data;
+const href = localizePath(`/projects/${getEntrySlug(project.id)}/`, lang);
+
+const accent = (index % 2 === 0) === (startWith === "accent");
+const mediaRight = index % 2 === 1;
+
+// Média : image de couverture > première image de la galerie > vidéo YouTube (miniature,
+// le lecteur ne se charge qu'au clic) > carte OG > visuel de repli.
+const galleryImage = data.gallery.find((g) => g.type === "image");
+const youtube = data.gallery.find((g) => g.type === "youtube");
+type Media =
+	| { kind: "image"; src: ImageMetadata; alt: string }
+	| { kind: "public"; src: string; alt: string }
+	| { kind: "youtube"; id: string }
+	| { kind: "placeholder" };
+const media: Media = data.coverImage
+	? { kind: "image", src: data.coverImage.src, alt: data.coverImage.alt }
+	: galleryImage && galleryImage.type === "image"
+		? { kind: "image", src: galleryImage.src, alt: galleryImage.alt ?? data.title }
+		: youtube && youtube.type === "youtube"
+			? { kind: "youtube", id: youtube.id }
+			: data.ogImage
+				? { kind: "public", src: withBase(data.ogImage), alt: data.title }
+				: { kind: "placeholder" };
+
+const tagline = data.hook ?? data.description;
+const year = data.publishDate.getFullYear();
+const headingId = `band-${getEntrySlug(project.id)}`;
+---
+
+<section class:list={["band", accent ? "band--accent" : "band--plain"]} aria-labelledby={headingId}>
+	<div class="band-inner">
+		<h2 class="band-title" id={headingId}>
+			<a href={href} data-astro-prefetch>{data.title}</a>
+		</h2>
+		<div class:list={["band-grid", { "media-right": mediaRight }]}>
+			<div class="band-media">
+				{media.kind === "image" && (
+					<a href={href} tabindex="-1" aria-hidden="true">
+						<Image src={media.src} alt={media.alt} widths={[480, 720, 960]} sizes="(max-width: 860px) 100vw, 600px" loading="lazy" />
+					</a>
+				)}
+				{media.kind === "public" && (
+					<a href={href} tabindex="-1" aria-hidden="true">
+						<img src={media.src} alt={media.alt} loading="lazy" decoding="async" />
+					</a>
+				)}
+				{media.kind === "youtube" && (
+					<button
+						class="yt"
+						type="button"
+						data-band-yt={media.id}
+						data-title={data.title}
+						aria-label={`${t("gallery.playVideo")} — ${data.title}`}
+					>
+						<img
+							src={`https://i.ytimg.com/vi/${media.id}/maxresdefault.jpg`}
+							onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')"
+							alt=""
+							loading="lazy"
+							decoding="async"
+						/>
+						<span class="yt-play" aria-hidden="true" />
+					</button>
+				)}
+				{media.kind === "placeholder" && (
+					<a href={href} class="placeholder" tabindex="-1" aria-hidden="true">
+						<span class="placeholder-kicker">{t("bands.interactive")}</span>
+						<span class="placeholder-stack">{data.stack.join(" · ")}</span>
+					</a>
+				)}
+			</div>
+			<div class="band-text">
+				<p class="tagline">{tagline}</p>
+				{data.hook && <p class="desc">{data.description}</p>}
+				{showStack && data.stack.length > 0 && (
+					<ul class="stack" aria-label="Stack">
+						{data.stack.map((s) => <li>{s}</li>)}
+						<li class="year">{year}</li>
+					</ul>
+				)}
+				<a class="btn" href={href} data-astro-prefetch>{t("bands.cta")}</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.band-title {
+		font-family: var(--font-display);
+		font-size: clamp(28px, 4.2vw, 40px);
+		font-weight: 700;
+		letter-spacing: -0.02em;
+		line-height: 1.12;
+		text-align: center;
+		margin: 0 auto 36px;
+		max-width: 22ch;
+		text-wrap: balance;
+	}
+	.band-title a:hover {
+		text-decoration: underline;
+		text-decoration-thickness: 3px;
+		text-underline-offset: 6px;
+	}
+
+	/* Vignette ~40 % de la largeur, texte à côté ; le côté de la vignette alterne. */
+	.band-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+		gap: 44px;
+		align-items: center;
+	}
+	.band-grid.media-right {
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	}
+	.band-grid.media-right .band-media {
+		order: 2;
+	}
+
+	.band-media {
+		border-radius: 8px;
+		overflow: hidden;
+		aspect-ratio: 16 / 9;
+		background: var(--band-ink);
+		box-shadow: 6px 6px 0 var(--band-ink);
+	}
+	.band-media a,
+	.band-media :global(img),
+	.band-media :global(iframe) {
+		display: block;
+		width: 100%;
+		height: 100%;
+		border: 0;
+	}
+	.band-media :global(img) {
+		object-fit: cover;
+		transition: transform 0.4s ease;
+	}
+	.band-media a:hover :global(img) {
+		transform: scale(1.03);
+	}
+
+	.yt {
+		position: relative;
+		display: block;
+		width: 100%;
+		height: 100%;
+		padding: 0;
+		border: 0;
+		cursor: pointer;
+		background: #000;
+	}
+	.yt-play {
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		width: 76px;
+		height: 76px;
+		margin: -38px 0 0 -38px;
+		border-radius: 50%;
+		background: #bffa37;
+		box-shadow: 4px 4px 0 #1f2219;
+		transition: transform 0.15s ease;
+	}
+	.yt-play::after {
+		content: "";
+		position: absolute;
+		left: 30px;
+		top: 23px;
+		border-style: solid;
+		border-width: 15px 0 15px 24px;
+		border-color: transparent transparent transparent #1f2219;
+	}
+	.yt:hover .yt-play {
+		transform: scale(1.08);
+	}
+	.yt:hover :global(img) {
+		transform: scale(1.03);
+	}
+	.yt:focus-visible {
+		outline: 3px solid #bffa37;
+		outline-offset: -3px;
+	}
+
+	/* Visuel de repli (widgets sans capture) : grille façon A*, sur fond encre. */
+	.placeholder {
+		display: flex !important;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		padding: 24px;
+		text-align: center;
+		color: #bffa37;
+		background-color: #1f2219;
+		background-image:
+			linear-gradient(rgba(191, 250, 55, 0.12) 1px, transparent 1px),
+			linear-gradient(90deg, rgba(191, 250, 55, 0.12) 1px, transparent 1px);
+		background-size: 28px 28px;
+	}
+	.placeholder-kicker {
+		font-family: var(--font-display);
+		font-size: 22px;
+		font-weight: 700;
+	}
+	.placeholder-stack {
+		font-family: var(--font-mono);
+		font-size: 13px;
+		color: #e0e0e0;
+	}
+
+	.tagline {
+		font-family: var(--font-display);
+		font-size: 19px;
+		font-weight: 500;
+		line-height: 1.45;
+		margin: 0 0 12px;
+		white-space: pre-line;
+		text-wrap: pretty;
+	}
+	.desc {
+		font-size: 16px;
+		line-height: 1.55;
+		margin: 0 0 12px;
+		opacity: 0.85;
+	}
+	.stack {
+		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px;
+		padding: 0;
+		margin: 4px 0 22px;
+	}
+	.stack li {
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		line-height: 1.4;
+		padding: 3px 9px;
+		border: 1px solid currentColor;
+		border-radius: 999px;
+		opacity: 0.8;
+	}
+	.stack li.year {
+		border-style: dashed;
+	}
+
+	@media (max-width: 860px) {
+		.band-grid,
+		.band-grid.media-right {
+			grid-template-columns: 1fr;
+			gap: 26px;
+		}
+		.band-grid.media-right .band-media {
+			order: 0;
+		}
+		.band-title {
+			margin-bottom: 24px;
+		}
+		.tagline {
+			font-size: 17.5px;
+		}
+	}
+</style>
+
+<script>
+	// Remplace la miniature par le lecteur YouTube (sans cookies) au premier clic.
+	for (const btn of document.querySelectorAll<HTMLButtonElement>("[data-band-yt]")) {
+		btn.addEventListener(
+			"click",
+			() => {
+				const iframe = document.createElement("iframe");
+				iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.bandYt}?autoplay=1`;
+				iframe.title = btn.dataset.title ?? "YouTube";
+				iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+				iframe.allowFullscreen = true;
+				btn.replaceWith(iframe);
+			},
+			{ once: true },
+		);
+	}
+</script>

@@ -1,5 +1,5 @@
 ---
-import { flagIcons } from "@/data/icons";
+import { contactIcons, flagIcons } from "@/data/icons";
 import { type Lang, languages, locales } from "@/i18n/ui";
 import { localizePath, useTranslations } from "@/i18n/utils";
 import { menuLinks, siteConfig } from "@/site-config";
@@ -19,25 +19,33 @@ const wordmark = siteConfig.title;
 const visibleMenuLinks = menuLinks;
 const allLangs = Object.keys(languages) as Lang[];
 
+// Réseaux sociaux affichés en icônes dans l'en-tête.
+const socialLinks = [
+	siteConfig.profile?.linkedin && { label: "LinkedIn", href: siteConfig.profile.linkedin, svg: contactIcons.linkedin },
+	siteConfig.profile?.github && { label: "GitHub", href: siteConfig.profile.github, svg: contactIcons.github },
+].filter(Boolean) as { label: string; href: string; svg: string }[];
+
 const isActive = (path: string) => {
 	const target = localizePath(path, lang);
 	if (path === "/") return url.pathname === target;
 	return url.pathname === target || url.pathname.startsWith(target);
 };
 
-const navIcons: Record<string, string> = {
-	"/": '<path d="M2.5 6.5 8 2l5.5 4.5V13a1 1 0 0 1-1 1h-2.5v-4h-4v4H3.5a1 1 0 0 1-1-1Z"/>',
-	"/posts/":
-		'<path d="M3 2.5h7l3 3V13a.5.5 0 0 1-.5.5h-9.5a.5.5 0 0 1-.5-.5V3a.5.5 0 0 1 .5-.5Z"/><path d="M10 2.5V5.5h3"/><path d="M5.5 8.5h5"/><path d="M5.5 11h3.5"/>',
-	"/projects/":
-		'<rect x="2" y="4.5" width="12" height="8.5" rx="1"/><path d="M5.5 4.5V3a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.5"/>',
-	"/resume/":
-		'<circle cx="8" cy="6" r="2.5"/><path d="M3 13c.6-2.4 2.6-3.5 5-3.5s4.4 1.1 5 3.5"/>',
-};
 ---
 
 <header class="site-header" id="main-header">
-	<a href={localizePath("/", lang)} class="wordmark">{wordmark}</a>
+	<div class="brand">
+		<a href={localizePath("/", lang)} class="wordmark">{wordmark}</a>
+		{socialLinks.length > 0 && (
+			<ul class="socials-mini">
+				{socialLinks.map((l) => (
+					<li>
+						<a href={l.href} rel="noreferrer" target="_blank" aria-label={l.label} title={l.label} set:html={l.svg} />
+					</li>
+				))}
+			</ul>
+		)}
+	</div>
 	<div class="header-right">
 		<nav class="nav" aria-label="Primary">
 			{
@@ -48,16 +56,6 @@ const navIcons: Record<string, string> = {
 						data-astro-prefetch
 						href={localizePath(link.path, lang)}
 					>
-						<svg
-							aria-hidden="true"
-							viewBox="0 0 16 16"
-							fill="none"
-							stroke="currentColor"
-							stroke-width="1.5"
-							stroke-linecap="round"
-							stroke-linejoin="round"
-							set:html={navIcons[link.path] ?? ""}
-						/>
 						<span>{t(link.key)}</span>
 					</a>
 				))
@@ -97,14 +95,61 @@ const navIcons: Record<string, string> = {
 </header>
 
 <style>
+	/* En-tête collant : reste visible au scroll. Le fond déborde sur toute la largeur
+	   (ombre portée + clip-path) pour passer proprement au-dessus des bandes pleine largeur. */
 	.site-header {
+		position: sticky;
+		top: 0;
+		z-index: 50;
 		display: flex;
 		align-items: baseline;
 		justify-content: space-between;
 		gap: 24px;
 		margin-bottom: 72px;
+		padding-block: 14px;
+		background: hsl(var(--theme-bg));
+		box-shadow:
+			0 0 0 100vmax hsl(var(--theme-bg)),
+			0 1px 0 100vmax var(--hairline);
+		clip-path: inset(0 -100vmax -1px);
+	}
+	.header-tools :global(.theme-toggle) {
+		white-space: nowrap;
+	}
+	/* Nom + réseaux sociaux, à gauche de la navigation. */
+	.brand {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+	}
+	.socials-mini {
+		display: inline-flex;
+		align-items: center;
+		gap: 12px;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		align-self: center;
+	}
+	.socials-mini a {
+		display: inline-flex;
+		color: hsl(var(--theme-text-muted));
+		transition: color 0.2s ease;
+	}
+	.socials-mini a:hover {
+		color: hsl(var(--theme-accent));
+	}
+	.socials-mini a:focus-visible {
+		outline: 2px solid hsl(var(--theme-accent));
+		outline-offset: 3px;
+		border-radius: 2px;
+	}
+	.socials-mini :global(svg) {
+		width: 16px;
+		height: 16px;
 	}
 	.wordmark {
+		white-space: nowrap;
 		font-family: var(--font-display);
 		font-size: 17px;
 		font-weight: 500;
@@ -150,14 +195,6 @@ const navIcons: Record<string, string> = {
 		bottom: 0;
 		height: 1px;
 		background: transparent;
-	}
-	.nav a svg {
-		display: inline-block;
-		width: 15px;
-		height: 15px;
-		stroke: currentColor;
-		vertical-align: -2px;
-		margin-right: 6px;
 	}
 	.nav a:hover {
 		color: hsl(var(--theme-accent));
@@ -231,7 +268,7 @@ const navIcons: Record<string, string> = {
 			column-gap: 14px;
 			row-gap: 14px;
 		}
-		.wordmark { grid-area: wordmark; }
+		.brand { grid-area: wordmark; }
 		.header-right { display: contents; }
 		.header-tools {
 			grid-area: theme;
@@ -249,10 +286,6 @@ const navIcons: Record<string, string> = {
 			/* Add top tap padding; desktop rule keeps the indicator space below. */
 			padding-top: 6px;
 		}
-		.nav a svg {
-			width: 13px;
-			height: 13px;
-		}
 	}
 
 	@media (max-width: 420px) {
@@ -267,11 +300,19 @@ const navIcons: Record<string, string> = {
 			gap: 18px;
 			font-size: 13px;
 		}
-		.nav a svg {
-			display: none;
-		}
 		.header-tools {
 			gap: 10px;
+		}
+		.socials-mini {
+			gap: 9px;
+		}
+		/* Sur téléphone, la bascule de thème passe en icône seule pour garder une ligne. */
+		.header-tools :global(.theme-toggle .label) {
+			display: none;
+		}
+		.socials-mini :global(svg) {
+			width: 15px;
+			height: 15px;
 		}
 		.lang-switch {
 			font-size: 11.5px;

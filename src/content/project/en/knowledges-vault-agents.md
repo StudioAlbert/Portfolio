@@ -22,15 +22,12 @@ a course is maintained like code.
 104 reveal.js decks, 86 exercise sheets, 181 session notes, 37 project briefs, 25
 interactive widgets, 20 companion projects as submodules.
 
-The point of the project is not the volume of notes: it is that **most of it was produced
-alongside an agent**, and that the repository is built for that.
+**Most of it was produced alongside an agent**, and the repository is built for that.
 
 ## What I tooled
 
-**Rules live where the files are.** Eight `CLAUDE.md` files instead of one: one per area —
-decks, exercise sheets, widgets, the site build, the schema generators, the kanban, the
-companion projects. The agent loads the one for the folder it touches, and context stays
-short.
+Eight `CLAUDE.md` files drive publishing the decks, exercise sheets, widgets and diagrams,
+the review process, and more.
 
 **A skill for the recurring procedure.** Processing one session — read its review sheet,
 fix the linked slides and exercise, tick the checklist, advance the status, rebuild the
@@ -43,13 +40,12 @@ tags every objective against the **revised Bloom's taxonomy** and bounds the ses
 tests with CI autograding, reference solution, rubric. The agent is not writing "a course":
 it applies a framework I can defend in front of a teaching board.
 
-**Formatting constraints written down.** Four bullets maximum per slide; a code example
+**A skill giving instructions for concise writing.** Four bullets maximum per slide; a code example
 alone on its slide; a diagram alone on its slide. Those limits take three lines of
-`CLAUDE.md` and make the output consistent from one deck to the next — which no one-off
-prompt achieves.
+`CLAUDE.md` and make the output consistent from one deck to the next.
 
 **Parallel work.** Long jobs — reworking a module, an exam paper, formative assessment
-sheets — run on their own branch in a git worktree, one session each, reviewed and merged
+sheets — run on their own branch, one session each, reviewed and merged
 separately.
 
 ## What the agents built

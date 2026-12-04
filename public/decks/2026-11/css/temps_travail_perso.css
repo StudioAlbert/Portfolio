@@ -1,0 +1,317 @@
+/*
+ * Temps de travail personnel — Slides Extended theme
+ * Layout  : maquette "Layout" (claude.ai Slides) — canevas 1920×1080
+ * Palette : Elements/palette.css (STABILO BOSS, CC-BY-NC-SA)
+ * Font    : IBM Plex Serif (OFL) — Elements/IBM_Plex_Serif/
+ *
+ * Frontmatter attendu : theme: black · width: 1920 · height: 1080 · margin: 0 · center: false
+ * Types de slides (<!-- .slide: class="…" -->) :
+ *   (aucune)   contenu : titre en haut + barre d'accent + liste, bande palette en bas
+ *   cover      titre de la présentation, barre d'accent au-dessus, bande palette
+ *   section    surtitre (######) + grand titre, sans bande
+ *   statement  citation, sans bande
+ *   image      titre en haut + image pleine largeur, sans bande
+ */
+
+@import url("palette.css");
+
+@font-face {
+	font-family: "IBM Plex Serif";
+	src: url("IBM_Plex_Serif/IBMPlexSerif-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "IBM Plex Serif";
+	src: url("IBM_Plex_Serif/IBMPlexSerif-Italic.ttf") format("truetype");
+	font-weight: 400;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "IBM Plex Serif";
+	src: url("IBM_Plex_Serif/IBMPlexSerif-SemiBold.ttf") format("truetype");
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "IBM Plex Serif";
+	src: url("IBM_Plex_Serif/IBMPlexSerif-Bold.ttf") format("truetype");
+	font-weight: 700;
+	font-style: normal;
+}
+
+:root {
+	--tt-background: #262724;
+	--tt-font: "IBM Plex Serif", Georgia, serif;
+	--tt-strip: linear-gradient(to right,
+		var(--silver-fence) 0 20%,
+		var(--bionic-worker) 20% 40%,
+		var(--blimey) 40% 60%,
+		var(--stabilo-boss) 60% 80%,
+		var(--average-joe) 80% 100%);
+
+	--r-background-color: var(--tt-background);
+	--r-main-font: var(--tt-font);
+	--r-heading-font: var(--tt-font);
+	--r-main-font-size: 40px;
+	--r-main-color: var(--average-joe);
+	--r-heading-color: var(--stabilo-boss);
+	--r-link-color: var(--blimey);
+	--r-link-color-hover: var(--stabilo-boss);
+	--r-selection-background-color: var(--bionic-worker);
+}
+
+/* ---------- Base ---------- */
+
+.reveal-viewport,
+.reveal {
+	background: var(--tt-background);
+	font-family: var(--tt-font);
+	font-size: 40px;
+	color: var(--average-joe);
+}
+
+.reveal .slides {
+	text-align: left;
+}
+
+.reveal .slides > section {
+	box-sizing: border-box;
+	height: 100%;
+	padding: 100px 128px 160px;
+	line-height: 1.35;
+}
+
+/* Bande palette en bas (contenu et cover) */
+.reveal .slides > section::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 24px;
+	background: var(--tt-strip);
+}
+
+.reveal .slides > section.section::after,
+.reveal .slides > section.statement::after,
+.reveal .slides > section.image::after {
+	display: none;
+}
+
+/* ---------- Typographie ---------- */
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h6 {
+	font-family: var(--tt-font);
+	text-transform: none;
+	text-shadow: none;
+	text-align: left;
+	margin: 0;
+}
+
+.reveal h1 {
+	font-size: 140px;
+	font-weight: 700;
+	line-height: 1.05;
+	letter-spacing: -2px;
+	color: var(--stabilo-boss);
+}
+
+/* Titre de slide de contenu + barre d'accent */
+.reveal h2 {
+	font-size: 96px;
+	font-weight: 400;
+	line-height: 1.1;
+	color: var(--blimey);
+	margin-bottom: 108px;
+}
+
+.reveal h2::after {
+	content: "";
+	display: block;
+	width: 120px;
+	height: 12px;
+	margin-top: 32px;
+	border-radius: 6px;
+	background: var(--blimey);
+}
+
+.reveal h3 {
+	font-size: 56px;
+	font-weight: 400;
+	color: var(--average-joe);
+}
+
+/* Surtitre (######) */
+.reveal h6 {
+	font-size: 40px;
+	font-weight: 400;
+	line-height: 1.35;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: var(--silver-fence);
+	margin-bottom: 32px;
+}
+
+.reveal p {
+	margin: 0;
+}
+
+.reveal strong {
+	font-weight: 600;
+	color: var(--stabilo-boss);
+}
+
+.reveal em {
+	color: var(--average-joe);
+}
+
+.reveal a {
+	color: var(--blimey);
+	border-bottom: 3px solid var(--bionic-worker);
+}
+
+/* ---------- Listes ---------- */
+
+.reveal ul,
+.reveal ol {
+	display: block;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	width: 1400px;
+}
+
+.reveal ul li,
+.reveal ol li {
+	font-size: 67px;
+	line-height: 1.35;
+	color: var(--silver-fence);
+	margin: 0 0 48px;
+}
+
+.reveal ul li::before {
+	content: "•\00a0\00a0";
+	color: var(--bionic-worker);
+}
+
+/* ---------- Cover ---------- */
+
+.reveal .slides > section.cover {
+	padding-top: 318px;
+}
+
+.reveal section.cover h1 {
+	width: 1500px;
+}
+
+.reveal section.cover h1::before {
+	content: "";
+	display: block;
+	width: 160px;
+	height: 16px;
+	margin-bottom: 40px;
+	border-radius: 8px;
+	background: var(--bionic-worker);
+}
+
+.reveal section.cover p {
+	margin-top: 40px;
+	font-size: 40px;
+	color: var(--average-joe);
+}
+
+/* ---------- Section ---------- */
+
+.reveal .slides > section.section {
+	padding-top: 380px;
+}
+
+.reveal section.section h1 {
+	width: 1500px;
+}
+
+.reveal section.section p {
+	margin-top: 40px;
+	font-size: 40px;
+	color: var(--silver-fence);
+}
+
+/* ---------- Statement (citation) ---------- */
+
+.reveal .slides > section.statement {
+	padding-top: 360px;
+}
+
+.reveal section.statement blockquote {
+	width: 1500px;
+	margin: 0;
+	padding: 0 0 0 48px;
+	border-left: 12px solid var(--stabilo-boss);
+	background: none;
+	box-shadow: none;
+	font-style: normal;
+}
+
+.reveal section.statement blockquote p {
+	font-size: 64px;
+	font-style: italic;
+	line-height: 1.3;
+	color: var(--average-joe);
+}
+
+.reveal section.statement blockquote p:last-child {
+	margin-top: 40px;
+	font-size: 40px;
+	font-style: normal;
+	color: var(--silver-fence);
+}
+
+/* ---------- Image ---------- */
+
+.reveal .slides > section.image {
+	padding-top: 112px;
+}
+
+.reveal section.image h2 {
+	color: var(--stabilo-boss);
+	margin-bottom: 72px;
+}
+
+.reveal section.image h2::after {
+	display: none;
+}
+
+.reveal section.image img {
+	display: block;
+	width: 1664px;
+	max-width: 1664px;
+	height: 714px;
+	max-height: 714px;
+	margin: 0;
+	object-fit: contain;
+	border: none;
+	box-shadow: none;
+	border-radius: 6px;
+}
+
+/* ---------- Chrome reveal ---------- */
+
+.reveal .slide-number {
+	right: 48px;
+	bottom: 48px;
+	background: transparent;
+	color: var(--silver-fence);
+	font-family: var(--tt-font);
+	font-size: 20px;
+}
+
+.reveal .progress {
+	color: var(--stabilo-boss);
+}
