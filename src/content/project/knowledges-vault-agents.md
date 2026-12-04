@@ -42,13 +42,12 @@ de départ, tests unitaires avec autograding en CI, solution de référence, bar
 n'écrit pas « un cours » : il applique un cadre que je peux défendre devant un conseil
 pédagogique.
 
-**Des contraintes de forme écrites noir sur blanc.** Quatre puces maximum par slide ; un
+**Une skill donnant des instructions de rédaction concise.** Quatre puces maximum par slide ; un
 exemple de code seul sur sa slide ; un schéma seul sur sa slide. Ces limites tiennent en
-trois lignes de `CLAUDE.md` et rendent la sortie régulière d'un deck à l'autre — ce
-qu'aucun prompt ponctuel n'obtient.
+trois lignes de `CLAUDE.md` et rendent la sortie régulière d'un deck à l'autre.
 
 **Du travail en parallèle.** Les chantiers longs — refonte d'un module, sujet d'examen,
-fiches de formative — partent sur leur propre branche dans un worktree git, une session
+fiches de formative — partent sur leur propre branche, une session
 par chantier, revues et fusionnées séparément.
 
 ## Ce que les agents ont construit

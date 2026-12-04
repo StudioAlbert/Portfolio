@@ -1,0 +1,307 @@
+/*
+ * Temps de travail personnel — components (Slides Extended)
+ * Load AFTER temps_travail_perso.css. Adds layout blocks only, all prefixed tt-,
+ * so slides written for the base theme are untouched.
+ *   tt-cards / tt-card      card grids (2 or 3 columns)
+ *   tt-split                statement column (+ pinned picture)
+ *   tt-cloud / tt-w*        word cloud
+ *   tt-trows / tt-trow      talk rows: title · speaker · link
+ *   tt-flow / tt-step       pipeline boxes with arrows, tt-stat big number
+ *   tt-lanes / tt-pill      sprint lanes with status pills
+ *   tt-source               footer line above the palette strip
+ */
+
+@import url("palette.css");
+
+/* ---------- Shared bits ---------- */
+.reveal .tt-hl { color: var(--stabilo-boss); }
+.reveal .tt-dot { color: var(--bionic-worker); }
+
+.reveal .tt-source {
+	position: absolute;
+	left: 128px;
+	bottom: 64px;
+	width: 1664px;
+	margin: 0;
+	font-size: 24px;
+	line-height: 1;
+	color: #A9AAA4;
+}
+
+.reveal .tt-source a,
+.reveal .tt-card a,
+.reveal .tt-trow a {
+	color: var(--blimey);
+}
+
+/* ---------- Cover: quote under the date ---------- */
+.reveal section.cover p.tt-quote {
+	width: 1500px;
+	font-style: italic;
+	color: var(--average-joe);
+}
+
+.reveal section.cover p.tt-quote-by {
+	margin-top: 12px;
+	color: var(--silver-fence);
+}
+
+/* ---------- Section slide: short lines under the title ---------- */
+.reveal section.section .tt-lines {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-top: 48px;
+}
+
+.reveal section.section .tt-lines p {
+	margin-top: 0;
+	font-size: 40px;
+	line-height: 1.35;
+	color: var(--average-joe);
+}
+
+/* ---------- Cards ---------- */
+.reveal .tt-cards {
+	display: grid;
+	gap: 32px;
+	width: 1664px;
+}
+.reveal .tt-cards-2 { grid-template-columns: 1fr 1fr; }
+.reveal .tt-cards-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+.reveal .tt-card {
+	background: #30312D;
+	border-radius: 12px;
+	padding: 36px 40px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.reveal .tt-card-meta {
+	margin: 0;
+	font-size: 32px;
+	line-height: 1.35;
+	color: var(--bionic-worker);
+}
+
+.reveal .tt-card-title {
+	margin: 0;
+	font-size: 40px;
+	font-weight: 600;
+	line-height: 1.3;
+	color: var(--stabilo-boss);
+}
+
+.reveal .tt-card-text {
+	margin: 0;
+	font-size: 32px;
+	line-height: 1.35;
+	color: var(--average-joe);
+}
+
+/* ---------- Statement column ---------- */
+.reveal .tt-col {
+	width: 760px;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.reveal .tt-label {
+	margin: 0;
+	font-size: 32px;
+	line-height: 1.35;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: var(--bionic-worker);
+}
+
+.reveal .tt-statement {
+	margin: 0;
+	font-size: 67px;
+	line-height: 1.25;
+	color: var(--average-joe);
+}
+
+.reveal .tt-takeaway {
+	margin: 48px 0 0;
+	font-size: 40px;
+	line-height: 1.35;
+	color: var(--stabilo-boss);
+}
+
+/* ---------- Word cloud ---------- */
+.reveal .tt-cloud {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 4px 52px;
+	width: 1664px;
+	margin-top: -36px;
+}
+
+.reveal .tt-cloud p { margin: 0; }
+
+.reveal .tt-w { font-size: 48px; line-height: 1.15; color: var(--silver-fence); }
+.reveal .tt-w-big { font-size: 84px; }
+.reveal .tt-w-fun { font-size: 180px; font-weight: 700; line-height: 1.05; color: var(--stabilo-boss); }
+.reveal .tt-w-sourced { font-size: 130px; font-weight: 600; line-height: 1.1; color: var(--average-joe); }
+.reveal .tt-w-maths { font-size: 110px; font-weight: 600; line-height: 1.1; color: var(--blimey); }
+.reveal .tt-w-tech { font-size: 110px; font-style: italic; line-height: 1.1; color: var(--bionic-worker); }
+
+/* ---------- Talk rows ---------- */
+.reveal .tt-trows {
+	display: flex;
+	flex-direction: column;
+	width: 1664px;
+}
+
+.reveal .tt-trow {
+	display: grid;
+	grid-template-columns: 1fr 530px 150px;
+	gap: 32px;
+	align-items: center;
+	padding: 16px 0;
+	border-top: 2px solid #3A3B37;
+}
+
+.reveal .tt-trow p { margin: 0; }
+
+.reveal .tt-trow-head {
+	padding: 0 0 12px;
+	border-top: none;
+}
+
+.reveal .tt-th {
+	font-size: 28px;
+	line-height: 1.35;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: var(--bionic-worker);
+}
+
+.reveal .tt-t-title { font-size: 32px; line-height: 1.3; color: var(--average-joe); }
+.reveal .tt-t-who { font-size: 28px; line-height: 1.35; color: #A9AAA4; }
+.reveal .tt-t-link { font-size: 28px; line-height: 1.35; }
+
+/* ---------- Pipeline ---------- */
+.reveal .tt-flow {
+	display: flex;
+	flex-direction: row;
+	align-items: stretch;
+	gap: 24px;
+	width: 1664px;
+}
+
+.reveal .tt-step {
+	flex: 1;
+	background: #30312D;
+	border-radius: 12px;
+	padding: 36px 40px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.reveal .tt-arrow {
+	align-self: center;
+	flex: none;
+	width: 64px;
+	height: 32px;
+	background: var(--blimey);
+	clip-path: polygon(0 30%, 60% 30%, 60% 0, 100% 50%, 60% 100%, 60% 70%, 0 70%);
+}
+
+.reveal .tt-stat {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 48px;
+	margin-top: 80px;
+}
+
+.reveal .tt-stat p { margin: 0; }
+.reveal .tt-stat-num { font-size: 140px; font-weight: 700; line-height: 1; color: var(--stabilo-boss); }
+.reveal .tt-stat-text { font-size: 40px; line-height: 1.35; color: var(--average-joe); }
+
+/* ---------- Sprint lanes ---------- */
+.reveal .tt-lanes {
+	display: flex;
+	flex-direction: column;
+	width: 1664px;
+}
+
+.reveal .tt-lane {
+	display: grid;
+	grid-template-columns: 220px 1fr 560px;
+	gap: 32px;
+	align-items: center;
+	padding: 13px 0;
+	border-top: 2px solid #3A3B37;
+}
+
+.reveal .tt-lane p { margin: 0; }
+
+.reveal .tt-lane-sprint {
+	font-size: 32px;
+	line-height: 1.35;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: var(--bionic-worker);
+}
+
+.reveal .tt-lane-work { font-size: 40px; line-height: 1.35; color: var(--average-joe); }
+
+.reveal .tt-pill {
+	justify-self: start;
+	font-size: 32px;
+	line-height: 1.3;
+	padding: 6px 22px;
+	border-radius: 28px;
+	box-sizing: border-box;
+}
+
+.reveal .tt-pill-done { background: var(--bionic-worker); color: #262724; }
+.reveal .tt-pill-next { border: 3px solid var(--stabilo-boss); color: var(--stabilo-boss); }
+.reveal .tt-pill-wip { border: 3px solid var(--blimey); color: var(--blimey); }
+.reveal .tt-pill-plan { border: 3px solid var(--silver-fence); color: var(--average-joe); }
+
+/* ---------- Pinned pictures (on a markdown image via element annotation) ---------- */
+.reveal img.tt-pinned {
+	position: absolute;
+	margin: 0;
+	max-width: none;
+	max-height: none;
+	border: none;
+	box-shadow: none;
+}
+
+/* ---------- Motion: replays each time the slide comes in ---------- */
+@keyframes tt-rise {
+	from { opacity: 0; transform: translateY(24px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes tt-pop {
+	from { opacity: 0; transform: scale(0.85); }
+	to { opacity: 1; transform: none; }
+}
+
+.reveal section.present .tt-card,
+.reveal section.present .tt-step,
+.reveal section.present .tt-lane,
+.reveal section.present .tt-trow {
+	animation: tt-rise 500ms ease-out both;
+	animation-delay: calc(var(--i, 0) * 110ms);
+}
+
+.reveal section.present .tt-cloud > * {
+	animation: tt-pop 450ms ease-out both;
+	animation-delay: calc(var(--i, 0) * 70ms);
+}

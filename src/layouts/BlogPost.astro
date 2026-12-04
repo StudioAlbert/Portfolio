@@ -6,10 +6,10 @@ import ShareButtons from "@/components/blog/ShareButtons.astro";
 import WebMentions from "@/components/blog/webmentions/index.astro";
 import { getAllPosts, getPostSortDate, sortMDByDate } from "@/data/post";
 import type { Lang } from "@/i18n/ui";
-import { getEntrySlug, localizePath } from "@/i18n/utils";
+import { getEntrySlug, localizePath, useTranslations } from "@/i18n/utils";
 import { siteConfig } from "@/site-config";
 import { formatBylineDate, formatEyebrowDate } from "@/utils/date";
-import { absoluteUrl } from "@/utils/path";
+import { absoluteUrl, withBase } from "@/utils/path";
 
 import BaseLayout from "./Base.astro";
 import { Schema } from "astro-seo-schema";
@@ -28,12 +28,15 @@ const idx = sortedAll.findIndex((p) => p.id === post.id);
 const newerPost = idx > 0 ? sortedAll[idx - 1] : undefined;
 const olderPost = idx >= 0 && idx < sortedAll.length - 1 ? sortedAll[idx + 1] : undefined;
 const {
-	data: { coverImage, description, ogImage, publishDate, title, updatedDate, tags, draft },
+	data: { coverImage, deck, description, ogImage, publishDate, title, updatedDate, tags, draft },
 	id: slug,
 } = post;
 const socialImage = ogImage ?? `/og-image/${slug}.png`;
 const articleDate = updatedDate?.toISOString() ?? publishDate.toISOString();
 const { remarkPluginFrontmatter } = await render(post);
+
+const t = useTranslations(lang);
+const deckUrl = deck ? withBase(deck) : undefined;
 
 const authorName = siteConfig.profile?.name ?? siteConfig.author;
 const comments = siteConfig.comments;
@@ -134,6 +137,23 @@ const giscusThemes = import.meta.env.PROD
 				<slot />
 			</article>
 
+			{deckUrl && (
+				<section class="deck" aria-label={t("post.deckTitle")}>
+					<div class="deck-frame">
+						<iframe
+							src={deckUrl}
+							title={`${t("post.deckTitle")} — ${title}`}
+							loading="lazy"
+							allow="fullscreen"
+							allowfullscreen
+						></iframe>
+					</div>
+					<p class="deck-link">
+						<a href={deckUrl} rel="noreferrer" target="_blank">{t("post.deckFullscreen")} →</a>
+					</p>
+				</section>
+			)}
+
 			<ShareButtons title={title} url={postUrl} description={description} />
 
 			<WebMentions />
@@ -194,6 +214,24 @@ const giscusThemes = import.meta.env.PROD
 		z-index: 100;
 		pointer-events: none;
 		transition: width 0.05s linear;
+	}
+
+	/* Deck reveal.js exporte (frontmatter `deck`) : ratio 16:9 + lien plein ecran. */
+	.deck { margin: 40px 0 8px; }
+	.deck-frame {
+		position: relative;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		border: 1px solid var(--hairline);
+		border-radius: 4px;
+		overflow: hidden;
+		background: var(--paper);
+	}
+	.deck-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+	.deck-link {
+		font-family: var(--font-mono);
+		font-size: 12.5px;
+		margin: 12px 0 0;
 	}
 
 	.post-cover {
@@ -647,6 +685,43 @@ const giscusThemes = import.meta.env.PROD
 	.post-article figure {
 		margin: 36px 0;
 		padding: 0;
+	}
+	/* Liens en tete d'article (jeu, code source) : boutons discrets sur une ligne. */
+	.post-article .post-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px 14px;
+		margin: 0 0 32px;
+	}
+	.post-article .post-links a {
+		display: inline-block;
+		padding: 7px 14px;
+		border: 1px solid hsl(var(--theme-text) / 0.35);
+		border-radius: 999px;
+		font-family: var(--font-body);
+		font-size: 14px;
+		font-weight: 500;
+		text-decoration: none;
+		color: hsl(var(--theme-text));
+		transition: border-color 0.2s ease, color 0.2s ease;
+	}
+	.post-article .post-links a:hover {
+		border-color: hsl(var(--theme-accent));
+		color: hsl(var(--theme-accent));
+	}
+	/* Legende sous un schema : texte discret, colle a l'image. */
+	.post-article .img-caption {
+		margin: 4px 0 32px;
+		font-size: 14px;
+		line-height: 1.6;
+		color: hsl(var(--theme-text-muted));
+	}
+	.post-article .img-caption code {
+		font-size: 12.5px;
+	}
+	/* Les blocs de code (expressive-code) gardent leur propre marge : pas de double espacement. */
+	.post-article .expressive-code figure {
+		margin: 0;
 	}
 	.post-article figure video,
 	.post-article video {

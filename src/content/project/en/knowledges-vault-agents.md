@@ -40,13 +40,12 @@ tags every objective against the **revised Bloom's taxonomy** and bounds the ses
 tests with CI autograding, reference solution, rubric. The agent is not writing "a course":
 it applies a framework I can defend in front of a teaching board.
 
-**Formatting constraints written down.** Four bullets maximum per slide; a code example
+**A skill giving instructions for concise writing.** Four bullets maximum per slide; a code example
 alone on its slide; a diagram alone on its slide. Those limits take three lines of
-`CLAUDE.md` and make the output consistent from one deck to the next — which no one-off
-prompt achieves.
+`CLAUDE.md` and make the output consistent from one deck to the next.
 
 **Parallel work.** Long jobs — reworking a module, an exam paper, formative assessment
-sheets — run on their own branch in a git worktree, one session each, reviewed and merged
+sheets — run on their own branch, one session each, reviewed and merged
 separately.
 
 ## What the agents built

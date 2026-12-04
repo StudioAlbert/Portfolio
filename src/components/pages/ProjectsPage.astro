@@ -1,7 +1,8 @@
 ---
+import ProjectBand from "@/components/project/ProjectBand.astro";
 import { getProjects } from "@/data/project";
 import type { Lang } from "@/i18n/ui";
-import { getEntrySlug, localizePath, useTranslations } from "@/i18n/utils";
+import { localizePath, useTranslations } from "@/i18n/utils";
 import PageLayout from "@/layouts/Base.astro";
 import { Schema } from "astro-seo-schema";
 
@@ -29,44 +30,62 @@ const projects = await getProjects(lang);
 />
 
 <PageLayout meta={{ title: t("projects.title"), ogImage: t("og.projects") }}>
-	<section class="work" aria-labelledby="work-label">
-		<div class="section-label" id="work-label">{t("projects.title")}</div>
-		<p class="intro">
-			{t("projects.intro")}
-		</p>
-		<ul class="work-list">
-			{projects.map((p) => (
-				<li>
-					<a href={localizePath(`/projects/${getEntrySlug(p.id)}/`, lang)}>
-						<div class="head">
-							<span class="name">{p.data.title}</span>
-							{p.data.stack.length > 0 && (
-								<span class="stack">{p.data.stack.join(" · ")}</span>
-							)}
-							{p.data.featured && <span class="badge">Featured</span>}
-						</div>
-						<p>{p.data.description}</p>
-					</a>
-				</li>
-			))}
-		</ul>
+	<section class="band band--accent projects-hero" aria-labelledby="projects-title">
+		<div class="band-inner">
+			<h1 id="projects-title">{t("projects.title")}</h1>
+			<p class="intro">{t("projects.intro")}</p>
+			<p class="count">{projects.length} {lang === "fr" ? "projets" : "projects"}</p>
+		</div>
 	</section>
+
+	{projects.map((p, i) => <ProjectBand project={p} lang={lang} index={i} startWith="plain" />)}
 </PageLayout>
 
 <style>
-	.work { margin-bottom: 88px; }
-	.intro {
-		font-family: var(--font-body);
-		font-size: 17.5px;
-		line-height: 1.7;
-		color: hsl(var(--theme-text));
-		margin: 0 0 36px;
-		max-width: 60ch;
-		text-wrap: pretty;
+	:global(#main-header) {
+		margin-bottom: 28px;
 	}
-	@media (max-width: 720px) { .intro { font-size: 17px; margin-bottom: 28px; } }
-	@media (max-width: 420px) {
-		.work { margin-bottom: 56px; }
-		.intro { font-size: 16.5px; }
+	:global(.site-footer) {
+		margin-top: 40px;
+	}
+	.projects-hero {
+		padding: 64px 0 68px;
+		text-align: center;
+	}
+	.projects-hero h1 {
+		font-family: var(--font-display);
+		font-size: clamp(38px, 6vw, 60px);
+		font-weight: 700;
+		letter-spacing: -0.03em;
+		line-height: 1;
+		margin: 0 0 18px;
+	}
+	.intro {
+		font-family: var(--font-display);
+		font-size: clamp(18px, 2.4vw, 24px);
+		font-weight: 300;
+		line-height: 1.45;
+		margin: 0 auto 14px;
+		max-width: 40ch;
+		text-wrap: balance;
+	}
+	.count {
+		font-family: var(--font-mono);
+		font-size: 12px;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		margin: 0;
+		opacity: 0.75;
+	}
+	@media (max-width: 720px) {
+		:global(#main-header) {
+			margin-bottom: 18px;
+		}
+		.projects-hero {
+			padding: 44px 0 48px;
+		}
+		:global(.site-footer) {
+			margin-top: 32px;
+		}
 	}
 </style>

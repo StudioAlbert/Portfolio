@@ -18,6 +18,9 @@ const post = defineCollection({
 					src: image(),
 				})
 				.optional(),
+			// Deck reveal.js exporte dans /public/decks/<yyyy-mm>/ ; affiche un iframe 16:9
+			// sous le texte du post. Genere par scripts/export-deck.mjs.
+			deck: z.string().optional(),
 			description: z.string().min(10).max(160),
 			draft: z.boolean().default(false),
 			ogImage: z.string().optional(),

@@ -54,14 +54,13 @@ export const menuLinks: { path: string; key: UIKey }[] = [
 		path: "/resume/",
 		key: "nav.resume",
 	},
-	// Onglet Blog masque pour le moment : les pages /posts/ restent en ligne.
-	// {
-	// 	path: "/posts/",
-	// 	key: "nav.blog",
-	// },
 	{
 		path: "/projects/",
 		key: "nav.projects",
+	},
+	{
+		path: "/posts/",
+		key: "nav.blog",
 	},
 ];
 

@@ -14,21 +14,24 @@ interface Props {
 
 const { page, lang } = Astro.props;
 
+const fr = lang === "fr";
 const meta = {
-	description: "Read my collection of posts and the things that interest me",
-	title: "Posts",
+	description: fr
+		? "Notes de développement et revues techniques de mes projets."
+		: "Dev notes and technical write-ups from my projects.",
+	title: fr ? "Blog" : "Blog",
 };
 
 const paginationProps = {
 	...(page.url.prev && {
 		prevUrl: {
-			text: "← Previous",
+			text: fr ? "← Plus récents" : "← Newer",
 			url: page.url.prev,
 		},
 	}),
 	...(page.url.next && {
 		nextUrl: {
-			text: "Next →",
+			text: fr ? "Plus anciens →" : "Older →",
 			url: page.url.next,
 		},
 	}),
@@ -39,7 +42,7 @@ const totalCount = page.total;
 
 <PageLayout meta={meta}>
 	<section class="writing" aria-labelledby="writing-label">
-		<div class="section-label" id="writing-label">Writing · {totalCount} posts</div>
+		<div class="section-label" id="writing-label">{fr ? `Notes · ${totalCount} articles` : `Notes · ${totalCount} posts`}</div>
 		<div class="timeline">
 			{
 				page.data.map((p, idx) => (
