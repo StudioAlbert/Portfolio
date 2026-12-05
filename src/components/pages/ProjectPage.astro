@@ -31,7 +31,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 ---
 
 <PageLayout
-	meta={{ title: data.title, description: data.description, ogImage: data.ogImage }}
+	meta={{ title: data.title, description: data.description, ogImage: data.ogImage, source: entry.filePath }}
 	alternatePath={hasTranslation ? undefined : "/projects/"}
 >
 	<article class="project">
