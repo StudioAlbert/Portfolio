@@ -72,6 +72,11 @@ export interface SiteMeta {
 	articleDate?: string | undefined;
 	description?: string;
 	ogImage?: string | undefined;
+	/**
+	 * Fichier Markdown source de la page, depuis la racine du repo (`entry.filePath`).
+	 * Écrit dans `<meta name="review-source">` : Review Assistant relie ainsi la page à son fichier.
+	 */
+	source?: string | undefined;
 	title: string;
 }
 
