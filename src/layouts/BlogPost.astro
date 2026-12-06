@@ -80,7 +80,7 @@ const giscusThemes = import.meta.env.PROD
 />
 
 <BaseLayout
-	meta={{ articleDate, description, ogImage: socialImage, title }}
+	meta={{ articleDate, description, ogImage: socialImage, source: post.filePath, title }}
 	alternatePath={hasTranslation ? undefined : "/posts/"}
 >
 	<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>

@@ -24,7 +24,7 @@ const t = useTranslations(lang);
 const currentPath = getNeutralPath(Astro.url);
 
 const {
-	meta: { articleDate, description = t("site.description"), ogImage, title },
+	meta: { articleDate, description = t("site.description"), ogImage, source, title },
 	alternatePath = currentPath,
 } = Astro.props;
 const hreflangPath = alternatePath === currentPath ? currentPath : undefined;
@@ -42,6 +42,7 @@ const hreflangPath = alternatePath === currentPath ? currentPath : undefined;
 			ogImage={ogImage}
 			title={title}
 		/>
+		{source && <meta name="review-source" content={source} />}
 	</head>
 	<body>
 		<SkipLink />
