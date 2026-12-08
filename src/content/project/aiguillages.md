@@ -25,7 +25,7 @@ ogImage: "/og/BannerAiguillages-Epic.png"
 
 ## Le jeu
 
-**Aiguillages** est un petit jeu de gestion ferroviaire. Un train parcourt le réseau en continu : à vous de tracer sa route en temps réel pour qu'il enchaîne le plus de passages en station possible avant la fin du chronomètre.
+**Aiguillages** est un jeu de gestion ferroviaire. Un train parcourt le réseau sans s'arrêter : à vous de tracer sa route en temps réel pour qu'il enchaîne le plus de passages en station possible avant la fin du chronomètre.
 
 ## Comment jouer
 
@@ -36,7 +36,9 @@ Toute l'interaction se fait en **cliquant sur les drapeaux bleus** présents dan
 - **Passage en station** — marque des points.
 - **Chronomètre** — tenez jusqu'à la fin.
 
-Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.
+**Interface (HUD) :** Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.
+
+*Work in progress : passage en station, chronomètre, score et HUD sont encore en cours de réalisation.*
 
 ## Sous le capot
 

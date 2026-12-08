@@ -1,0 +1,217 @@
+{
+  "schema": "review-assistant/1",
+  "document": {
+    "folder": "src-content-project-aiguillages.md",
+    "title": "aiguillages.md",
+    "sourceType": "md",
+    "url": "https://www.studio-albert.com/projects/aiguillages",
+    "file": "src/content/project/aiguillages.md",
+    "published": true
+  },
+  "reviews": [
+    {
+      "id": "2026-12-08-09-56",
+      "startedAt": "2026-12-08T09:56:29+01:00",
+      "lastActivity": "2026-12-08T10:06:59+01:00"
+    }
+  ],
+  "activeReview": "2026-12-08-09-56",
+  "nextNumber": 6,
+  "comments": [
+    {
+      "id": "c-dnf8ckid5zhw",
+      "number": 3,
+      "review": "2026-12-08-09-56",
+      "createdAt": "2026-12-08T10:05:47+01:00",
+      "updatedAt": "2026-12-08T10:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "remplacer par sans s'arreter",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "md",
+      "target": {
+        "endLine": 28,
+        "quote": {
+          "exact": "en continu",
+          "prefix": "re. Un train parcourt le réseau ",
+          "suffix": " : à vous de tracer sa route en "
+        },
+        "rect": {
+          "h": 0.03290180055752497,
+          "w": 0.11071960357711769,
+          "x": 0.7297976378021926,
+          "y": 0.2708946733902735
+        },
+        "section": "Le jeu",
+        "startLine": 28,
+        "view": "rendered"
+      },
+      "drawings": [],
+      "screenshots": {
+        "zone": "c03-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnf8ckid5zhw-1",
+          "author": "Studio Albert",
+          "text": "« en continu » remplacé par « sans s'arrêter » (ligne 28). Reporté aussi dans la version EN (« without stopping »).",
+          "createdAt": "2026-12-08T10:45:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "c-dnf8d3ad0gng",
+      "number": 4,
+      "review": "2026-12-08-09-56",
+      "createdAt": "2026-12-08T10:06:28+01:00",
+      "updatedAt": "2026-12-08T10:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "mettre en gras",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 25,
+          "w": 123.328125,
+          "x": 604.5,
+          "y": 1232.84375
+        },
+        "html": "<p>Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.</p>",
+        "quote": {
+          "exact": "Interface (HUD) :",
+          "prefix": "",
+          "suffix": " Démarrer · Pause · Vitesse ×2, "
+        },
+        "rect": {
+          "h": 58,
+          "w": 573,
+          "x": 605,
+          "y": 1231
+        },
+        "scroll": {
+          "x": 0,
+          "y": 700
+        },
+        "selector": "div.body:nth-of-type(2) > p:nth-of-type(3)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "58.3125px",
+          "line-height": "29.16px",
+          "margin": "0px 0px 22px",
+          "padding": "0px",
+          "width": "572.531px"
+        },
+        "tag": "p",
+        "textExcerpt": "Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1,
+          "height": 917,
+          "width": 1920
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]/p[3]"
+      },
+      "drawings": [],
+      "screenshots": {
+        "element": "c04-element.png",
+        "viewport": "c04-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnf8d3ad0gng-1",
+          "author": "Studio Albert",
+          "text": "« Interface (HUD) : » passé en gras. Reporté aussi dans la version EN.",
+          "createdAt": "2026-12-08T10:45:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "c-dnf8dhiqys3k",
+      "number": 5,
+      "review": "2026-12-08-09-56",
+      "createdAt": "2026-12-08T10:06:59+01:00",
+      "updatedAt": "2026-12-08T10:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "ajouter la précsion \"Work in progress\"",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 112.46875,
+          "w": 572.53125,
+          "x": 604.5,
+          "y": 1174.53125
+        },
+        "html": "<div class=\"body\" data-astro-cid-gkjf3u6o=\"\"><blockquote><p><strong>Énoncé d’examen — démonstrateur pédagogique (prototype).</strong> Support d’examen du module Unity <strong>4FSC0PF002</strong> à la <strong>SAE Institute Genève</strong> : une base de travail que les étudiants complètent (gestion des signaux, chronomètre, score, HUD). L’objectif est l’apprentissage et l’évaluation, pas la rejouabilité.</p></blockquote><h2 id=\"le-jeu\">Le jeu</h2><p><strong>Aiguillages</strong> est un petit jeu de gestion ferroviaire. Un train parcourt le réseau en continu : à vous de tracer sa route en temps réel pour qu’il enchaîne le plus de passages en station possible avant la fin du chronomètre.</p><h2 id=\"comment-jouer\">Comment jouer</h2><p>Toute l’interaction se fait en <strong>cliquant sur les drapeaux bleus</strong> présents dans la scène :</p><ul><li><strong>Drapeau d’un aiguillage</strong> — bascule sa sortie active (indiquée dans la scène).</li><li><strong>Drapeau d’un signal</strong> — arrête ou relâche le train ; il ralentit progressivement et s’arrête au niveau du drapeau.</li><li><strong>Passage en station</strong> — marque des points.</li><li><strong>Chronomètre</strong> — tenez jusqu’à la fin.</li></ul><p>Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.</p><h2 id=\"sous-le-capot\">Sous le capot</h2><p>Le déplacement des trains repose sur le système <strong>Splines</strong> d’Unity : un <code>SplineContainer</code> définit chaque tronçon de voie, et <code>SplineAnimate</code> déplace le train le long du chemin. Les tronçons s’enchaînent dynamiquement au passage des aiguillages.</p><p>Jouable directement dans le navigateur (WebGL), sans installation. Projet réalisé avec Unity — SAE Institute Genève, section Programmation de jeux.</p></div>",
+        "quote": {
+          "exact": "Passage en station — marque des points.\nChronomètre — tenez jusqu’à la fin.\nInterface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 980,
+          "w": 573,
+          "x": 605,
+          "y": 591
+        },
+        "scroll": {
+          "x": 0,
+          "y": 700
+        },
+        "selector": "div.body:nth-of-type(2)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "980.328px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "572.531px"
+        },
+        "tag": "div",
+        "textExcerpt": "Énoncé d’examen — démonstrateur pédagogique (prototype). Support d’examen du module Unity 4FSC0PF002 à la SAE Institute Genève : une base de travail que les étudiants complètent (gestion des signaux, chronomètre, score, HUD). L’objectif est",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1,
+          "height": 917,
+          "width": 1920
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]"
+      },
+      "drawings": [],
+      "screenshots": {
+        "element": "c05-element.png",
+        "viewport": "c05-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnf8dhiqys3k-1",
+          "author": "Studio Albert",
+          "text": "Ajout d'une ligne en italique sous le HUD : « Work in progress : passage en station, chronomètre, score et HUD sont encore en cours de réalisation. » Reporté aussi dans la version EN.",
+          "createdAt": "2026-12-08T10:45:00+01:00"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-08T10:45:00+01:00"
+}

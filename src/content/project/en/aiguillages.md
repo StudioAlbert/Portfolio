@@ -25,7 +25,7 @@ ogImage: "/og/BannerAiguillages-Epic.png"
 
 ## The game
 
-**Aiguillages** ("railway switches") is a small railway management game. A train runs across the network continuously: it is up to you to plot its route in real time so it chains as many station stops as possible before the timer runs out.
+**Aiguillages** ("railway switches") is a small railway management game. A train runs across the network without stopping: it is up to you to plot its route in real time so it chains as many station stops as possible before the timer runs out.
 
 ## How to play
 
@@ -36,7 +36,9 @@ Everything happens by **clicking the blue flags** placed around the scene:
 - **Station stop** — scores points.
 - **Timer** — hold out until the end.
 
-Interface (HUD): Start · Pause · Speed ×2, with the timer and score shown in real time.
+**Interface (HUD):** Start · Pause · Speed ×2, with the timer and score shown in real time.
+
+*Work in progress: station stops, timer, score and HUD are still being built.*
 
 ## Under the hood
 
