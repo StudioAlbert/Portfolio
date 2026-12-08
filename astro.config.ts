@@ -23,8 +23,8 @@ import rehypeExternalLinks from "rehype-external-links";
 import rehypeKatex from "rehype-katex";
 import rehypeUnwrapImages from "rehype-unwrap-images";
 
-// Defaults to root; the deploy workflow sets BASE_PATH for subpath hosts
-// (GitHub Pages project sites). See "Base path" in the README.
+// Defaults to root; the deploy workflow sets BASE_PATH from configure-pages
+// (empty with the custom domain, so the site stays at "/").
 const BASE_PATH = process.env.BASE_PATH || "/";
 const START_URL = BASE_PATH.endsWith("/") ? BASE_PATH : `${BASE_PATH}/`;
 

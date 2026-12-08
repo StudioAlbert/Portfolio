@@ -148,17 +148,7 @@ Code-block themes are configured separately in `expressiveCodeOptions` in `site.
 
 ## Deploying
 
-Output is a static `dist/` directory that deploys anywhere serving files: Cloudflare Pages, Netlify, Vercel, GitHub
-Pages, S3 + CloudFront. Build command: `pnpm build`. Output directory: `dist`.
-
-### Base path
-
-Defaults to root (`/`) — no config needed for local dev, Netlify, Vercel, Cloudflare Pages, a custom domain, or a
-GitHub Pages **user** site. The whole site (links, assets, feeds, OG/canonical, manifest, Markdown links) is base-aware.
-
-For a GitHub Pages **project** site (served from `/repo/`), the bundled `.github/workflows/deploy.yml` detects the
-subpath and configures it automatically; the only manual step is **Settings → Pages → Source: GitHub Actions**. For a
-subpath on any other host, build with `BASE_PATH=/sub pnpm build`.
+Push to `main` → GitHub Actions ([deploy.yml](.github/workflows/deploy.yml)) → GitHub Pages (www.studio-albert.com).
 
 ## Pulling theme updates
 
