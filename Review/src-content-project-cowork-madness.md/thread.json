@@ -1,0 +1,27 @@
+{
+  "schema": "review-assistant/1",
+  "document": {
+    "folder": "src-content-project-cowork-madness.md",
+    "title": "cowork-madness.md",
+    "sourceType": "md",
+    "url": "https://www.studio-albert.com/projects/cowork-madness",
+    "file": "src/content/project/cowork-madness.md",
+    "published": true
+  },
+  "reviews": [
+    {
+      "id": "2026-12-07-17-08",
+      "startedAt": "2026-12-07T17:08:59+01:00",
+      "lastActivity": "2026-12-07T17:08:59+01:00"
+    },
+    {
+      "id": "2026-12-08-10-04",
+      "startedAt": "2026-12-08T10:04:11+01:00",
+      "lastActivity": "2026-12-08T10:04:26+01:00"
+    }
+  ],
+  "activeReview": "2026-12-08-10-04",
+  "nextNumber": 4,
+  "comments": [],
+  "updatedAt": "2026-12-08T10:46:50+01:00"
+}

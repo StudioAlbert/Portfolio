@@ -1,0 +1,164 @@
+{
+  "comments": [
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-08T10:06:28+01:00",
+      "drawings": [],
+      "id": "c-dnf8d3ad0gng",
+      "number": 4,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-08T10:45:00+01:00",
+          "id": "r-dnf8d3ad0gng-1",
+          "text": "« Interface (HUD) : » passé en gras. Reporté aussi dans la version EN."
+        }
+      ],
+      "review": "2026-12-08-09-56",
+      "screenshots": {
+        "element": "c04-element.png",
+        "viewport": "c04-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 25,
+          "w": 123.328125,
+          "x": 604.5,
+          "y": 1232.84375
+        },
+        "html": "<p>Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.</p>",
+        "quote": {
+          "exact": "Interface (HUD) :",
+          "prefix": "",
+          "suffix": " Démarrer · Pause · Vitesse ×2, "
+        },
+        "rect": {
+          "h": 58,
+          "w": 573,
+          "x": 605,
+          "y": 1231
+        },
+        "scroll": {
+          "x": 0,
+          "y": 700
+        },
+        "selector": "div.body:nth-of-type(2) > p:nth-of-type(3)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "58.3125px",
+          "line-height": "29.16px",
+          "margin": "0px 0px 22px",
+          "padding": "0px",
+          "width": "572.531px"
+        },
+        "tag": "p",
+        "textExcerpt": "Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1,
+          "height": 917,
+          "width": 1920
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]/p[3]"
+      },
+      "text": "mettre en gras",
+      "updatedAt": "2026-12-08T10:45:00+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-08T10:06:59+01:00",
+      "drawings": [],
+      "id": "c-dnf8dhiqys3k",
+      "number": 5,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-08T10:45:00+01:00",
+          "id": "r-dnf8dhiqys3k-1",
+          "text": "Ajout d'une ligne en italique sous le HUD : « Work in progress : passage en station, chronomètre, score et HUD sont encore en cours de réalisation. » Reporté aussi dans la version EN."
+        }
+      ],
+      "review": "2026-12-08-09-56",
+      "screenshots": {
+        "element": "c05-element.png",
+        "viewport": "c05-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 112.46875,
+          "w": 572.53125,
+          "x": 604.5,
+          "y": 1174.53125
+        },
+        "html": "<div class=\"body\" data-astro-cid-gkjf3u6o=\"\"><blockquote><p><strong>Énoncé d’examen — démonstrateur pédagogique (prototype).</strong> Support d’examen du module Unity <strong>4FSC0PF002</strong> à la <strong>SAE Institute Genève</strong> : une base de travail que les étudiants complètent (gestion des signaux, chronomètre, score, HUD). L’objectif est l’apprentissage et l’évaluation, pas la rejouabilité.</p></blockquote><h2 id=\"le-jeu\">Le jeu</h2><p><strong>Aiguillages</strong> est un petit jeu de gestion ferroviaire. Un train parcourt le réseau en continu : à vous de tracer sa route en temps réel pour qu’il enchaîne le plus de passages en station possible avant la fin du chronomètre.</p><h2 id=\"comment-jouer\">Comment jouer</h2><p>Toute l’interaction se fait en <strong>cliquant sur les drapeaux bleus</strong> présents dans la scène :</p><ul><li><strong>Drapeau d’un aiguillage</strong> — bascule sa sortie active (indiquée dans la scène).</li><li><strong>Drapeau d’un signal</strong> — arrête ou relâche le train ; il ralentit progressivement et s’arrête au niveau du drapeau.</li><li><strong>Passage en station</strong> — marque des points.</li><li><strong>Chronomètre</strong> — tenez jusqu’à la fin.</li></ul><p>Interface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.</p><h2 id=\"sous-le-capot\">Sous le capot</h2><p>Le déplacement des trains repose sur le système <strong>Splines</strong> d’Unity : un <code>SplineContainer</code> définit chaque tronçon de voie, et <code>SplineAnimate</code> déplace le train le long du chemin. Les tronçons s’enchaînent dynamiquement au passage des aiguillages.</p><p>Jouable directement dans le navigateur (WebGL), sans installation. Projet réalisé avec Unity — SAE Institute Genève, section Programmation de jeux.</p></div>",
+        "quote": {
+          "exact": "Passage en station — marque des points.\nChronomètre — tenez jusqu’à la fin.\nInterface (HUD) : Démarrer · Pause · Vitesse ×2, avec chronomètre et score affichés en temps réel.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 980,
+          "w": 573,
+          "x": 605,
+          "y": 591
+        },
+        "scroll": {
+          "x": 0,
+          "y": 700
+        },
+        "selector": "div.body:nth-of-type(2)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "980.328px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "572.531px"
+        },
+        "tag": "div",
+        "textExcerpt": "Énoncé d’examen — démonstrateur pédagogique (prototype). Support d’examen du module Unity 4FSC0PF002 à la SAE Institute Genève : une base de travail que les étudiants complètent (gestion des signaux, chronomètre, score, HUD). L’objectif est",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1,
+          "height": 917,
+          "width": 1920
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]"
+      },
+      "text": "ajouter la précsion \"Work in progress\"",
+      "updatedAt": "2026-12-08T10:45:00+01:00"
+    }
+  ],
+  "document": {
+    "file": "src/content/project/aiguillages.md",
+    "folder": "src-content-project-aiguillages.md",
+    "published": true,
+    "sourceType": "md",
+    "title": "aiguillages.md",
+    "url": "https://www.studio-albert.com/projects/aiguillages"
+  },
+  "review": "2026-12-08-09-56",
+  "schema": "review-assistant/1"
+}

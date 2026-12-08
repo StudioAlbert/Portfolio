@@ -1,0 +1,22 @@
+{
+  "schema": "review-assistant/1",
+  "document": {
+    "folder": "project-en-aiguillages.md",
+    "title": "Aiguillages — Train Dispatch | Sebastien Albert",
+    "sourceType": "md",
+    "url": "https://www.studio-albert.com/en/projects/aiguillages",
+    "file": "src/content/project/en/aiguillages.md",
+    "published": true
+  },
+  "reviews": [
+    {
+      "id": "2026-12-08-10-13",
+      "startedAt": "2026-12-08T10:13:37+01:00",
+      "lastActivity": "2026-12-08T10:13:37+01:00"
+    }
+  ],
+  "activeReview": "2026-12-08-10-13",
+  "nextNumber": 2,
+  "comments": [],
+  "updatedAt": "2026-12-08T10:14:00+01:00"
+}

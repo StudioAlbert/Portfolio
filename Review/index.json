@@ -1,0 +1,9 @@
+{
+  "documents": {
+    "file:src/content/page/resume.md": "src-content-page-resume",
+    "file:src/content/project/aiguillages.md": "src-content-project-aiguillages.md",
+    "file:src/content/project/cowork-madness.md": "src-content-project-cowork-madness.md",
+    "file:src/content/project/en/aiguillages.md": "project-en-aiguillages.md",
+    "file:src/content/project/spreads.md": "src-content-project-spreads.md"
+  }
+}

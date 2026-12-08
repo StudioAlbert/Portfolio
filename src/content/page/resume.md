@@ -15,7 +15,6 @@ Background mixte : développement logiciel (informatique industrielle, vision pa
 	- Gameplay, NPC Programming, Génération procédurale, VR / AR / XR, systèmes temps réel
 - **Vision par ordinateur** — OpenCV (traitement d'image, mesure)
 - **Autres langages & frameworks** — WinDev, JavaScript / P5.js, Processing
-- **Post-processing** — Suite Adobe vidéo, Da Vinci
 - **Modélisation 3D** — Maya, Softimage XSI
 - Pédagogie, encadrement de projets, gestion de projet, coordination
 

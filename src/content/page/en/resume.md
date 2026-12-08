@@ -15,7 +15,6 @@ Mixed background: software development (industrial computing, computer vision �
 	- Gameplay, NPC programming, procedural generation, VR / AR / XR, real-time systems
 - **Computer vision** — OpenCV (image processing, measurement)
 - **Other languages & frameworks** — WinDev, JavaScript / P5.js, Processing
-- **Post-production** — Adobe video suite, DaVinci Resolve
 - **3D modelling** — Maya, Softimage XSI
 - Teaching, project supervision, project management, coordination
 

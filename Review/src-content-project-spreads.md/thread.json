@@ -1,0 +1,21 @@
+{
+  "schema": "review-assistant/1",
+  "document": {
+    "folder": "src-content-project-spreads.md",
+    "title": "spreads.md",
+    "sourceType": "md",
+    "file": "src/content/project/spreads.md",
+    "published": false
+  },
+  "reviews": [
+    {
+      "id": "2026-12-08-09-57",
+      "startedAt": "2026-12-08T09:57:05+01:00",
+      "lastActivity": "2026-12-08T09:57:05+01:00"
+    }
+  ],
+  "activeReview": "2026-12-08-09-57",
+  "nextNumber": 2,
+  "comments": [],
+  "updatedAt": "2026-12-08T10:15:04+01:00"
+}

@@ -19,50 +19,6 @@
   "nextNumber": 6,
   "comments": [
     {
-      "id": "c-dnf8ckid5zhw",
-      "number": 3,
-      "review": "2026-12-08-09-56",
-      "createdAt": "2026-12-08T10:05:47+01:00",
-      "updatedAt": "2026-12-08T10:45:00+01:00",
-      "author": "Studio Albert",
-      "status": "resolved",
-      "text": "remplacer par sans s'arreter",
-      "references": {
-        "text": "",
-        "images": []
-      },
-      "source": "md",
-      "target": {
-        "endLine": 28,
-        "quote": {
-          "exact": "en continu",
-          "prefix": "re. Un train parcourt le réseau ",
-          "suffix": " : à vous de tracer sa route en "
-        },
-        "rect": {
-          "h": 0.03290180055752497,
-          "w": 0.11071960357711769,
-          "x": 0.7297976378021926,
-          "y": 0.2708946733902735
-        },
-        "section": "Le jeu",
-        "startLine": 28,
-        "view": "rendered"
-      },
-      "drawings": [],
-      "screenshots": {
-        "zone": "c03-zone.png"
-      },
-      "replies": [
-        {
-          "id": "r-dnf8ckid5zhw-1",
-          "author": "Studio Albert",
-          "text": "« en continu » remplacé par « sans s'arrêter » (ligne 28). Reporté aussi dans la version EN (« without stopping »).",
-          "createdAt": "2026-12-08T10:45:00+01:00"
-        }
-      ]
-    },
-    {
       "id": "c-dnf8d3ad0gng",
       "number": 4,
       "review": "2026-12-08-09-56",
@@ -131,9 +87,9 @@
       "replies": [
         {
           "id": "r-dnf8d3ad0gng-1",
+          "createdAt": "2026-12-08T10:45:00+01:00",
           "author": "Studio Albert",
-          "text": "« Interface (HUD) : » passé en gras. Reporté aussi dans la version EN.",
-          "createdAt": "2026-12-08T10:45:00+01:00"
+          "text": "« Interface (HUD) : » passé en gras. Reporté aussi dans la version EN."
         }
       ]
     },
@@ -206,12 +162,12 @@
       "replies": [
         {
           "id": "r-dnf8dhiqys3k-1",
+          "createdAt": "2026-12-08T10:45:00+01:00",
           "author": "Studio Albert",
-          "text": "Ajout d'une ligne en italique sous le HUD : « Work in progress : passage en station, chronomètre, score et HUD sont encore en cours de réalisation. » Reporté aussi dans la version EN.",
-          "createdAt": "2026-12-08T10:45:00+01:00"
+          "text": "Ajout d'une ligne en italique sous le HUD : « Work in progress : passage en station, chronomètre, score et HUD sont encore en cours de réalisation. » Reporté aussi dans la version EN."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-08T10:45:00+01:00"
+  "updatedAt": "2026-12-08T10:48:34+01:00"
 }
