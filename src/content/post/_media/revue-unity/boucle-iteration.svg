@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" font-family="Inter, Segoe UI, system-ui, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="hi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="hr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E30613"/></marker></defs>
+<rect width="760" height="600" fill="#ffffff"/>
+<path d="M480.7,138.0 A195,195 0 0 1 547.0,204.3" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" marker-end="url(#hi)"/>
+<path d="M547.0,405.7 A195,195 0 0 1 480.7,472.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" marker-end="url(#hi)"/>
+<path d="M279.3,472.0 A195,195 0 0 1 213.0,405.7" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" marker-end="url(#hi)"/>
+<path d="M213.0,204.3 A195,195 0 0 1 279.3,138.0" fill="none" stroke="#E30613" stroke-width="3" stroke-linecap="round" marker-end="url(#hr)"/>
+<circle cx="380.0" cy="110.0" r="82" fill="#E30613" stroke="#E30613" stroke-width="2.5"/>
+<text x="380.0" y="104.0" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">Revue</text>
+<text x="380.0" y="124.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">l'agent applique</text>
+<text x="380.0" y="140.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">le skill</text>
+<circle cx="575.0" cy="305.0" r="82" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="575.0" y="299.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1a1a1a">Rapport</text>
+<text x="575.0" y="319.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">publié dans un</text>
+<text x="575.0" y="335.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">doc commentable</text>
+<circle cx="380.0" cy="500.0" r="82" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="380.0" y="494.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1a1a1a">Commentaires</text>
+<text x="380.0" y="514.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">constat faux,</text>
+<text x="380.0" y="530.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">trop sévère…</text>
+<circle cx="185.0" cy="305.0" r="82" fill="#E30613" stroke="#E30613" stroke-width="2.5"/>
+<text x="185.0" y="299.0" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">Skill corrigé</text>
+<text x="185.0" y="319.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">la règle est</text>
+<text x="185.0" y="335.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">reportée</text>
+<text x="380.0" y="299.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1a1a1a">Chaque revue</text>
+<text x="380.0" y="321.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1a1a1a">améliore la suivante</text>
+</svg>
