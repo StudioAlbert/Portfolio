@@ -26,11 +26,14 @@ Unity 6 adds data binding, which pulls this split towards MVVM (Model-View-ViewM
 - **View model**: one component per displayable object, read by the bindings
 - **Presenter**: minimal code that only picks which view model a panel shows
 
-The HUD, the cards and the overhead panels contain almost no UI code. Each screen binds to a view model in UI Builder, converter groups turn numbers into widths and colours, and a small presenter only decides which view model a panel shows.
-
-![Data chain: gameplay state, view model, converter group, UXML panel; below, FocusController and a presenter that swaps the panel's source](../_media/cowork-madness/en/ui-binding.svg)
+![Data chain: gameplay state, view model and converters feed the UXML panel; below, FocusController and a presenter that swaps the panel's source](../_media/cowork-madness/en/ui-binding.svg)
 
 Data flows left to right through bindings. The only imperative code is the presenter swapping the panel's data source.
+
+One view model can feed several views. A coworker's card, the overhead panel above their head and their row in a machine's occupant list all bind to `CoworkerViewModel`. Adding a view needs no code: build it in UI Builder and declare its bindings there.
+
+![One view model, many views: CoworkerViewModel feeds NpcCard, Coworker_Overhead and MachineRow; ActionnablePlaceViewModel feeds MachineCard, Place_Overhead and the indicators](../_media/cowork-madness/en/ui-viewmodel-views.svg)
+<p class="img-caption">Views declare their bindings; the view model doesn't know them and never changes when one is added.</p>
 
 ## The view model
 
@@ -50,6 +53,11 @@ Bindings are set up in UI Builder, without writing code. Pick an element, choose
 One field can drive several properties. The morale bar binds the single float `MoraleRatio` to both its width and its background colour, through the same `Ratio` converter group.
 
 ## Converter groups
+
+A converter adapts a value from one type to one or more others: here, a float from 0 to 1 becomes a colour, a width or a text. It isn't tied to a specific property. You write it once, and every property that needs it reuses it: one piece of code, three outputs, as many bars as you like.
+
+![One conversion code: the view model provides a float, the Ratio group turns it into a colour, a width or a text, and these outputs feed n bars](../_media/cowork-madness/en/ui-converter-group.svg)
+<p class="img-caption">The <code>Ratio</code> group is written once and serves every bar in the UI.</p>
 
 `GenericConverters` registers five named groups: `Ratio`, `Enabled`, `EnabledBg`, `DisplayStyle` and `Visibility`. A group can hold several converters for the same source type; UI Toolkit picks the one whose output matches the bound property.
 
@@ -86,12 +94,6 @@ occupancyList?.SetBinding("itemsSource", new DataBinding
     bindingMode = BindingMode.ToTarget
 });
 ```
-
-## Theme and editor tools
-
-The USS is split into tokens (colours, spacing, sizing, text), base rules and `cm-` prefixed components (`cm-card`, `cm-meter`, `cm-chip`). The custom inspectors for `GoalMotor` and `QueueCandidate` are UXML too and bind to the same `[CreateProperty]` members.
-
-One lesson from them: a binding could not read an enum through an interface, so `QueueCandidate` exposes `ProcessStatusLabel` as a string.
 
 ## Takeaways
 

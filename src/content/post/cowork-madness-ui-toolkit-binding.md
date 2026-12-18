@@ -26,11 +26,14 @@ Unity 6 ajoute le data binding, qui rapproche ce découpage de MVVM (Model-View-
 - **View model** : un composant par objet affichable, lu par les bindings
 - **Presenter** : un code minimal, qui choisit seulement quel view model un panneau affiche
 
-Le HUD, les fiches et les infobulles ne contiennent presque pas de code UI. Chaque écran se lie à un view model dans UI Builder, des groupes de convertisseurs transforment les nombres en largeurs et en couleurs, et un petit presenter décide seulement quel view model un panneau affiche.
-
-![Chaîne de données : état du gameplay, view model, convertisseurs, panneau UXML ; en dessous, FocusController et presenter qui change la source du panneau](./_media/cowork-madness/fr/ui-binding.svg)
+![Chaîne de données : état du gameplay, view model et convertisseurs alimentent le panneau UXML ; en dessous, FocusController et presenter qui change la source du panneau](./_media/cowork-madness/fr/ui-binding.svg)
 
 Les données circulent de gauche à droite par les bindings. Le seul code impératif est le presenter qui change la source de données du panneau.
+
+Un même view model peut alimenter plusieurs vues. La fiche d'un coworker, la bulle au-dessus de sa tête et sa ligne dans la liste des occupants d'une machine se lient toutes à `CoworkerViewModel`. Ajouter une vue ne demande aucun code : on la construit dans UI Builder et on y déclare ses bindings.
+
+![Un view model, plusieurs vues : CoworkerViewModel alimente NpcCard, Coworker_Overhead et MachineRow ; ActionnablePlaceViewModel alimente MachineCard, Place_Overhead et les indicateurs](./_media/cowork-madness/fr/ui-viewmodel-views.svg)
+<p class="img-caption">Les vues déclarent leurs bindings ; le view model ne les connaît pas et ne change jamais quand on en ajoute une.</p>
 
 ## Le view model
 
@@ -50,6 +53,11 @@ Les bindings se posent dans UI Builder, sans écrire de code. On sélectionne un
 Un même champ peut alimenter plusieurs propriétés. La jauge de moral lie le seul float `MoraleRatio` à sa largeur et à sa couleur de fond, en passant par le même groupe de convertisseurs `Ratio`.
 
 ## Les groupes de convertisseurs
+
+Un convertisseur adapte une valeur d'un type vers un ou plusieurs autres : ici, un float entre 0 et 1 devient une couleur, une largeur ou un texte. Il ne s'attache pas à une propriété précise. On l'écrit une fois, et toutes les propriétés qui en ont besoin le réutilisent : un seul code, trois sorties, autant de barres qu'on veut.
+
+![Un seul code de conversion : le view model fournit un float, le groupe Ratio le convertit en couleur, en largeur ou en texte, et ces sorties alimentent n barres](./_media/cowork-madness/fr/ui-converter-group.svg)
+<p class="img-caption">Le groupe <code>Ratio</code> est écrit une fois et sert toutes les barres de l'interface.</p>
 
 `GenericConverters` enregistre cinq groupes nommés : `Ratio`, `Enabled`, `EnabledBg`, `DisplayStyle` et `Visibility`. Un groupe peut contenir plusieurs convertisseurs pour le même type source ; UI Toolkit choisit celui dont la sortie correspond à la propriété liée.
 
@@ -86,12 +94,6 @@ occupancyList?.SetBinding("itemsSource", new DataBinding
     bindingMode = BindingMode.ToTarget
 });
 ```
-
-## Thème et outils éditeur
-
-Le USS est découpé en tokens (couleurs, espacements, tailles, texte), règles de base et composants préfixés `cm-` (`cm-card`, `cm-meter`, `cm-chip`). Les inspecteurs custom de `GoalMotor` et `QueueCandidate` sont eux aussi en UXML et se lient aux mêmes membres `[CreateProperty]`.
-
-Une leçon au passage : un binding n'arrivait pas à lire un enum à travers une interface, donc `QueueCandidate` expose `ProcessStatusLabel` sous forme de chaîne.
 
 ## À retenir
 
