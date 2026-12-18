@@ -10,66 +10,40 @@ tags: ["cowork madness", "unity", "unity behavior", "ai", "devlog"]
 
 [Cowork Madness](/en/projects/cowork-madness/) is an office management sim I'm prototyping in Unity 6: autonomous coworkers queue for desks, coffee and toilets while the player keeps the machines running. This post covers how a coworker decides what to do.
 
-A coworker's brain has two halves. A `GoalMotor` component decides *what* the coworker wants; a Unity Behavior graph decides *how* to get it, using custom action nodes that talk to the places. An earlier hand-written GOAP planner was archived in favour of this simpler split.
+A coworker's brain has two halves. A `GoalMotor` component decides *what* the coworker wants; a Unity Behavior graph decides *how* to get it, using custom action nodes.
 
 ![AI loop: the GoalMotor provides the goal, the graph picks a place, runs the visit, then triggers the outcome event that resets the goal](../_media/cowork-madness/en/coworker-ai.svg)
 
 The graph asks the motor for a goal, visits a place, and reports the outcome. The outcome resets the goal so another one can win next time.
 
-## The coworker prefab
-
-- `GoalMotor`: goal priorities that grow over time
-- `BehaviorGraphAgent`: runs the `NPC` graph and its `NPCPlaceProcess` subgraph
-- `QueueCandidate` + `NavMeshAgent`: queue position and movement
-- `Morale`, `Wallet`, `Bonuses`: what a visit pays out
-- `CoworkerViewModel`: what the UI shows
-
 ## The goal motor
 
 Each goal type has a priority that rises linearly at its own rate. The coworker always wants the goal with the highest priority, and a finished visit resets that goal's priority.
 
-```csharp
-void Awake()
-{
-    Moods.Add(new Goal(GoalType.Idle, 0.1f));
-    Moods.Add(new Goal(GoalType.Work, 1));
-    Moods.Add(new Goal(GoalType.Break, 0));
-    // TODO : Implement real social goals and places
-}
+<iframe class="post-embed" src="https://link.excalidraw.com/readonly/ryNtR5UYn3ve7Z52cIBs?darkMode=true" width="100%" height="450" style="border: none;" loading="lazy" title="Goal priorities over time"></iframe>
 
-public GoalType GetBestGoalType()
-    => Moods.OrderByDescending(g => g.Priority).First().Type;
-```
-
-This gives a readable rhythm with four tuning values: a coworker starts by working, drifts toward a break as `Break` catches up, then comes back to work. `GoalType` is a `[BlackboardEnum]`, so the graph can store and compare it.
+`GoalType` is a `[BlackboardEnum]`, so the graph can store and compare it.
 
 ## The main graph
 
-The `NPC` graph loops over one decision:
+The `NPC` graph loops over one decision. After a short wait (`Latency`), *Set Goal from Motor* copies the best goal to the blackboard, then *GetBestPlace* asks the `ActionnablePlaceProvider` for a place of that type. If both the goal and the place are valid, the graph runs the visit, the `NPCPlaceProcess` subgraph.
 
-1. *Set Goal from Motor* copies the best goal to the blackboard
-2. *GetBestPlace* asks the `ActionnablePlaceProvider` for a place of that type
-3. *Run Subgraph* runs `NPCPlaceProcess` on that place
-4. *Trigger Event* raises `ActionSucceed` or `ActionFailed` with the goal
+<div class="img-row">
 
-Two *Start On Event Message* branches in the same graph handle those events: *UpdateMorale* pays the reward (or the penalty), and *ResetGoalPriority* drops the goal back so another one can win.
+![NPC graph: wait, goal from the GoalMotor, best place, then the visit if the goal and the place are valid](../_media/cowork-madness/en/coworker-ai-npc-graph.png)
 
-## The place subgraph
+![NPCPlaceProcess subgraph: go to the place, Fail If "Place not functional", register, queue, process, send GoalSucceed or GoalFailed, unregister](../_media/cowork-madness/en/coworker-ai-place-subgraph.png)
 
-`NPCPlaceProcess` is the visit itself: set the current place, register to its queue, walk to the entry, wait in line, process, unregister. An *Abort* node watches the *Place not functional* condition, so a coworker leaves as soon as the machine breaks down.
+</div>
+<p class="img-caption">Left, the main <code>NPC</code> graph; right, the <code>NPCPlaceProcess</code> visit.</p>
 
-```csharp
-[Condition(name: "Place not functional", story: "[CurrentPlace] not functional", category: "Coworkers")]
-public partial class PlaceNotFunctionalCondition : Condition
-{
-    [SerializeReference] public BlackboardVariable<ActionnablePlace> _currentPlace;
-    public override bool IsTrue() => !_currentPlace.Value.Functional;
-}
-```
+The visit ends by sending `GoalSucceed` or `GoalFailed`. Two *Start On Event Message* branches in the main graph handle those outcomes: *UpdateMorale* pays the reward (or the penalty), and *ResetGoalPriority* drops the goal back so another one can win.
 
 ## Custom nodes stay small
 
-There are fifteen custom nodes, each a few lines with a `[NodeDescription]` story, so the graph reads like sentences: *"[Self] makes the queue in this [Place]"*. Nodes hold no rules; they call the components. `PlaceMakeQueueAction`, for example, only moves the agent and asks the queue.
+There are fifteen custom nodes, each a few lines with a `[NodeDescription]` story. Nodes hold no rules; they call the components.
+
+`PlaceMakeQueueAction`, for example, only moves the agent and asks the queue.
 
 ```csharp
 protected override Status OnUpdate()
@@ -89,12 +63,10 @@ protected override Status OnUpdate()
 
 ## Rewards
 
-A place builds a `Reward` from its `RewardProfile`, minus a morale penalty when it is degraded. *UpdateMorale* hands it to `Morale` and `Wallet`; both apply the coworker's `Bonuses` on success. The wallet feeds a shared `WalletCollector`, which is the money the player spends on repairs.
+Rewards are triggered by events and stored in profiles, so each machine and each coworker can get its own situation. Machine bonuses and penalties use the same ones as the coworkers', and they stack.
 
 ## Takeaways
 
 Keep the "what" in plain C# that is easy to tune and test, and the "how" in a graph that designers can read.
-
-Known next steps: a `Social` goal with matching places, and calling `SetDestination` only when the target changes instead of every frame.
 
 *Previous: [runtime data binding in UI Toolkit](/en/posts/cowork-madness-ui-toolkit-binding/). Next: [places, queues and goals](/en/posts/cowork-madness-places-queues/).*

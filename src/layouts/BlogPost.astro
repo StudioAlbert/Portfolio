@@ -719,6 +719,25 @@ const giscusThemes = import.meta.env.PROD
 	.post-article .img-caption code {
 		font-size: 12.5px;
 	}
+	/* Deux captures cote a cote (passent l'une sous l'autre sur petit ecran). */
+	.post-article .img-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px;
+		align-items: flex-start;
+		margin: 32px 0 0;
+	}
+	.post-article .img-row > p,
+	.post-article .img-row > img {
+		flex: 1 1 260px;
+		min-width: 0;
+		margin: 0;
+	}
+	.post-article .img-row > p img,
+	.post-article .img-row > img {
+		width: 100%;
+		height: auto;
+	}
 	/* Les blocs de code (expressive-code) gardent leur propre marge : pas de double espacement. */
 	.post-article .expressive-code figure {
 		margin: 0;
