@@ -111,6 +111,8 @@ const project = defineCollection({
 			docsUrl: z.string().url().optional(),
 			featured: z.boolean().default(false),
 			draft: z.boolean().default(false),
+			// true : page retirée partout, y compris sur le site de brouillon (contenu remplacé par une autre page).
+			hidden: z.boolean().default(false),
 		}),
 });
 
