@@ -4,7 +4,7 @@
     "folder": "src-content-project-cowork-madness.md",
     "title": "cowork-madness.md",
     "sourceType": "md",
-    "url": "https://www.studio-albert.com/projects/cowork-madness",
+    "url": "http://localhost:3001/projects/cowork-madness",
     "file": "src/content/project/cowork-madness.md",
     "published": true
   },
@@ -18,10 +18,981 @@
       "id": "2026-12-08-10-04",
       "startedAt": "2026-12-08T10:04:11+01:00",
       "lastActivity": "2026-12-08T10:04:26+01:00"
+    },
+    {
+      "id": "2026-12-10-12-58",
+      "startedAt": "2026-12-10T12:58:08+01:00",
+      "lastActivity": "2026-12-10T13:36:06+01:00"
+    },
+    {
+      "id": "2026-12-18-14-27",
+      "startedAt": "2026-12-18T14:27:33+01:00",
+      "lastActivity": "2026-12-18T15:45:26+01:00"
+    },
+    {
+      "id": "2026-12-18-23-11",
+      "startedAt": "2026-12-18T23:11:31+01:00",
+      "lastActivity": "2026-12-18T23:11:31+01:00"
     }
   ],
-  "activeReview": "2026-12-08-10-04",
-  "nextNumber": 4,
-  "comments": [],
-  "updatedAt": "2026-12-08T10:46:50+01:00"
+  "activeReview": "2026-12-18-23-11",
+  "nextNumber": 17,
+  "comments": [
+    {
+      "id": "c-dnh19mhky8g0",
+      "number": 4,
+      "review": "2026-12-10-12-58",
+      "createdAt": "2026-12-10T12:58:08+01:00",
+      "updatedAt": "2026-12-10T13:08:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "add here an itch.io card for this project\nhttps://the-real-studio-albert.itch.io/coworking-madness",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 24,
+          "w": 724.0000305175781,
+          "x": 398.3999938964844,
+          "y": 851.3999938964844
+        },
+        "rect": {
+          "h": 24,
+          "w": 724.0000305175781,
+          "x": 398.3999938964844,
+          "y": 851.3999938964844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 500
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c04-viewport.png",
+        "zone": "c04-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnh19mhky8g0-1",
+          "createdAt": "2026-12-10T13:08:00+01:00",
+          "author": "Studio Albert",
+          "text": "Carte itch.io (widget d'embed 552×167, couleurs itch : fond 503D2E, texte F0ECC9, liens 4FD4D6, bordure 594e45) ajoutée en tête du corps, entre la galerie et le premier paragraphe. Reporté aussi dans la version EN."
+        }
+      ]
+    },
+    {
+      "id": "c-dnh22p4hxtcc",
+      "number": 5,
+      "review": "2026-12-10-12-58",
+      "createdAt": "2026-12-10T13:36:06+01:00",
+      "updatedAt": "2026-12-18T14:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "thsi linl is broken and drives to this\nhttps://itch.io/embed/5089862?bg_color=503D2E&fg_color=F0ECC9&link_color=4FD4D6&border_color=594e45\nthis is not the demo page",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 50.399993896484375,
+          "w": 97.60000610351562,
+          "x": 401.6000061035156,
+          "y": 421.8000183105469
+        },
+        "rect": {
+          "h": 50.399993896484375,
+          "w": 97.60000610351562,
+          "x": 401.6000061035156,
+          "y": 421.8000183105469
+        },
+        "scroll": {
+          "x": 0,
+          "y": 100
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c05-viewport.png",
+        "zone": "c05-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-aa7a1c1e17ba",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "Lien texte « Démo » supprimé du gabarit ProjectPage.astro (toutes les pages projet) : la carte itch a déjà son bouton « Play on itch.io »."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnw6g2feiv0",
+      "number": 6,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T14:27:33+01:00",
+      "updatedAt": "2026-12-18T14:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "this card go here",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 189.5999755859375,
+          "w": 732.0000610351562,
+          "x": 395.2000122070313,
+          "y": 476.2000122070313
+        },
+        "rect": {
+          "h": 189.5999755859375,
+          "w": 732.0000610351562,
+          "x": 395.2000122070313,
+          "y": 476.2000122070313
+        },
+        "scroll": {
+          "x": 0,
+          "y": 100
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.5693988429503024,
+          "x2": 0.5737704439615182,
+          "y1": -0.004219506400644346,
+          "y2": -0.805907292865131
+        },
+        {
+          "color": "#fab005",
+          "type": "highlight",
+          "x1": 0.4841529984476894,
+          "x2": 0.663387889475347,
+          "y1": -0.8438820456823738,
+          "y2": -0.8481013911253069
+        },
+        {
+          "color": "#e03131",
+          "type": "highlight",
+          "x1": 0.4775955552401888,
+          "x2": 0.684152931742606,
+          "y1": -0.8523208170470956,
+          "y2": -0.8354430328810851
+        },
+        {
+          "color": "#e03131",
+          "type": "box",
+          "x1": 0.013114761342970106,
+          "x2": 0.9005463896749203,
+          "y1": -0.8902954893854828,
+          "y2": -0.7932489346209092
+        }
+      ],
+      "screenshots": {
+        "viewport": "c06-viewport.png",
+        "zone": "c06-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-341d672cb97f",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "Les cartes itch.io (demoUrl en itch.io/embed) s'affichent maintenant sous l'accroche, pleine largeur, sur toutes les pages projet. Les autres démos (widgets) restent à leur place."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnw8a4wjcv0",
+      "number": 7,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T14:29:57+01:00",
+      "updatedAt": "2026-12-18T14:55:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "the text goes below\nthe red rectangle is removed",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 75.20002746582031,
+          "w": 686.4000244140625,
+          "x": 1148.800048828125,
+          "y": 314
+        },
+        "rect": {
+          "h": 75.20002746582031,
+          "w": 686.4000244140625,
+          "x": 1148.800048828125,
+          "y": 314
+        },
+        "scroll": {
+          "x": 0,
+          "y": 101
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 0.625,
+          "height": 1403,
+          "width": 3072
+        }
+      },
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.7995336643909494,
+          "x2": 0.7738926752302023,
+          "y1": 1.0212762633187165,
+          "y2": 11.0638267608626
+        },
+        {
+          "color": "#e03131",
+          "type": "box",
+          "x1": -0.0023309666798209993,
+          "x2": 0.976689977519074,
+          "y1": 10.89361340776319,
+          "y2": 12.61701670897665
+        },
+        {
+          "color": "#e03131",
+          "type": "highlight",
+          "x1": 0.06060602288213617,
+          "x2": 0.17482516860694552,
+          "y1": 12.595740445657931,
+          "y2": 10.808506731213486
+        },
+        {
+          "color": "#e03131",
+          "type": "highlight",
+          "x1": 0.0023309666798209993,
+          "x2": 0.9836828775585368,
+          "y1": 10.89361340776319,
+          "y2": 12.65957085888892
+        }
+      ],
+      "screenshots": {
+        "viewport": "c07-viewport.png",
+        "zone": "c07-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-a23a240ce5b7",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "Le premier paragraphe est remplacé par le texte de la description (FR et EN). Reste ouvert : la description s'affiche encore aussi dans l'en-tête, sous la carte. La retirer de l'en-tête vaudrait pour toutes les pages projet : à confirmer."
+        },
+        {
+          "id": "r-1bb2bd795c28",
+          "createdAt": "2026-12-18T14:55:00+01:00",
+          "author": "Studio Albert",
+          "text": "Nouveau champ showDescription (défaut true) : il vaut false sur Cowork Madness (FR et EN), donc la description n'est plus affichée dans l'en-tête. Elle n'apparaît plus qu'une fois, comme premier paragraphe. Les autres pages projet gardent leur description en tête."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnw8v0fm1vg",
+      "number": 8,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T14:30:43+01:00",
+      "updatedAt": "2026-12-18T14:45:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "this topics go green\nupdate every project page",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 27.20001220703125,
+          "w": 469.6000061035156,
+          "x": 394.3999938964844,
+          "y": 393
+        },
+        "rect": {
+          "h": 27.20001220703125,
+          "w": 469.6000061035156,
+          "x": 394.3999938964844,
+          "y": 393
+        },
+        "scroll": {
+          "x": 0,
+          "y": 100
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c08-viewport.png",
+        "zone": "c08-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnnw96h6ve28",
+          "createdAt": "2026-12-18T14:31:07+01:00",
+          "author": "Studio Albert",
+          "text": "as all itch cards, make a rule"
+        },
+        {
+          "id": "r-f59b670e642d",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "La ligne stack passe en vert accent (couleur du thème, sans opacité) dans le gabarit : règle commune à toutes les pages projet."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnw9m6r41z0",
+      "number": 9,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T14:31:42+01:00",
+      "updatedAt": "2026-12-18T15:05:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "this is a list , add bullets",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 113.04998779296876,
+          "w": 572.5374755859375,
+          "x": 412.3999938964844,
+          "y": 2154.25
+        },
+        "html": "<ol>\n<li><a href=\"/posts/cowork-madness-event-channels/\">Les event channels partagés entre code et graphes</a></li>\n<li><a href=\"/posts/cowork-madness-ui-toolkit-binding/\">Le data binding runtime d’UI Toolkit</a></li>\n<li><a href=\"/posts/cowork-madness-coworker-ai/\">L’IA des coworkers</a></li>\n<li><a href=\"/posts/cowork-madness-places-queues/\">Lieux, files et objectifs</a></li>\n</ol>",
+        "quote": {
+          "exact": "Les event channels partagés entre code et graphes\nLe data binding runtime d’UI Toolkit\nL’IA des coworkers\nLieux, files et objectifs",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 117,
+          "w": 573,
+          "x": 412,
+          "y": 2153
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1700
+        },
+        "selector": "ol",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "116.6px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "572.537px"
+        },
+        "tag": "ol",
+        "textExcerpt": "Les event channels partagés entre code et graphes Le data binding runtime d’UI Toolkit L’IA des coworkers Lieux, files et objectifs",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]/ol[1]"
+      },
+      "drawings": [],
+      "screenshots": {
+        "element": "c09-element.png",
+        "viewport": "c09-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-9a67231e5f5d",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "En attente : la règle toucherait les listes du corps de toutes les pages projet (FR et EN), où puces et numéros sont aujourd'hui masqués. Pas les billets de blog ni l'accueil."
+        },
+        {
+          "id": "r-f0ec2ab9e87d",
+          "createdAt": "2026-12-18T15:05:00+01:00",
+          "author": "Studio Albert",
+          "text": "Puces et numéros rétablis dans le gabarit ProjectPage.astro (.body ul : disc, .body ol : decimal, retrait 1,4em) : règle commune à toutes les pages projet. Les pages impactées (FR et EN) sont listées pour un fil de review séparé."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnw9pfq6tgs",
+      "number": 10,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T14:31:49+01:00",
+      "updatedAt": "2026-12-18T15:05:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "remove",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 25.5999755859375,
+          "w": 283.7375183105469,
+          "x": 412.3999938964844,
+          "y": 2465.499969482422
+        },
+        "html": "<p>Jouable dans le navigateur sur <a href=\"https://the-real-studio-albert.itch.io/coworking-madness\" rel=\"nofollow, noreferrer\" target=\"_blank\">itch.io</a>.</p>",
+        "quote": {
+          "exact": "Jouable dans le navigateur sur itch.io.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 29,
+          "w": 573,
+          "x": 412,
+          "y": 2464
+        },
+        "scroll": {
+          "x": 0,
+          "y": 2059
+        },
+        "selector": "p:nth-of-type(7)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "29.15px",
+          "line-height": "29.16px",
+          "margin": "0px 0px 22px",
+          "padding": "0px",
+          "width": "572.537px"
+        },
+        "tag": "p",
+        "textExcerpt": "Jouable dans le navigateur sur itch.io.",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]/p[7]"
+      },
+      "drawings": [],
+      "screenshots": {
+        "element": "c10-element.png",
+        "viewport": "c10-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-889ad9c8df9c",
+          "createdAt": "2026-12-18T14:45:00+01:00",
+          "author": "Studio Albert",
+          "text": "En attente de feu vert : supprimer la ligne « Jouable dans le navigateur sur itch.io » (FR et EN)."
+        },
+        {
+          "id": "r-680126db60a7",
+          "createdAt": "2026-12-18T15:05:00+01:00",
+          "author": "Studio Albert",
+          "text": "Ligne « Jouable dans le navigateur sur itch.io » supprimée (FR), ainsi que « Play it in the browser on itch.io » (EN)."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnwzrsa49q8",
+      "number": 11,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T15:05:51+01:00",
+      "updatedAt": "2026-12-18T15:25:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "deplace",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 20,
+          "w": 372.4125061035156,
+          "x": 412.3999938964844,
+          "y": 523.625
+        },
+        "html": "<p class=\"stack\" data-astro-cid-gkjf3u6o=\"\">Unity 6 · C# · UI Toolkit · Unity Behavior · WebGL · GitHub Actions</p>",
+        "quote": {
+          "exact": "Unity 6 · C# · UI Toolkit · Unity Behavior · WebGL · GitHub Actions",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 23,
+          "w": 573,
+          "x": 412,
+          "y": 523
+        },
+        "scroll": {
+          "x": 0,
+          "y": 100
+        },
+        "selector": "p.stack",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(192, 250, 56)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "14px",
+          "font-weight": "400",
+          "height": "22.675px",
+          "line-height": "22.68px",
+          "margin": "0px 0px 8px",
+          "padding": "0px",
+          "width": "572.537px"
+        },
+        "tag": "p",
+        "textExcerpt": "Unity 6 · C# · UI Toolkit · Unity Behavior · WebGL · GitHub Actions",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[2]/p[1]"
+      },
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.4113719067265318,
+          "x2": 0.41566815231365706,
+          "y1": -0.01125030517578125,
+          "y2": -10.411249542236328
+        }
+      ],
+      "screenshots": {
+        "element": "c11-element.png",
+        "viewport": "c11-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-e8e6613c704d",
+          "createdAt": "2026-12-18T15:25:00+01:00",
+          "author": "Studio Albert",
+          "text": "La stack remonte sous l'accroche, au-dessus de la carte itch. Dans le gabarit, la démo s'affiche maintenant après la stack sur toutes les pages projet (un seul bloc démo, itch ou widget)."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnx00bc3c4g",
+      "number": 12,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T15:06:10+01:00",
+      "updatedAt": "2026-12-18T15:35:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "deplace",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 222.49996948242188,
+          "w": 555.925048828125,
+          "x": 412.3999938964844,
+          "y": 1009.3000183105468
+        },
+        "html": "<div class=\"body\" data-astro-cid-gkjf3u6o=\"\"> <p>Prototype Unity 6 de jeu de gestion : des coworkers autonomes font la queue, travaillent et\nusent les machines, et vous gardez l’open space en marche.</p>\n<p>Le joueur, lui, s’occupe de la maintenance. Chaque utilisation use une machine ; une machine\ndégradée ralentit tout le monde et coûte du moral. Les réparations se paient avec l’argent\nque gagnent les coworkers : on arbitre entre argent et moral sur une journée de cinq minutes.</p>\n<h2 id=\"ce-que-jai-construit\">Ce que j’ai construit</h2>\n<ul>\n<li><strong>Une IA de PNJ</strong> sur les graphes Unity Behavior, pilotée par un moteur d’objectifs et des nœuds d’action maison</li>\n<li><strong>Lieux, files et objectifs</strong> : un seul composant de lieu générique, configuré par composition</li>\n<li><strong>Des event channels</strong> en ScriptableObject, partagés par les composants C# et les behaviour graphs</li>\n<li><strong>UI Toolkit avec data binding runtime</strong> : view models, groupes de convertisseurs, aucun code UI à chaque frame</li>\n<li><strong>Un pipeline de release WebGL</strong> : un tag de version, GitHub Actions compile et publie sur itch.io</li>\n</ul>\n<h2 id=\"les-choix-qui-valent-le-détour\">Les choix qui valent le détour</h2>\n<p>L’IA ne parle jamais directement à l’interface. Les systèmes communiquent par des assets\nd’événements, et les écrans se lient à des view models qui exposent des propriétés prêtes à\nafficher, rafraîchies dix fois par seconde.</p>\n<p>Un bureau, une machine à café et une salle de réunion sont le même composant. Ils ne\ndiffèrent que par leurs données : type d’objectif, disposition de la file, temps de\ntraitement, récompense et profil de maintenance.</p>\n<p>Chacun de ces choix a son article :</p>\n<ol>\n<li><a href=\"/posts/cowork-madness-event-channels/\">Les event channels partagés entre code et graphes</a></li>\n<li><a href=\"/posts/cowork-madness-ui-toolkit-binding/\">Le data binding runtime d’UI Toolkit</a></li>\n<li><a href=\"/posts/cowork-madness-coworker-ai/\">L’IA des coworkers</a></li>\n<li><a href=\"/posts/cowork-madness-places-queues/\">Lieux, files et objectifs</a></li>\n</ol>\n<h2 id=\"statut\">Statut</h2>\n<p>Prototype jouable, version 0.0.18. La journée de travail, l’horloge, l’usure et les\nréparations sont en place ; le score et le bilan de fin de journée arrivent ensuite.</p>\n<p><em>Le dépôt est privé (il contient des assets graphiques payants). Je le présente volontiers\nen entretien.</em></p> </div>",
+        "quote": {
+          "exact": "Prototype Unity 6 de jeu de gestion : des coworkers autonomes font la queue, travaillent et usent les machines, et vous gardez l’open space en marche.\n\nLe joueur, lui, s’occupe de la maintenance. Chaque utilisation use une machine ; une machine dégradée ralentit tout le monde et coûte du moral. Les réparations se paient avec l’argent que gagnent les coworkers : on arbitre entre argent et moral sur une journée de cinq minutes.",
+          "prefix": "",
+          "suffix": "\n\nCe que j’ai construit\nUne IA d"
+        },
+        "rect": {
+          "h": 1357,
+          "w": 573,
+          "x": 412,
+          "y": 1008
+        },
+        "scroll": {
+          "x": 0,
+          "y": 600
+        },
+        "selector": "div.body:nth-of-type(3)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "1356.7px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "572.537px"
+        },
+        "tag": "div",
+        "textExcerpt": "Prototype Unity 6 de jeu de gestion : des coworkers autonomes font la queue, travaillent et usent les machines, et vous gardez l’open space en marche. Le joueur, lui, s’occupe de la maintenance. Chaque utilisation use une machine ; une mach",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[3]"
+      },
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.8958042663617133,
+          "x2": 0.8886090518117808,
+          "y1": -0.019325927641920815,
+          "y2": -2.1119104431715296
+        }
+      ],
+      "screenshots": {
+        "element": "c12-element.png",
+        "viewport": "c12-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-d13d5ea0fd1d",
+          "createdAt": "2026-12-18T15:25:00+01:00",
+          "author": "Studio Albert",
+          "text": "Les deux paragraphes d'intro remontent entre la carte et la galerie. Nouveau champ de frontmatter intro (paragraphes séparés par une ligne vide), affiché avant la galerie ; ils sont retirés du corps (FR et EN)."
+        },
+        {
+          "id": "r-ab57302b571b",
+          "createdAt": "2026-12-18T15:35:00+01:00",
+          "author": "Studio Albert",
+          "text": "Pas de nouveau champ finalement : les deux paragraphes restent en tête du corps Markdown (FR et EN), et un marqueur <!-- gallery --> placé après eux met la galerie à cet endroit. Les pages sans marqueur gardent la galerie à sa place habituelle."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnx0f135420",
+      "number": 13,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T15:06:42+01:00",
+      "updatedAt": "2026-12-18T16:35:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "ce ne sont pas des puces, mais des numeros",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 113.04998779296876,
+          "w": 547.3375244140625,
+          "x": 437.6000061035156,
+          "y": 1996.4499816894531
+        },
+        "html": "<ol>\n<li><a href=\"/posts/cowork-madness-event-channels/\">Les event channels partagés entre code et graphes</a></li>\n<li><a href=\"/posts/cowork-madness-ui-toolkit-binding/\">Le data binding runtime d’UI Toolkit</a></li>\n<li><a href=\"/posts/cowork-madness-coworker-ai/\">L’IA des coworkers</a></li>\n<li><a href=\"/posts/cowork-madness-places-queues/\">Lieux, files et objectifs</a></li>\n</ol>",
+        "quote": {
+          "exact": "Les event channels partagés entre code et graphes\nLe data binding runtime d’UI Toolkit\nL’IA des coworkers\nLieux, files et objectifs",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 117,
+          "w": 573,
+          "x": 412,
+          "y": 1995
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1770
+        },
+        "selector": "ol",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "116.6px",
+          "line-height": "29.16px",
+          "margin": "0px 0px 22px",
+          "padding": "0px 0px 0px 25.2px",
+          "width": "572.537px"
+        },
+        "tag": "ol",
+        "textExcerpt": "Les event channels partagés entre code et graphes Le data binding runtime d’UI Toolkit L’IA des coworkers Lieux, files et objectifs",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[3]/ol[1]"
+      },
+      "drawings": [],
+      "screenshots": {
+        "element": "c13-element.png",
+        "viewport": "c13-viewport.png"
+      },
+      "replies": [
+        {
+          "id": "r-dnnx0h5rjrgg",
+          "createdAt": "2026-12-18T15:06:47+01:00",
+          "author": "Studio Albert",
+          "text": "corrige"
+        },
+        {
+          "id": "r-dnnx10rnd4qw",
+          "createdAt": "2026-12-18T15:07:29+01:00",
+          "author": "Studio Albert",
+          "text": "on ne voit pas que ce sont les liens"
+        },
+        {
+          "id": "r-c4203d1d1610",
+          "createdAt": "2026-12-18T15:25:00+01:00",
+          "author": "Studio Albert",
+          "text": "La liste des articles passe en puces (FR et EN). Les liens du corps sont soulignés en vert accent, sur toutes les pages projet, pour qu'on voie que ce sont des liens."
+        },
+        {
+          "id": "r-dnnxtknhhabg",
+          "createdAt": "2026-12-18T15:44:47+01:00",
+          "author": "Studio Albert",
+          "text": "voir caputre jointe"
+        },
+        {
+          "id": "r-703db001f864",
+          "createdAt": "2026-12-18T16:35:00+01:00",
+          "author": "Studio Albert",
+          "text": "La capture de 15:45 montre encore l'ancien rendu (liste numérotée, liens non soulignés) : la page n'avait pas été rechargée, le serveur de dev ne met pas toujours le CSS à jour sans rechargement complet. Rendu actuel : la liste des articles est à puces (FR et EN), comme « Ce que j'ai construit »."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnx1mc64tgg",
+      "number": 14,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T15:08:16+01:00",
+      "updatedAt": "2026-12-18T16:35:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "ca ce sont des puces prendre en exemple",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 363.2000198364258,
+          "w": 612.7999877929688,
+          "x": 399.2000122070313,
+          "y": 1268.1999740600586
+        },
+        "rect": {
+          "h": 363.2000198364258,
+          "w": 612.7999877929688,
+          "x": 399.2000122070313,
+          "y": 1268.1999740600586
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1150
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c14-viewport.png",
+        "zone": "c14-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-8fc1df9fe069",
+          "createdAt": "2026-12-18T15:25:00+01:00",
+          "author": "Studio Albert",
+          "text": "Pris en exemple : même style de puces pour la liste des articles."
+        },
+        {
+          "id": "r-0d956b7def8e",
+          "createdAt": "2026-12-18T16:35:00+01:00",
+          "author": "Studio Albert",
+          "text": "Même style de puces pour « Ce que j'ai construit » et pour la liste des articles (FR et EN)."
+        }
+      ]
+    },
+    {
+      "id": "c-dnnxu2h50td8",
+      "number": 15,
+      "review": "2026-12-18-14-27",
+      "createdAt": "2026-12-18T15:45:26+01:00",
+      "updatedAt": "2026-12-18T16:35:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "mettre les lien phase avec cette capture",
+      "references": {
+        "text": "",
+        "images": [
+          "c15-ref1.png"
+        ]
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 146.39999389648438,
+          "w": 517.6000366210938,
+          "x": 400,
+          "y": 1981.8000183105469
+        },
+        "rect": {
+          "h": 146.39999389648438,
+          "w": 517.6000366210938,
+          "x": 400,
+          "y": 1981.8000183105469
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1600
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c15-viewport.png",
+        "zone": "c15-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-e9aa4903f22e",
+          "createdAt": "2026-12-18T16:35:00+01:00",
+          "author": "Studio Albert",
+          "text": "Liens alignés sur la capture du CV : titres d'articles en gras (FR et EN) ; liens du corps soulignés en fin trait gris clair, vert au survol, sur toutes les pages projet (même style que la page CV)."
+        }
+      ]
+    },
+    {
+      "id": "c-dno7bmamwot4",
+      "number": 16,
+      "review": "2026-12-18-23-11",
+      "createdAt": "2026-12-18T23:11:31+01:00",
+      "updatedAt": "2026-12-18T23:20:00+01:00",
+      "author": "Studio Albert",
+      "status": "resolved",
+      "text": "supprime cette video, trop compressée",
+      "references": {
+        "text": "",
+        "images": []
+      },
+      "source": "web",
+      "target": {
+        "frame": {
+          "h": 449.59999084472656,
+          "w": 750.3999633789062,
+          "x": 395.2000122070313,
+          "y": 789.8000335693359
+        },
+        "rect": {
+          "h": 449.59999084472656,
+          "w": 750.3999633789062,
+          "x": 395.2000122070313,
+          "y": 789.8000335693359
+        },
+        "scroll": {
+          "x": 0,
+          "y": 600
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "drawings": [],
+      "screenshots": {
+        "viewport": "c16-viewport.png",
+        "zone": "c16-zone.png"
+      },
+      "replies": [
+        {
+          "id": "r-dno7ciie6tos",
+          "createdAt": "2026-12-18T23:12:41+01:00",
+          "author": "Studio Albert",
+          "text": "video 1 comme premier eleemnt de la galerie"
+        },
+        {
+          "id": "r-dno7cpz1iz7k",
+          "createdAt": "2026-12-18T23:12:57+01:00",
+          "author": "Studio Albert",
+          "text": "supprime images 2 et 3"
+        },
+        {
+          "id": "r-dno7cylhfnd8",
+          "createdAt": "2026-12-18T23:13:16+01:00",
+          "author": "Studio Albert",
+          "text": "supprime l'iamge du main menu #5"
+        },
+        {
+          "id": "r-386e3bd0744e",
+          "createdAt": "2026-12-18T23:20:00+01:00",
+          "author": "Studio Albert",
+          "text": "Fait en FR et EN : vidéo de la machine à café retirée, vidéo d'arrivée (9 h 06) placée en tête de galerie, images 2 (fiche coworker), 3 (fiche bureau dégradé) et 5 (menu principal) retirées. Galerie : arrivée, open space, début de journée, salle de réunion."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-18T23:20:00+01:00"
 }

@@ -6,7 +6,7 @@ import { Image } from "astro:assets";
 
 type MediaItem =
 	| { type: "image"; src: ImageMetadata; alt: string; caption?: string }
-	| { type: "video"; src: string; poster?: string; caption?: string }
+	| { type: "video"; src: string; poster?: string; loop: boolean; caption?: string }
 	| { type: "youtube"; id: string; caption?: string };
 
 interface Props {
@@ -45,7 +45,7 @@ const multiple = media.length > 1;
 										decoding="async"
 									/>
 								)}
-								{item.type === "video" && (
+								{item.type === "video" && !item.loop && (
 									<video
 										class="gallery__media"
 										controls
@@ -53,6 +53,11 @@ const multiple = media.length > 1;
 										playsinline
 										poster={item.poster}
 									>
+										<source src={item.src} />
+									</video>
+								)}
+								{item.type === "video" && item.loop && (
+									<video class="gallery__media" autoplay muted loop playsinline poster={item.poster}>
 										<source src={item.src} />
 									</video>
 								)}
@@ -323,7 +328,7 @@ const multiple = media.length > 1;
 			const i = embla.selectedScrollSnap();
 			dots.forEach((d, idx) => d.classList.toggle("is-selected", idx === i));
 			// Stop media on slides that are no longer active.
-			for (const v of root.querySelectorAll("video")) v.pause();
+			for (const v of root.querySelectorAll<HTMLVideoElement>("video:not([loop])")) v.pause();
 			slides.forEach((slide, idx) => {
 				if (idx !== i) {
 					const yt = slide.querySelector<HTMLElement>(".gallery__yt");

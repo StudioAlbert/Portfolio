@@ -62,7 +62,6 @@ const fr = {
 
 	"post.deckTitle": "Diaporama",
 	"post.deckFullscreen": "Ouvrir en plein écran",
-	"project.demo": "Démo",
 	"project.demoTitle": "Démo jouable",
 	"project.fallbackPrompt": "L'aperçu ne se charge pas ?",
 	"project.fallbackItch": "Jouer sur itch.io →",
@@ -129,7 +128,6 @@ const en: Record<UIKey, string> = {
 
 	"post.deckTitle": "Slide deck",
 	"post.deckFullscreen": "Open full screen",
-	"project.demo": "Demo",
 	"project.demoTitle": "Playable demo",
 	"project.fallbackPrompt": "Preview not loading?",
 	"project.fallbackItch": "Play on itch.io →",

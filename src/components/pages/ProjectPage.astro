@@ -1,4 +1,5 @@
 ---
+import BodyPart from "@/components/project/BodyPart.astro";
 import ProjectGallery from "@/components/project/ProjectGallery.astro";
 import type { Lang } from "@/i18n/ui";
 import { useTranslations } from "@/i18n/utils";
@@ -16,6 +17,8 @@ const { entry, lang, hasTranslation } = Astro.props;
 const t = useTranslations(lang);
 const { Content } = await render(entry);
 const data = entry.data;
+// Un marqueur <!-- gallery --> dans le Markdown place la galerie à cet endroit du corps.
+const galleryInBody = data.gallery.length > 0 && entry.body?.includes("<!-- gallery -->");
 
 // Carte dépôt : "owner/name" extrait de l'URL GitHub, sinon l'hôte (GitLab, Codeberg…).
 const repoLabel = data.repoUrl
@@ -38,11 +41,14 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 		<header>
 			<h1>{data.title}</h1>
 			{data.hook && <p class="hook">{data.hook}</p>}
-			<p class="desc">{data.description}</p>
+		</header>
+
+		<div class="intro">
+			{data.showDescription && <p class="desc">{data.description}</p>}
 			{data.stack.length > 0 && (
 				<p class="stack">{data.stack.join(" · ")}</p>
 			)}
-			{(data.repoUrl || data.docsUrl || data.demoUrl) && (
+			{(data.repoUrl || data.docsUrl) && (
 				<p class="links">
 					{data.repoUrl && (
 						<a class="repo-card" href={data.repoUrl} rel="noreferrer" target="_blank">
@@ -56,12 +62,9 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 							<span class="repo-card__name">Technical overview</span>
 						</a>
 					)}
-					{data.demoUrl && (
-						<a href={data.demoUrl} rel="noreferrer" target="_blank">{t("project.demo")}</a>
-					)}
 				</p>
 			)}
-		</header>
+		</div>
 
 		{data.demoUrl && (
 			<div
@@ -85,13 +88,22 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 			</p>
 		)}
 
-		{data.gallery.length > 0 && (
-			<ProjectGallery media={data.gallery} title={data.title} lang={lang} />
+		{galleryInBody ? (
+			<>
+				<div class="body"><BodyPart part="before"><Content /></BodyPart></div>
+				<ProjectGallery media={data.gallery} title={data.title} lang={lang} />
+				<div class="body"><BodyPart part="after"><Content /></BodyPart></div>
+			</>
+		) : (
+			<>
+				{data.gallery.length > 0 && (
+					<ProjectGallery media={data.gallery} title={data.title} lang={lang} />
+				)}
+				<div class="body">
+					<Content />
+				</div>
+			</>
 		)}
-
-		<div class="body">
-			<Content />
-		</div>
 	</article>
 </PageLayout>
 
@@ -99,6 +111,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 	.project { margin-bottom: 64px; max-width: 760px; }
 	/* Texte lisible (largeur de lecture) ; seule la démo occupe toute la largeur */
 	.project > header,
+	.project > .intro,
 	.project > .body { max-width: var(--reading-width); }
 	.project h1 { font-family: var(--font-display); font-size: 34px; font-weight: 600; line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 10px; }
 	.hook {
@@ -111,7 +124,7 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 		margin: 0 0 14px;
 	}
 	.desc { font-family: var(--font-body); font-size: 17.5px; line-height: 1.7; margin: 0 0 12px; }
-	.stack { font-size: 14px; opacity: 0.75; margin: 0 0 8px; }
+	.stack { font-size: 14px; color: hsl(var(--theme-accent)); margin: 0 0 8px; }
 	.links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0 0 28px; }
 	.repo-card {
 		display: inline-flex;
@@ -144,6 +157,15 @@ const demoFallbackLabel = isItch ? t("project.fallbackItch") : t("project.fallba
 		.demo-fallback { font-size: 18px; opacity: 0.95; margin: -10px 0 36px; }
 		.demo-fallback a { font-weight: 600; text-decoration: underline; }
 	.body :global(p) { margin: 0 0 22px; }
+	/* Liens du corps : même style que la page CV */
+	.body :global(a) {
+		color: hsl(var(--theme-text));
+		text-decoration: underline 1px hsl(var(--theme-text) / 0.35);
+		text-underline-offset: 3px;
+	}
+	.body :global(a:hover) { color: hsl(var(--theme-accent)); text-decoration-color: hsl(var(--theme-accent)); }
+	.body :global(ul) { list-style: disc; padding-left: 1.4em; margin: 0 0 22px; }
+	.body :global(ol) { list-style: decimal; padding-left: 1.4em; margin: 0 0 22px; }
 	.body :global(img) { max-width: 100%; height: auto; border-radius: 4px; }
 	/* Sous-titres de section (## …) — plus grands que le corps de texte */
 	.body :global(h2) {

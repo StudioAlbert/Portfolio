@@ -1,0 +1,10 @@
+---
+// Rend la partie du corps Markdown située avant ou après le marqueur <!-- gallery -->.
+interface Props {
+	part: "before" | "after";
+}
+
+const [before, after = ""] = (await Astro.slots.render("default")).split("<!-- gallery -->");
+---
+
+<Fragment set:html={Astro.props.part === "before" ? before : after} />

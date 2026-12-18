@@ -87,6 +87,8 @@ const project = defineCollection({
 							type: z.literal("video"),
 							src: z.string(),
 							poster: z.string().optional(),
+							// true : lecture auto, muette, en boucle, sans contrôles (comme un GIF).
+							loop: z.boolean().default(false),
 							caption: z.string().optional(),
 						}),
 						z.object({
@@ -103,6 +105,8 @@ const project = defineCollection({
 			demoUrl: z.string().optional(),
 			// Hauteur fixe de l'iframe démo en px (sinon ratio 16:9). Utile pour les widgets verticaux.
 			demoHeight: z.number().optional(),
+			// false : la description n'est pas affichée dans l'en-tête de la page (meta et cartes inchangées).
+			showDescription: z.boolean().default(true),
 			// Lien de secours affiché sous la démo si l'embed est bloqué (ex. page itch.io derrière Cloudflare).
 			// Par défaut on retombe sur demoUrl.
 			demoFallbackUrl: z.string().optional(),

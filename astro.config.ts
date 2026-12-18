@@ -35,6 +35,9 @@ export default defineConfig({
 		domains: ["webmention.io"],
 	},
 	output: "static",
+	server: {
+		port: 3001,
+	},
 	build: {
 		inlineStylesheets: "always",
 	},
