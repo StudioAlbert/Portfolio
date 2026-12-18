@@ -2,7 +2,7 @@
 title: "Revue de code agentique pour les projets Unity"
 description: "Une revue dynamique, des règles fixes. Une revue de code Unity par un agent : sept axes, une note pondérée, et une boucle pour corriger son jugement."
 publishDate: 2026-12-17T09:00:00
-draft: true
+draft: false
 tags: ["unity", "code review", "agents", "claude"]
 ---
 

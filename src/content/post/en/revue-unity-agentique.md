@@ -2,7 +2,7 @@
 title: "Agentic code review for Unity projects"
 description: "A dynamic review, fixed rules. A Unity code review by an agent: seven axes, a weighted grade, and a loop to correct its judgement."
 publishDate: 2026-12-17T09:00:00
-draft: true
+draft: false
 tags: ["unity", "code review", "agents", "claude"]
 ---
 

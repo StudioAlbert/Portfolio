@@ -2,7 +2,7 @@
 title: "Cowork Madness 2/4 — runtime data binding in UI Toolkit: view models and converters"
 description: "A UI with no per-frame code: UI Builder bindings to view models, converter groups, and a presenter that only swaps the data source."
 publishDate: 2026-12-03T09:01:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "ui toolkit", "data binding", "devlog"]
 ---
 
