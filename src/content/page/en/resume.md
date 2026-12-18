@@ -1,102 +1,81 @@
 ---
 title: CV
-description: Sébastien Albert — Gameplay & AI Programmer, Unity Certified Expert, Lecturer & Academic Coordinator — Games Programming, SAE Institute Geneva.
+description: Sébastien Albert — Gameplay & AI Programmer, founder of Studio Albert, Unity Certified Expert. Simulators, AR / VR apps and Unity game prototypes.
 ---
 
-Gameplay & AI Programmer and Unity Certified Expert, lecturer and academic coordinator in games programming at SAE Institute Geneva, and founder of Studio Albert (Lyon). I design gameplay, game AI and procedural generation — along with the courses that train the people who will code them.
+Gameplay & AI Programmer and Unity Certified Expert. Through **Studio Albert** (Lyon, since 2015), I ship real-time Unity applications: a training simulator for SNCF, an AR app for an exhibition, AI-driven game prototypes.
+
+I also teach games programming at SAE Institute Geneva.
 
 **Expertise**: gameplay, **game AI** (autonomous NPCs, behaviour trees) and **procedural generation**.
 
-Mixed background: software development (industrial computing, computer vision — OpenCV), 3D / VFX and real-time interactive systems.
+**Mixed background**: software development (industrial computing, computer vision — OpenCV), 3D / VFX and real-time interactive systems.
+
+## Projects
+
+- **[Cowork Madness](/en/projects/cowork-madness/)** — management game prototype, autonomous NPCs · Unity 6, Unity Behavior, UI Toolkit, WebGL
+- **[UI Toolkit Bindings Browser](/en/projects/bindings-browser/)** — Unity editor tool that checks data bindings before Play · [code on GitHub](https://github.com/StudioAlbert/UIToolkitBidingControlWindow)
+- **[SNCF training simulator](/en/projects/simulateur-formation-sncf/)** — commissioned by SNCF · 3D replica of the braking system, validated with domain experts · Unity, C#
+- **[Savoirs en mouvement](/en/projects/savoirs-en-mouvement/)** — QIMEL association · AR app for an exhibition · Unity, AR Foundation
+- **[Spreads](/en/projects/spreads/)** — video / VJ installation with physical lights · Arduino, LEDs
+- Full selection: [Projects](/en/projects/)
 
 ## Skills
 
-- **Game programming** — C#, C++
-	- Gameplay, NPC programming, procedural generation, VR / AR / XR, real-time systems
+- **Game programming** — C#, C++ · gameplay, NPC programming, procedural generation, VR / AR / XR, real-time systems
+- **Unity Certified Expert — Programmer** _(Certiport, 2024)_
 - **Computer vision** — OpenCV (image processing, measurement)
 - **Other languages & frameworks** — WinDev, JavaScript / P5.js, Processing
 - **3D modelling** — Maya, Softimage XSI
 - Teaching, project supervision, project management, coordination
 
-## Certifications
-
-- **Unity Certified Expert — Programmer** _(Certiport, 2024)_
-
 ## Experience
+
+### Founder, Unity Developer — Studio Albert
+**Studio Albert** · Freelance · Nov 2015 — present · Lyon
+
+- **VR / AR / XR** applications and real-time simulators in Unity, from prototype to delivery
+- Clients: **SNCF** (braking simulator), **QIMEL** (exhibition AR app)
+- R&D: AI-driven game prototypes and Unity editor tools (see [Projects](#projects))
 
 ### Lecturer & Academic Coordinator — Games Programming
 **SAE Institute Geneva** · Permanent · Aug 2021 — present
 
-- **C# / Unity** courses centred on **gameplay**, **UI**, **procedural generation** and **AI programming** (autonomous NPCs, behaviour trees)
-- **C++** courses — general programming, SFML
-- Course design, student mentoring, technology watch
+- **C# / Unity** courses: gameplay, UI, procedural generation, **AI** (autonomous NPCs, behaviour trees)
+- **C++** courses: general programming, SFML
 - Coordination of masterclasses and workshops with guest speakers
 
-### Unity Developer / Creative Coder — Founder of Studio Albert
-**Studio Albert** · Freelance · Nov 2015 — present · Lyon
+### Unity & Creative Coding Lecturer — game and design schools
+**Freelance** · 2018 — Apr 2026 · Lyon area
 
-- **VR / AR / XR** applications built with Unity
-- Real-time interactive systems
-- Projects: **Savoirs en mouvement** (AR app — QIMEL), **SNCF training tool** (real-time 3D simulator of the braking system), **Spreads** (video / VJ installation, Arduino + LEDs)
-- See the detailed selection in the [Projects](/en/projects/) section
-
-### Games Programming Lecturer — C# / Unity
-**Game Sup** · Independent · Sept 2023 — Apr 2026 · Lyon
-
-- Taught C# / Unity (Game Design foundation year, Game Design Bachelor years 1 and 2), from the fundamentals through to the gameplay skills students need for their projects and future careers.
-- Project supervision (action shooters, tower defense, roguelites)
-- Course design and industry watch on best practices
-
-### Unity AR / VR Trainer
-**E-artsup** · Freelance · Jan 2021 — Sept 2024 · Lyon
-
-- Designing **AR / VR** applications with Unity
-- Game Design Bachelor, year 1
-
-### Creative Coding Lecturer
-**École de Condé Lyon** · Freelance · 2018 — Sept 2023 · Lyon
-
-- Programming as a creative medium
-- Tools: **P5.js**, **Processing**, **Spark AR Studio**
-
-### Game Development Lecturer — C# / Unity
-**Bellecour École** · Freelance · Oct 2021 — June 2023 · Lyon
-
-- Supervision and coordination of projects, notably **final-year** projects
-- Mentoring, passing on industry standards
-
-### Unity Trainer — Video Game Creation and Development
-**Pôle Supérieur de Design, Villefontaine** · Freelance · Dec 2018 — Sept 2022
-
-- **DSAA Design Villefontaine**: Unity teaching (courses and workshops — video games and VR applications)
+- **Game Sup** (2023 – 2026) — C# / Unity, foundation year to Bachelor year 2, project supervision (shooters, tower defense, roguelites)
+- **Bellecour École** (2021 – 2023) — C# / Unity, final-year project supervision
+- **E-artsup** (2021 – 2024) — AR / VR apps with Unity, Bachelor year 1
+- **Pôle Supérieur de Design, Villefontaine** (2018 – 2022) — Unity, video games and VR, DSAA
+- **École de Condé Lyon** (2018 – 2023) — creative coding: P5.js, Processing, Spark AR
 
 ### Developer
 **LogSystem** · Oct 2010 — Nov 2015 · Lyon
 
-- Development of a management application with a strong international focus
+- Management application with a strong international focus
 - **WinDev**, **C# .NET**, database design
 
 ### Developer
 **PRESI** · Nov 2008 — Oct 2010 · Grenoble
 
-- Development of the Presi software range: micrometric measurement and metallurgical analysis through image processing and computer vision (C++, OpenCV)
+- Micrometric measurement and metallurgical analysis software using computer vision (C++, OpenCV)
 - Management of every project in the IT department
 
-### 3D Artist — Freelance
-**Sept 2006 — May 2007**
-
-- Clients: Dior, CyberGroup (Ozieboo · France 5), Okiana
-
 ### 3D Artist
-**Atomika** · Permanent · Oct 2003 — July 2006
+**Atomika** (permanent, 2003 – 2006), then **freelance** (2006 – 2007)
 
-- Every stage of distribution campaigns — from the cover artwork to the TV campaign
-- Clients: Buena Vista Home Entertainment, Warner Home Video, Universal, StudioCanal
+- Distribution campaigns, from cover artwork to TV spot: Buena Vista, Warner Home Video, Universal, StudioCanal
+- Freelance: Dior, CyberGroup (Ozieboo · France 5), Okiana
 
 ### Industrial Software Developer
 **Gebo Industries (France)** · Permanent · Oct 1998 — Oct 2000 · Strasbourg
 
-- Design and programming of real-time production supervision and control stations, plus management tools
+- Real-time production supervision and control stations, plus management tools
 - Clients: Kraft Jacobs Suchard, Heineken, Satuco (Tunisia)
 
 ## Education
