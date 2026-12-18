@@ -2,7 +2,7 @@
 title: "Cowork Madness 4/4 — lieux, files et objectifs : modéliser un espace de coworking"
 description: "Un bureau, une machine à café et une salle de réunion sont le même composant : travailler, attendre, se répartir les places, le tout configuré par la donnée."
 publishDate: 2026-12-03T09:03:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "architecture", "simulation", "devlog"]
 ---
 

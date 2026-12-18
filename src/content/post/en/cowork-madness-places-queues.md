@@ -2,7 +2,7 @@
 title: "Cowork Madness 4/4 — places, queues and goals: modelling a coworking space"
 description: "A desk, a coffee machine and a meeting room are the same component: working, waiting and handing out spots, all configured by data."
 publishDate: 2026-12-03T09:03:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "architecture", "simulation", "devlog"]
 ---
 
