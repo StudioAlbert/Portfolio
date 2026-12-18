@@ -1,0 +1,994 @@
+{
+  "comments": [
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:37:17+01:00",
+      "drawings": [],
+      "id": "c-dno6levm2hhc",
+      "number": 1,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "4194f820-e83a-49e4-bdb1-d5f8b6d6cf65",
+          "text": "Vidéo compressée (260 Ko, muette, en boucle, aperçu .webp) dans public/videos/9-places-test.mp4, placée à la fin de l'intro avec la légende demandée (FR + EN)."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "viewport": "c01-viewport.png",
+        "zone": "c01-zone.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 28.800048828125,
+          "w": 720,
+          "x": 408,
+          "y": 1257.8000183105469
+        },
+        "rect": {
+          "h": 28.800048828125,
+          "w": 720,
+          "x": 408,
+          "y": 1257.8000183105469
+        },
+        "scroll": {
+          "x": 0,
+          "y": 800
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "text": "placer ici la captute video\nlegende : scene de test unitaire pour le comportemnet autour des places de travail",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:39:43+01:00",
+      "drawings": [],
+      "id": "c-dno6na18v8jg",
+      "number": 2,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "34ad28da-860d-4222-97c7-b5bbe53bc154",
+          "text": "Nouveau chapitre « Métro, boulot, dodo » (EN « Commute, work, sleep ») juste après l'intro, avec ce texte remis au propre."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "viewport": "c02-viewport.png",
+        "zone": "c02-zone.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 11.20001220703125,
+          "w": 656.0000610351562,
+          "x": 411.2000122070313,
+          "y": 734.6000061035156
+        },
+        "rect": {
+          "h": 11.20001220703125,
+          "w": 656.0000610351562,
+          "x": 411.2000122070313,
+          "y": 734.6000061035156
+        },
+        "scroll": {
+          "x": 0,
+          "y": 400
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "text": "petit chapitre de game play\n[Trouver titre]\nCette feature est centrale, car elle deétermine tous les endroits utilisés par les coworkers.\nIls devaient pouvoir \"utiliser\" les nachines ;\nMais aussi faire la queue ou echouer si la machine est en panne.\nC'est le coeur du reacteur du moral des coworkers.",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:41:00+01:00",
+      "drawings": [],
+      "id": "c-dno6o90o3qqg",
+      "number": 3,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "85ed2705-9e6a-4da0-9203-469c480ad911",
+          "text": "Nouveau chapitre « Attendre » : explication gameplay (place occupée = le coworker repart déçu), schéma bas places-attendre.svg et détails techniques (Ready, patience, hors service)."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "viewport": "c03-viewport.png",
+        "zone": "c03-zone.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 9.600006103515623,
+          "w": 739.2000427246094,
+          "x": 409.6000061035156,
+          "y": 1297
+        },
+        "rect": {
+          "h": 9.600006103515623,
+          "w": 739.2000427246094,
+          "x": 409.6000061035156,
+          "y": 1297
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1000
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "text": "Nouveau paragraphe\n\nAttendre\nSi la place est occuèée, les utilisateurs repartent decus.\n[Descriptif technique]",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:41:28+01:00",
+      "drawings": [],
+      "id": "c-dno6om775alk",
+      "number": 4,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "93ba4016-1ec2-4028-929f-a9598e4e9a13",
+          "text": "Bloc AdvanceQueue supprimé ; son rôle est résumé en puce dans « Distribuer les places »."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c04-element.png",
+        "viewport": "c04-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 361,
+          "w": 694,
+          "x": 413,
+          "y": 2925
+        },
+        "html": "<code><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#F97583;--1:#9B2323\">private</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">void</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">AdvanceQueue</span><span style=\"--0:#B392F0;--1:#24292E\">()</span></div></div><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#B392F0;--1:#24292E\">{</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">while</span><span style=\"--0:#B392F0;--1:#24292E\"> (</span><span style=\"--0:#79B8FF;--1:#115190\">_waitingCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Count</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">&gt;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F8F8F8;--1:#115190\">0</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">&amp;&amp;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">PickAnActionPoint</span><span style=\"--0:#B392F0;--1:#24292E\">(</span><span style=\"--0:#F97583;--1:#9B2323\">out</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">int</span><span style=\"--0:#B392F0;--1:#24292E\"> slotIndex))</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\"><span style=\"--0:#B392F0;--1:#24292E\">    </span></span><span style=\"--0:#B392F0;--1:#24292E\">{</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">        </span><span style=\"--0:#79B8FF;--1:#115190\">_servedCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">[slotIndex] </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">_waitingCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">[</span><span style=\"--0:#F8F8F8;--1:#115190\">0</span><span style=\"--0:#B392F0;--1:#24292E\">];</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">        </span><span style=\"--0:#79B8FF;--1:#115190\">_waitingCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#B392F0;--1:#5F39A6\">RemoveAt</span><span style=\"--0:#B392F0;--1:#24292E\">(</span><span style=\"--0:#F8F8F8;--1:#115190\">0</span><span style=\"--0:#B392F0;--1:#24292E\">);</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">        </span><span style=\"--0:#79B8FF;--1:#115190\">_servedCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">[slotIndex].</span><span style=\"--0:#79B8FF;--1:#115190\">_queuePoint</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">_actionPoints</span><span style=\"--0:#B392F0;--1:#24292E\">[slotIndex];</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\"><span style=\"--0:#B392F0;--1:#24292E\">    </span></span><span style=\"--0:#B392F0;--1:#24292E\">}</span></div></div><div class=\"ec-line\"><div class=\"code\">\n</div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">for</span><span style=\"--0:#B392F0;--1:#24292E\"> (</span><span style=\"--0:#F97583;--1:#9B2323\">int</span><span style=\"--0:#B392F0;--1:#24292E\"> i </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F8F8F8;--1:#115190\">0</span><span style=\"--0:#B392F0;--1:#24292E\">; i </span><span style=\"--0:#F97583;--1:#9B2323\">&lt;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">_waitingCandidates</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Count</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:\n<!-- … tronqué -->",
+        "rect": {
+          "h": 361,
+          "w": 694,
+          "x": 413,
+          "y": 2925
+        },
+        "scroll": {
+          "x": 0,
+          "y": 2700
+        },
+        "selector": "div.expressive-code:nth-of-type(4) > figure.frame > pre > code",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(187, 187, 187)",
+          "display": "block",
+          "font-family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "font-size": "14px",
+          "font-weight": "400",
+          "height": "329.1px",
+          "line-height": "27.4286px",
+          "margin": "0px",
+          "padding": "16px 0px",
+          "width": "694.4px"
+        },
+        "tag": "code",
+        "textExcerpt": "private void AdvanceQueue() { while (_waitingCandidates.Count > 0 && PickAnActionPoint(out int slotIndex)) { _servedCandidates[slotIndex] = _waitingCandidates[0]; _waitingCandidates.RemoveAt(0); _servedCandidates[slotIndex]._queuePoint = _a",
+        "type": "element",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/div[4]/figure[1]/pre[1]/code[1]"
+      },
+      "text": "supprimer",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:42:20+01:00",
+      "drawings": [],
+      "id": "c-dno6pa3dzwl8",
+      "number": 5,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "8feb6ada-d943-4bbb-a472-1a39ff3508ff",
+          "text": "Bloc GetBestPlaceOfType supprimé ; le paragraphe « Choisir un lieu » le décrit en texte."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c05-element.png",
+        "viewport": "c05-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 279,
+          "w": 694,
+          "x": 413,
+          "y": 2045
+        },
+        "html": "<code><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#F97583;--1:#9B2323\">public</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">ActionnablePlace</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GetBestPlaceOfType</span><span style=\"--0:#B392F0;--1:#24292E\">(</span><span style=\"--0:#B392F0;--1:#5F39A6\">Vector3</span><span style=\"--0:#B392F0;--1:#24292E\"> positionFrom</span><span style=\"--0:#BBBBBB;--1:#212121\">,</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GoalType</span><span style=\"--0:#B392F0;--1:#24292E\"> type)</span></div></div><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#B392F0;--1:#24292E\">{</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">var</span><span style=\"--0:#B392F0;--1:#24292E\"> availablePlaces </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">_allPlaces</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#B392F0;--1:#5F39A6\">FindAll</span><span style=\"--0:#B392F0;--1:#24292E\">(p </span><span style=\"--0:#F97583;--1:#9B2323\">=&gt;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">p</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Type</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">==</span><span style=\"--0:#B392F0;--1:#24292E\"> type </span><span style=\"--0:#F97583;--1:#9B2323\">&amp;&amp;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">p</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Ready</span><span style=\"--0:#B392F0;--1:#24292E\">);</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">if</span><span style=\"--0:#B392F0;--1:#24292E\"> (</span><span style=\"--0:#79B8FF;--1:#115190\">availablePlaces</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Count</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F97583;--1:#9B2323\">==</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#F8F8F8;--1:#115190\">0</span><span style=\"--0:#B392F0;--1:#24292E\">) </span><span style=\"--0:#F97583;--1:#9B2323\">return</span><span style=\"--0:#B392F0;--1:#24292E\"> _defaultPlace </span><span style=\"--0:#F97583;--1:#9B2323\">?</span><span style=\"--0:#B392F0;--1:#24292E\"> _defaultPlace </span><span style=\"--0:#F97583;--1:#9B2323\">:</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">null</span><span style=\"--0:#B392F0;--1:#24292E\">;</span></div></div><div class=\"ec-line\"><div class=\"code\">\n</div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">var</span><span style=\"--0:#B392F0;--1:#24292E\"> maxQuality </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">availablePlaces</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#B392F0;--1:#5F39A6\">Max</span><span style=\"--0:#B392F0;--1:#24292E\">(p </span><span style=\"--0:#F97583;--1:#9B2323\">=&gt;</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#79B8FF;--1:#115190\">p</span><span style=\"--0:#B392F0;--1:#24292E\">.</span><span style=\"--0:#79B8FF;--1:#115190\">Quality</span><span style=\"--0:#B392F0;--1:#24292E\">);</span></div></div><div class=\"ec-line\"><div class=\"code\"><span class=\"indent\">    </span><span style=\"--0:#F97583;--1:#9B2323\">var</span><span style=\"--0:#B392F0;--1:#24292E\"> top </span><span style=\"--0:#F97583;--1:#9B2323\">=</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#7\n<!-- … tronqué -->",
+        "rect": {
+          "h": 279,
+          "w": 694,
+          "x": 413,
+          "y": 2045
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1800
+        },
+        "selector": "div.expressive-code:nth-of-type(2) > figure.frame > pre > code",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(187, 187, 187)",
+          "display": "block",
+          "font-family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "font-size": "14px",
+          "font-weight": "400",
+          "height": "246.825px",
+          "line-height": "27.4286px",
+          "margin": "0px",
+          "padding": "16px 0px",
+          "width": "694.4px"
+        },
+        "tag": "code",
+        "textExcerpt": "public ActionnablePlace GetBestPlaceOfType(Vector3 positionFrom, GoalType type) { var availablePlaces = _allPlaces.FindAll(p => p.Type == type && p.Ready); if (availablePlaces.Count == 0) return _defaultPlace ? _defaultPlace : null; var max",
+        "type": "element",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/div[2]/figure[1]/pre[1]/code[1]"
+      },
+      "text": "supprime",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:43:14+01:00",
+      "drawings": [],
+      "id": "c-dno6pyv1bxe8",
+      "number": 6,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "9c51328b-bd31-4212-b87f-f2e4c0ca88b5",
+          "text": "Schéma places-dispositions.svg (FR + EN) : sans file, un pour un, plusieurs pour un, plusieurs pour plusieurs, dans « Distribuer les places »."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "viewport": "c06-viewport.png",
+        "zone": "c06-zone.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 8.79998779296875,
+          "w": 706.3999938964844,
+          "x": 421.6000061035156,
+          "y": 2652.2000122070312
+        },
+        "rect": {
+          "h": 8.79998779296875,
+          "w": 706.3999938964844,
+          "x": 421.6000061035156,
+          "y": 2652.2000122070312
+        },
+        "scroll": {
+          "x": 0,
+          "y": 2300
+        },
+        "type": "zone",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "text": "faire schéma décrivant les différentes situations, 1 / 1, 1 / n, etc...",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:43:33+01:00",
+      "drawings": [],
+      "id": "c-dno6q7fa66r4",
+      "number": 7,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "bcd95738-c443-4627-baa8-22a0aec16882",
+          "text": "Les 4 blocs de code sont supprimés (GetBestPlaceOfType, les deux collections, AdvanceQueue, CreateProcess) ; les phrases qui les annonçaient sont reformulées."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "viewport": "c07-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 702,
+          "w": 1536,
+          "x": 0,
+          "y": 2400
+        },
+        "scroll": {
+          "x": 0,
+          "y": 2400
+        },
+        "type": "page",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        }
+      },
+      "text": "supprimer tou les snippets de code",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:45:43+01:00",
+      "drawings": [],
+      "id": "c-dno6rv28ngj0",
+      "number": 8,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "09618cd5-0d29-4c0d-91fe-7d508d929646",
+          "text": "L'intro s'arrête à ce repère ; la note est reconstruite selon le nouveau plan (Travailler, Attendre, Distribuer les places, Choisir un lieu, Le workflow, À retenir). L'ancienne section est répartie dans ces chapitres."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c08-element.png",
+        "viewport": "c08-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 33,
+          "w": 696,
+          "x": 412,
+          "y": 1304
+        },
+        "html": "<h2 id=\"un-seul-composant-de-lieu-configuré-par-la-donnée\"><button type=\"button\" class=\"heading-anchor\" aria-label=\"Copy link to Un seul composant de lieu, configuré par la donnée\">#</button>Un seul composant de lieu, configuré par la donnée</h2>",
+        "rect": {
+          "h": 33,
+          "w": 696,
+          "x": 412,
+          "y": 1304
+        },
+        "scroll": {
+          "x": 0,
+          "y": 800
+        },
+        "selector": "#un-seul-composant-de-lieu-configuré-par-la-donnée",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Montserrat Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "27px",
+          "font-weight": "500",
+          "height": "32.9375px",
+          "line-height": "32.94px",
+          "margin": "56px 0px 20px",
+          "padding": "0px",
+          "width": "696px"
+        },
+        "tag": "h2",
+        "textExcerpt": "# Un seul composant de lieu, configuré par la donnée",
+        "type": "element",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/h2[1]"
+      },
+      "text": "repere",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T22:58:54+01:00",
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.4863847615069149,
+          "x2": 0.4816318885970395,
+          "y1": 1.04216292693488,
+          "y2": 9.694775004902112
+        }
+      ],
+      "id": "c-dno71yrcuryo",
+      "number": 9,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "85a91fa2-4115-4cb8-8e69-b81d5ad5a79e",
+          "text": "« Work, Break ou Idle » est passé dans la phrase sur le GoalType de l'intro."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c09-element.png",
+        "viewport": "c09-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 54.55000305175781,
+          "w": 504.9500427246094,
+          "x": 434.3999938964844,
+          "y": 1359.3500061035156
+        },
+        "html": "<li><strong>Type d’objectif</strong> : <code>Work</code>, <code>Break</code> ou <code>Idle</code> ; correspond à l’objectif du coworker</li>",
+        "quote": {
+          "exact": "Type d’objectif : Work, Break ou Idle ; correspond à l’objectif du coworker",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 60,
+          "w": 573,
+          "x": 412,
+          "y": 1357
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1200
+        },
+        "selector": "article.post-article > ul:nth-of-type(1) > li:nth-of-type(1)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "list-item",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "17.5px",
+          "font-weight": "400",
+          "height": "59.5px",
+          "line-height": "29.75px",
+          "margin": "0px 0px 10px",
+          "padding": "0px 0px 0px 22px",
+          "width": "572.537px"
+        },
+        "tag": "li",
+        "textExcerpt": "Type d’objectif : Work, Break ou Idle ; correspond à l’objectif du coworker",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/ul[1]/li[1]"
+      },
+      "text": "deplacer ce bullet point dans le paragraphe",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:00:01+01:00",
+      "drawings": [],
+      "id": "c-dno72thde1nk",
+      "number": 10,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "760e48a0-8963-4eb7-bd52-9bfa738b9b24",
+          "text": "Paragraphe « Choisir un lieu » gardé sans le code, avec le rang de qualité (Bronze à Diamant) et la phrase sur le lieu par défaut."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c10-element.png",
+        "viewport": "c10-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 569.6875,
+          "w": 696,
+          "x": 412.3999938964844,
+          "y": 1840.575050354004
+        },
+        "html": "<article class=\"post-article\" data-astro-cid-bvzihdzo=\"\">  <div class=\"post-links\"><a href=\"https://the-real-studio-albert.itch.io/coworking-madness\">Jouer sur itch.io</a><a href=\"https://github.com/StudioAlbert/Prototype-Cowork_Madness\">Code source sur GitHub</a></div>\n<p><a href=\"/projects/cowork-madness/\">Cowork Madness</a> est un jeu de gestion que je prototype sous Unity 6 : des coworkers autonomes font la queue pour un bureau, un café ou les toilettes, pendant que le joueur entretient les machines. Cet article décrit comment l’open space lui-même est modélisé.</p>\n<p>Un bureau, une machine à café, les toilettes et la salle de réunion sont le même composant, <code>ActionnablePlace</code>. Ils ne diffèrent que par leurs données. Le <code>GoalType</code> qu’ils servent fait le lien entre ce que veut un coworker et l’endroit où il peut l’obtenir.</p>\n<img alt=\"Le fournisseur choisit un lieu ; dans le lieu, les coworkers passent de l&amp;#x27;entrée à la file d&amp;#x27;attente puis à un point d&amp;#x27;action libre\" loading=\"lazy\" decoding=\"async\" width=\"760\" height=\"312\" src=\"/_image?href=%2F%40fs%2FD%3A%2F_dev%2Frepos%2F_work%2F_portfolio%2Fsrc%2Fcontent%2Fpost%2F_media%2Fcowork-madness%2Ffr%2Fplaces-queues.svg%3ForigWidth%3D760%26origHeight%3D312%26origFormat%3Dsvg&amp;w=760&amp;h=312&amp;f=svg\" data-image-component=\"true\" class=\"zoomable\" data-in=\"1\">\n<p>Le fournisseur choisit le lieu. À l’intérieur, les coworkers vont de l’entrée vers un point d’action libre en suivant la file d’attente.</p>\n<h2 id=\"un-seul-composant-de-lieu-configuré-par-la-donnée\"><button type=\"button\" class=\"heading-anchor\" aria-label=\"Copy link to Un seul composant de lieu, configuré par la donnée\">#</button>Un seul composant de lieu, configuré par la donnée</h2>\n<ul>\n<li><strong>Type d’objectif</strong> : <code>Work</code>, <code>Break</code> ou <code>Idle</code> ; correspond à l’objectif du coworker</li>\n<li><strong>File</strong> : un <code>QueueManager</code> avec ses points d’entrée, d’attente et d’action</li>\n<li><strong>Traitement</strong> : un temps moyen, une variance, et la possibilité pour les coworkers d’abandonner</li>\n<li><strong>Récompense</strong> : un asset <code>RewardProfile</code> avec gains et pertes de moral et d’argent</li>\n<li><strong>Identité et qualité</strong> : des libellés (<em>« Some coffee ? »</em>, <em>« Having a coffee »</em>) et un rang de Bronze à Diamant</li>\n</ul>\n<p>Un composant <code>Maintainable</code> optionnel ajoute l’usure. Deux propriétés résument un lieu pour l’IA : <code>Ready</code> (il a une place libre et n’est pas en réparation) et <code>Functional</code> (il est actif et pas hors service).</p>\n<h2 id=\"choisir-un-lieu\"><button type=\"button\" class=\"heading-anchor\" aria-label=\"Copy link to Choisir un lieu\">#</button>Choisir un lieu</h2>\n<p>Les lieux s’inscrivent auprès de l’<code>ActionnablePlaceProvider</code> de leur parent quand ils sont activés. Le fournisseur garde les lieux du type demandé qui sont prêts, conserve le meilleur rang de qualité, et en tire un au hasard.</p>\n<div class=\"expressive-code\"><link rel=\"stylesheet\" href=\"/_astro/ec.p2lgo.css\"><script type=\"module\" src=\"/_astro/ec.0vx5m.js\"></script><figure class=\"frame\"><figcaption class=\"header\"></figcaption><pre data-language=\"csharp\"><code><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#F97583;--1:#9B2323\">public</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">ActionnablePlace</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GetBestPlaceOfType</span><span style=\"--0:#B392F0;--1:#24292E\">(</span><span style=\"--0:#B392F0;--1:#5F39A6\">Vector3</span><span style=\"--0:#B392F0;--1:#24292E\"> positionFrom</span><span style=\"--0:#BBBBBB;--1:#212121\">,</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GoalType</span><span style=\"--0:#B392F0;--1:#24292E\"> type)</span></div></div><div class=\"ec-line\"><div class=\"code\">\n<!-- … tronqué -->",
+        "quote": {
+          "exact": "Choisir un lieu\nLes lieux s’inscrivent auprès de l’ActionnablePlaceProvider de leur parent quand ils sont activés. Le fournisseur garde les lieux du type demandé qui sont prêts, conserve le meilleur rang de qualité, et en tire un au hasard.\n\npublic ActionnablePlace GetBestPlaceOfType(Vector3 positionFrom, GoalType type)\n{\n    var availablePlaces = _allPlaces.FindAll(p => p.Type == type && p.Ready);\n    if (availablePlaces.Count == 0) return _defaultPlace ? _defaultPlace : null;\n\n    var maxQuality = availablePlaces.Max(p => p.Quality);\n    var top = availablePlaces.Where(p => p.Quality == maxQuality).ToList();\n    return top[Random.Range(0, top.Count)];\n}\n\nLe lieu par défaut récupère les coworkers quand rien n’est libre : un open space plein ne laisse jamais le graphe sans cible.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 4144,
+          "w": 696,
+          "x": 412,
+          "y": 537
+        },
+        "scroll": {
+          "x": 0,
+          "y": 1773
+        },
+        "selector": "article.post-article",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "4143.99px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "696px"
+        },
+        "tag": "article",
+        "textExcerpt": "Jouer sur itch.io Code source sur GitHub Cowork Madness est un jeu de gestion que je prototype sous Unity 6 : des coworkers autonomes font la queue pour un bureau, un café ou les toilettes, pendant que le joueur entretient les machines. Cet",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]"
+      },
+      "text": "garder ce paragraphe",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:01:15+01:00",
+      "drawings": [],
+      "id": "c-dno73r7c3di4",
+      "number": 11,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "6bec377c-5b07-4d71-8d3c-1730d2c8a21f",
+          "text": "Paragraphe sur l'usure et la réparation gardé dans le chapitre « Travailler », avec le schéma places-travailler.svg."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c11-element.png",
+        "viewport": "c11-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 147.3000030517578,
+          "w": 555.2000732421875,
+          "x": 412.3999938964844,
+          "y": 4057.750045776367
+        },
+        "html": "<p>Chaque seconde d’utilisation fait baisser la maintenance de la machine. Sous le seuil de dégradation, le lieu multiplie le temps de traitement et retire une pénalité de moral de sa récompense ; à zéro, il est hors service et l’IA abandonne. Le joueur le répare contre de l’argent, ce qui remet la valeur au maximum.</p>",
+        "quote": {
+          "exact": "Chaque seconde d’utilisation fait baisser la maintenance de la machine. Sous le seuil de dégradation, le lieu multiplie le temps de traitement et retire une pénalité de moral de sa récompense ; à zéro, il est hors service et l’IA abandonne. Le joueur le répare contre de l’argent, ce qui remet la valeur au maximum.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 153,
+          "w": 557,
+          "x": 412,
+          "y": 4055
+        },
+        "scroll": {
+          "x": 0,
+          "y": 3873
+        },
+        "selector": "p:nth-of-type(13)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "17.5px",
+          "font-weight": "400",
+          "height": "153.125px",
+          "line-height": "30.625px",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "width": "556.513px"
+        },
+        "tag": "p",
+        "textExcerpt": "Chaque seconde d’utilisation fait baisser la maintenance de la machine. Sous le seuil de dégradation, le lieu multiplie le temps de traitement et retire une pénalité de moral de sa récompense ; à zéro, il est hors service et l’IA abandonne.",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/p[13]"
+      },
+      "text": "garder ces éléments comme contenu du chapitre 1 du nouveau plan",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:01:57+01:00",
+      "drawings": [],
+      "id": "c-dno74av88zkg",
+      "number": 12,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [
+        {
+          "author": "Studio Albert",
+          "createdAt": "2026-12-18T23:16:29+01:00",
+          "id": "46b8a256-5114-4933-8562-6ee70b5077da",
+          "text": "Section QueueProbe supprimée, ainsi que sa mention dans « À retenir » et dans la description."
+        }
+      ],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c12-element.png",
+        "viewport": "c12-viewport.png"
+      },
+      "source": "web",
+      "status": "resolved",
+      "target": {
+        "frame": {
+          "h": 363.8875122070313,
+          "w": 572.5374755859375,
+          "x": 412.3999938964844,
+          "y": 3463.225051879883
+        },
+        "html": "<article class=\"post-article\" data-astro-cid-bvzihdzo=\"\">  <div class=\"post-links\"><a href=\"https://the-real-studio-albert.itch.io/coworking-madness\">Jouer sur itch.io</a><a href=\"https://github.com/StudioAlbert/Prototype-Cowork_Madness\">Code source sur GitHub</a></div>\n<p><a href=\"/projects/cowork-madness/\">Cowork Madness</a> est un jeu de gestion que je prototype sous Unity 6 : des coworkers autonomes font la queue pour un bureau, un café ou les toilettes, pendant que le joueur entretient les machines. Cet article décrit comment l’open space lui-même est modélisé.</p>\n<p>Un bureau, une machine à café, les toilettes et la salle de réunion sont le même composant, <code>ActionnablePlace</code>. Ils ne diffèrent que par leurs données. Le <code>GoalType</code> qu’ils servent fait le lien entre ce que veut un coworker et l’endroit où il peut l’obtenir.</p>\n<img alt=\"Le fournisseur choisit un lieu ; dans le lieu, les coworkers passent de l&amp;#x27;entrée à la file d&amp;#x27;attente puis à un point d&amp;#x27;action libre\" loading=\"lazy\" decoding=\"async\" width=\"760\" height=\"312\" src=\"/_image?href=%2F%40fs%2FD%3A%2F_dev%2Frepos%2F_work%2F_portfolio%2Fsrc%2Fcontent%2Fpost%2F_media%2Fcowork-madness%2Ffr%2Fplaces-queues.svg%3ForigWidth%3D760%26origHeight%3D312%26origFormat%3Dsvg&amp;w=760&amp;h=312&amp;f=svg\" data-image-component=\"true\" class=\"zoomable\" data-in=\"1\">\n<p>Le fournisseur choisit le lieu. À l’intérieur, les coworkers vont de l’entrée vers un point d’action libre en suivant la file d’attente.</p>\n<h2 id=\"un-seul-composant-de-lieu-configuré-par-la-donnée\"><button type=\"button\" class=\"heading-anchor\" aria-label=\"Copy link to Un seul composant de lieu, configuré par la donnée\">#</button>Un seul composant de lieu, configuré par la donnée</h2>\n<ul>\n<li><strong>Type d’objectif</strong> : <code>Work</code>, <code>Break</code> ou <code>Idle</code> ; correspond à l’objectif du coworker</li>\n<li><strong>File</strong> : un <code>QueueManager</code> avec ses points d’entrée, d’attente et d’action</li>\n<li><strong>Traitement</strong> : un temps moyen, une variance, et la possibilité pour les coworkers d’abandonner</li>\n<li><strong>Récompense</strong> : un asset <code>RewardProfile</code> avec gains et pertes de moral et d’argent</li>\n<li><strong>Identité et qualité</strong> : des libellés (<em>« Some coffee ? »</em>, <em>« Having a coffee »</em>) et un rang de Bronze à Diamant</li>\n</ul>\n<p>Un composant <code>Maintainable</code> optionnel ajoute l’usure. Deux propriétés résument un lieu pour l’IA : <code>Ready</code> (il a une place libre et n’est pas en réparation) et <code>Functional</code> (il est actif et pas hors service).</p>\n<h2 id=\"choisir-un-lieu\"><button type=\"button\" class=\"heading-anchor\" aria-label=\"Copy link to Choisir un lieu\">#</button>Choisir un lieu</h2>\n<p>Les lieux s’inscrivent auprès de l’<code>ActionnablePlaceProvider</code> de leur parent quand ils sont activés. Le fournisseur garde les lieux du type demandé qui sont prêts, conserve le meilleur rang de qualité, et en tire un au hasard.</p>\n<div class=\"expressive-code\"><link rel=\"stylesheet\" href=\"/_astro/ec.p2lgo.css\"><script type=\"module\" src=\"/_astro/ec.0vx5m.js\"></script><figure class=\"frame\"><figcaption class=\"header\"></figcaption><pre data-language=\"csharp\"><code><div class=\"ec-line\"><div class=\"code\"><span style=\"--0:#F97583;--1:#9B2323\">public</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">ActionnablePlace</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GetBestPlaceOfType</span><span style=\"--0:#B392F0;--1:#24292E\">(</span><span style=\"--0:#B392F0;--1:#5F39A6\">Vector3</span><span style=\"--0:#B392F0;--1:#24292E\"> positionFrom</span><span style=\"--0:#BBBBBB;--1:#212121\">,</span><span style=\"--0:#B392F0;--1:#24292E\"> </span><span style=\"--0:#B392F0;--1:#5F39A6\">GoalType</span><span style=\"--0:#B392F0;--1:#24292E\"> type)</span></div></div><div class=\"ec-line\"><div class=\"code\">\n<!-- … tronqué -->",
+        "quote": {
+          "exact": "Vérifier la file de l’extérieur\nQueueProbe se place à côté d’une file et vérifie ses invariants dans LateUpdate, après l’exécution des graphes. Il ne lit que l’état public, ce qui lui a permis de traverser la réécriture de la file sans changement.\n\nChaque candidat inscrit occupe un point\nDeux candidats ne partagent jamais un point\nUn point est occupé si et seulement si un candidat s’y trouve\nChaque violation distincte n’est loggée qu’une fois : une file cassée donne une erreur claire plutôt qu’un déluge.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 4144,
+          "w": 696,
+          "x": 412,
+          "y": 537
+        },
+        "scroll": {
+          "x": 0,
+          "y": 3273
+        },
+        "selector": "article.post-article",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "18px",
+          "font-weight": "400",
+          "height": "4143.99px",
+          "line-height": "29.16px",
+          "margin": "0px",
+          "padding": "0px",
+          "width": "696px"
+        },
+        "tag": "article",
+        "textExcerpt": "Jouer sur itch.io Code source sur GitHub Cowork Madness est un jeu de gestion que je prototype sous Unity 6 : des coworkers autonomes font la queue pour un bureau, un café ou les toilettes, pendant que le joueur entretient les machines. Cet",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]"
+      },
+      "text": "supprimer la probe n'a jamais servie",
+      "updatedAt": "2026-12-18T23:16:29+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:20:24+01:00",
+      "drawings": [],
+      "id": "c-dno7if2iu7w4",
+      "number": 13,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c13-element.png",
+        "viewport": "c13-viewport.png"
+      },
+      "source": "web",
+      "status": "open",
+      "target": {
+        "frame": {
+          "h": 55.425018310546875,
+          "w": 552.3875732421875,
+          "x": 412.3999938964844,
+          "y": 1048.6875
+        },
+        "html": "<p>Un bureau, une machine à café, les toilettes et la salle de réunion sont le même composant, <code>ActionnablePlace</code>. Ils ne diffèrent que par leurs données. Le <code>GoalType</code> qu’ils servent (<code>Work</code>, <code>Break</code> ou <code>Idle</code>) fait le lien entre ce que veut un coworker et l’endroit où il peut l’obtenir.</p>",
+        "quote": {
+          "exact": "Le GoalType qu’ils servent (Work, Break ou Idle) fait le lien entre ce que veut un coworker et l’endroit où il peut l’obtenir.",
+          "prefix": "iffèrent que par leurs données. ",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 123,
+          "w": 557,
+          "x": 412,
+          "y": 985
+        },
+        "scroll": {
+          "x": 0,
+          "y": 800
+        },
+        "selector": "p:nth-of-type(3)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "17.5px",
+          "font-weight": "400",
+          "height": "122.5px",
+          "line-height": "30.625px",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "width": "556.513px"
+        },
+        "tag": "p",
+        "textExcerpt": "Un bureau, une machine à café, les toilettes et la salle de réunion sont le même composant, ActionnablePlace. Ils ne diffèrent que par leurs données. Le GoalType qu’ils servent (Work, Break ou Idle) fait le lien entre ce que veut un coworke",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/p[3]"
+      },
+      "text": "Déplacer dans chapitre choix de la machine",
+      "updatedAt": "2026-12-18T23:20:24+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:21:18+01:00",
+      "drawings": [
+        {
+          "color": "#e03131",
+          "type": "arrow",
+          "x1": 0.5644524675297352,
+          "x2": 0.5486535666446926,
+          "y1": 0.8549020804610907,
+          "y2": 0.5359477124183006
+        }
+      ],
+      "id": "c-dno7j3vg6ec8",
+      "number": 14,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c14-element.png",
+        "viewport": "c14-viewport.png"
+      },
+      "source": "web",
+      "status": "open",
+      "target": {
+        "frame": {
+          "h": 153,
+          "w": 557,
+          "x": 412,
+          "y": 2451
+        },
+        "html": "<p>Chaque seconde d’utilisation fait baisser la maintenance de la machine. Sous le seuil de dégradation, le lieu multiplie le temps de traitement et retire une pénalité de moral de sa récompense ; à zéro, il est hors service et l’IA abandonne. Le joueur le répare contre de l’argent, ce qui remet la valeur au maximum.</p>",
+        "rect": {
+          "h": 153,
+          "w": 557,
+          "x": 412,
+          "y": 2451
+        },
+        "scroll": {
+          "x": 0,
+          "y": 2100
+        },
+        "selector": "p:nth-of-type(8)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "17.5px",
+          "font-weight": "400",
+          "height": "153.125px",
+          "line-height": "30.625px",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "width": "556.513px"
+        },
+        "tag": "p",
+        "textExcerpt": "Chaque seconde d’utilisation fait baisser la maintenance de la machine. Sous le seuil de dégradation, le lieu multiplie le temps de traitement et retire une pénalité de moral de sa récompense ; à zéro, il est hors service et l’IA abandonne.",
+        "type": "element",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/p[8]"
+      },
+      "text": "aller a la ligne sur la fleche",
+      "updatedAt": "2026-12-18T23:21:18+01:00"
+    },
+    {
+      "author": "Studio Albert",
+      "createdAt": "2026-12-18T23:22:13+01:00",
+      "drawings": [],
+      "id": "c-dno7jt32bc0s",
+      "number": 15,
+      "references": {
+        "images": [],
+        "text": ""
+      },
+      "replies": [],
+      "review": "2026-12-18-22-37",
+      "screenshots": {
+        "element": "c15-element.png",
+        "viewport": "c15-viewport.png"
+      },
+      "source": "web",
+      "status": "open",
+      "target": {
+        "frame": {
+          "h": 86.04998779296875,
+          "w": 550.5125732421875,
+          "x": 412.3999938964844,
+          "y": 3613.862518310547
+        },
+        "html": "<p>Le projet a eu quatre gestionnaires de file presque identiques, un par disposition. Il n’en reste qu’un, <code>QueueManager</code>, dont la disposition vient de ses listes de points.</p>",
+        "quote": {
+          "exact": "Le projet a eu quatre gestionnaires de file presque identiques, un par disposition. Il n’en reste qu’un, QueueManager, dont la disposition vient de ses listes de points.",
+          "prefix": "",
+          "suffix": ""
+        },
+        "rect": {
+          "h": 92,
+          "w": 557,
+          "x": 412,
+          "y": 3611
+        },
+        "scroll": {
+          "x": 0,
+          "y": 3300
+        },
+        "selector": "p:nth-of-type(11)",
+        "styles": {
+          "background-color": "rgba(0, 0, 0, 0)",
+          "color": "rgb(224, 224, 224)",
+          "display": "block",
+          "font-family": "\"Source Sans 3 Variable\", -apple-system, system-ui, sans-serif",
+          "font-size": "17.5px",
+          "font-weight": "400",
+          "height": "91.875px",
+          "line-height": "30.625px",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "width": "556.513px"
+        },
+        "tag": "p",
+        "textExcerpt": "Le projet a eu quatre gestionnaires de file presque identiques, un par disposition. Il n’en reste qu’un, QueueManager, dont la disposition vient de ses listes de points.",
+        "type": "text",
+        "viewport": {
+          "devicePixelRatio": 1.25,
+          "height": 702,
+          "width": 1536
+        },
+        "xpath": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/article[1]/p[11]"
+      },
+      "text": "enleve le passage sur \"avant\"\nreformule",
+      "updatedAt": "2026-12-18T23:22:13+01:00"
+    }
+  ],
+  "document": {
+    "file": "src/content/post/cowork-madness-places-queues.md",
+    "folder": "post-cowork-madness-places-queues.md",
+    "published": true,
+    "sourceType": "md",
+    "title": "Cowork Madness 4/4 — lieux, files et objectifs : modéliser un espace de coworking | Sebastien Albert",
+    "url": "http://localhost:3001/posts/cowork-madness-places-queues"
+  },
+  "review": "2026-12-18-22-37",
+  "schema": "review-assistant/1"
+}

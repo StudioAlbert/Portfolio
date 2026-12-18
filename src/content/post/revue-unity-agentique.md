@@ -26,7 +26,7 @@ Le skill de revue regarde le code selon sept axes :
 
 ![Les sept axes de revue](./_media/revue-unity/axes-revue.svg)
 
-La liste est volontairement courte. Un agent à qui l'on demande de « tout vérifier » produit une avalanche de remarques ; sept axes donnent une revue qu'on lit jusqu'au bout.
+Ce sont des points techniques, importants et quantifiables, qui structurent un projet et sa qualité. De plus, ces points sont formulés pour bénéficier au maximum d'un parcours de la codebase par un agent.
 
 ## Un classement simple mais rigoureux
 
