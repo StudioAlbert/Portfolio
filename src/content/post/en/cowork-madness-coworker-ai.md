@@ -2,7 +2,7 @@
 title: "Cowork Madness 3/4 — coworker AI: a goal motor feeding a behaviour tree"
 description: "How a coworker decides what to do: a C# GoalMotor picks the goal, a Unity Behavior graph goes and gets it with small custom nodes."
 publishDate: 2026-12-03T09:02:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "unity behavior", "ai", "devlog"]
 ---
 

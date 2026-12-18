@@ -2,7 +2,7 @@
 title: "Cowork Madness 3/4 — l'IA des coworkers : un moteur d'objectifs qui alimente un behaviour tree"
 description: "Comment un coworker décide quoi faire : un GoalMotor en C# choisit l'objectif, un graphe Unity Behavior va le chercher avec des nœuds maison."
 publishDate: 2026-12-03T09:02:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "unity behavior", "ia", "devlog"]
 ---
 
