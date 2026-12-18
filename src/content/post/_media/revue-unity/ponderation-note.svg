@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" font-family="Inter, Segoe UI, system-ui, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="head-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="head-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E30613"/></marker></defs>
+<rect width="1100" height="540" fill="#ffffff"/>
+<path d="M262,164.0 C355,164.0 355,193.0 448,193.0" fill="none" stroke="#E30613" stroke-width="3.5" stroke-opacity="0.9"/>
+<path d="M262,164.0 C355,164.0 355,323.0 448,323.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,164.0 C355,164.0 355,453.0 448,453.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-opacity="0.9"/>
+<path d="M262,212.0 C355,212.0 355,323.0 448,323.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,212.0 C355,212.0 355,453.0 448,453.0" fill="none" stroke="#E30613" stroke-width="3.5" stroke-opacity="0.9"/>
+<path d="M262,260.0 C355,260.0 355,193.0 448,193.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,260.0 C355,260.0 355,323.0 448,323.0" fill="none" stroke="#E30613" stroke-width="3.5" stroke-opacity="0.9"/>
+<path d="M262,260.0 C355,260.0 355,453.0 448,453.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,308.0 C355,308.0 355,193.0 448,193.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-opacity="0.9"/>
+<path d="M262,308.0 C355,308.0 355,323.0 448,323.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,308.0 C355,308.0 355,453.0 448,453.0" fill="none" stroke="#E30613" stroke-width="3.5" stroke-opacity="0.9"/>
+<path d="M262,356.0 C355,356.0 355,193.0 448,193.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,356.0 C355,356.0 355,323.0 448,323.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-opacity="0.9"/>
+<path d="M262,356.0 C355,356.0 355,453.0 448,453.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,404.0 C355,404.0 355,193.0 448,193.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,404.0 C355,404.0 355,323.0 448,323.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,404.0 C355,404.0 355,453.0 448,453.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-opacity="0.9"/>
+<path d="M262,452.0 C355,452.0 355,193.0 448,193.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<path d="M262,452.0 C355,452.0 355,323.0 448,323.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-opacity="0.9"/>
+<path d="M262,452.0 C355,452.0 355,453.0 448,453.0" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-opacity="0.9"/>
+<rect x="20" y="16" width="1060" height="62" rx="10" fill="#E30613"/>
+<text x="550.0" y="50.0" text-anchor="middle" font-size="21" font-weight="800" fill="#fff">Note du constat = (2,5 × Extensibilité + 1,5 × Lisibilité + Gain) / 5</text>
+<text x="550.0" y="69.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">chaque critère = Σ (poids × points de l'axe) / Σ poids, sur les axes touchés · A = 5 … F = 0</text>
+<text x="150" y="122.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1a1a1a">7 axes</text>
+<text x="560" y="122.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1a1a1a">3 critères</text>
+<text x="930" y="122.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1a1a1a">notes</text>
+<rect x="40" y="146" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="169.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">SOLID</text>
+<rect x="40" y="194" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="217.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Nommage</text>
+<rect x="40" y="242" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="265.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Classes courtes</text>
+<rect x="40" y="290" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="313.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Code mort</text>
+<rect x="40" y="338" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="361.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Réglages SO</text>
+<rect x="40" y="386" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="409.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Patterns</text>
+<rect x="40" y="434" width="220" height="36" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="150.0" y="457.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Champs publics</text>
+<rect x="450" y="166" width="220" height="54" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="560.0" y="191.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Extensibilité</text>
+<text x="560.0" y="208.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">poids 2,5</text>
+<rect x="450" y="296" width="220" height="54" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="560.0" y="321.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Lisibilité</text>
+<text x="560.0" y="338.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">poids 1,5</text>
+<rect x="450" y="426" width="220" height="54" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="560.0" y="451.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Gain</text>
+<text x="560.0" y="468.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">poids 1</text>
+<rect x="820" y="256" width="230" height="62" rx="10" fill="#E30613" stroke="#E30613" stroke-width="2.5"/>
+<text x="935.0" y="285.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Note du constat</text>
+<text x="935.0" y="302.0" text-anchor="middle" font-size="12" font-weight="500" fill="#fff">de A à F</text>
+<path d="M674,193.0 L814,273" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#head-ink)"/>
+<path d="M674,323.0 L814,287" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#head-ink)"/>
+<path d="M674,453.0 L814,301" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#head-ink)"/>
+<path d="M935.0,322 L935.0,382" fill="none" stroke="#E30613" stroke-width="2.5" stroke-linecap="round" marker-end="url(#head-red)"/>
+<text x="975.0" y="356.0" text-anchor="start" font-size="13" font-weight="600" fill="#E30613">moyenne</text>
+<rect x="820" y="386" width="230" height="56" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="935.0" y="412.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Note du topic</text>
+<text x="935.0" y="429.0" text-anchor="middle" font-size="12" font-weight="500" fill="#6e6e6e">moyenne des constats</text>
+<text x="290" y="494.0" text-anchor="end" font-size="12" font-weight="600" fill="#6e6e6e">poids de l'axe dans le critère :</text>
+<path d="M300,490 L340,490" stroke="#d6d6d6" stroke-width="1.5"/>
+<text x="352" y="494.0" text-anchor="start" font-size="13" font-weight="700" fill="#1a1a1a">1</text>
+<path d="M390,490 L430,490" stroke="#9a9a9a" stroke-width="2.5"/>
+<text x="442" y="494.0" text-anchor="start" font-size="13" font-weight="700" fill="#1a1a1a">2</text>
+<path d="M480,490 L520,490" stroke="#E30613" stroke-width="3.5"/>
+<text x="532" y="494.0" text-anchor="start" font-size="13" font-weight="700" fill="#1a1a1a">3</text>
+<text x="575" y="494.0" text-anchor="start" font-size="12" font-weight="500" fill="#6e6e6e">pas de lien = 0</text>
+<text x="550.0" y="522.0" text-anchor="middle" font-size="13" font-weight="500" fill="#6e6e6e">un constat ne note que les axes qu'il touche · les bugs ne comptent dans aucune note</text>
+</svg>
