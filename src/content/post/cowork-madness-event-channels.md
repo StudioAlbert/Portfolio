@@ -2,7 +2,7 @@
 title: "Cowork Madness 1/4 — des event channels partagés par le C# et les behaviour graphs"
 description: "Comment les systèmes de Cowork Madness communiquent : des event channels ScriptableObject que le C# et les graphes Unity Behavior utilisent tels quels."
 publishDate: 2026-12-03T09:00:00
-draft: true
+draft: false
 tags: ["cowork madness", "unity", "unity behavior", "architecture", "devlog"]
 ---
 
@@ -51,6 +51,8 @@ Un seul type de channel pour le code et les graphes supprime la couche de colle 
 ## Sources
 
 - [Observer pattern](https://en.wikipedia.org/wiki/Observer_pattern), Wikipédia
+- [Observer](https://refactoring.guru/design-patterns/observer), Refactoring.Guru
+- Jason Weimann, [*Game Events - Power & Simplicity in Unity3D*](https://youtu.be/lgA8KirhLEU), vidéo YouTube
 - Unity, [*Level up your code with design patterns and SOLID*](https://unity.com/resources/design-patterns-solid-ebook), édition Unity 6 : chapitre « Observer pattern » (p. 93)
 
 *Suite : [le data binding runtime d'UI Toolkit](/posts/cowork-madness-ui-toolkit-binding/).*
