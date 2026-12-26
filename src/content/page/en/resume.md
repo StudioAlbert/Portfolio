@@ -15,13 +15,8 @@ I also teach games programming at SAE Institute Geneva.
 
 - **[Cowork Madness](/en/projects/cowork-madness/)** — management game prototype, autonomous NPCs · Unity 6, Unity Behavior, UI Toolkit, WebGL
 - **[UI Toolkit Bindings Browser](/en/projects/bindings-browser/)** — Unity editor tool that checks data bindings before Play · [code on GitHub](https://github.com/StudioAlbert/UIToolkitBidingControlWindow)
-- **[SNCF training simulator](/en/projects/simulateur-formation-sncf/)** — commissioned by SNCF · 3D replica of the braking system, validated with domain experts · Unity, C#
-- **[Savoirs en mouvement](/en/projects/savoirs-en-mouvement/)** — QIMEL association · AR app for an exhibition · Unity, AR Foundation
-- **[Spreads](/en/projects/spreads/)** — video / VJ installation with physical lights · Arduino, LEDs
-- **[Knowledges](/en/projects/knowledges-vault-agents/)** — course repository run by AI agents · Claude Code, skills, Node, Python, GitHub Actions
 - **[Agentic code review for Unity](/en/posts/revue-unity-agentique/)** — seven axes, weighted grade, rules corrected through feedback · Claude, Unity
-- **Review Assistant** — annotation app (web, PDF, Markdown) whose notes are processed by Claude · Rust, Tauri, TypeScript
-- Full selection: [Projects](/en/projects/)
+- All projects: [Projects section](/en/projects/)
 
 ## Skills
 
