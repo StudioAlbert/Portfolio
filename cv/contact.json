@@ -1,0 +1,14 @@
+{
+	"fr": {
+		"title": "Contact",
+		"lines": ["Lyon, France", "06 29 78 51 72", "sebastien.albert.perso@gmail.com"],
+		"languagesTitle": "Langues",
+		"languages": ["**Français** — langue maternelle", "**Anglais** — professionnel"]
+	},
+	"en": {
+		"title": "Contact",
+		"lines": ["Lyon, France", "+33 6 29 78 51 72", "sebastien.albert.perso@gmail.com"],
+		"languagesTitle": "Languages",
+		"languages": ["**French** — native", "**English** — professional"]
+	}
+}

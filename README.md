@@ -117,7 +117,8 @@ The site is bilingual: French (default) at the root, English under `/en/` with t
   bounce, and crawlers (which do not run the script) still index `/` as the French home.
 - **OG cards**: English cards live in `public/og/en/` — regenerate them with
   `node scripts/generate-og-cards.mjs og/en`.
-- **CV PDF**: `cv/cv-en.html` → `public/CV_Sebastien_Albert_EN.pdf` (see `cv/README.md`).
+- **CV PDF**: both PDFs are generated from `src/content/page/resume.md` and `en/resume.md` on every build
+  (`pnpm cv`, see `cv/README.md`). They are not committed.
 
 ## Project layout
 
