@@ -6,13 +6,13 @@ Source des CV PDF de Sébastien Albert. Édités à la main, exportés en PDF vi
 
 Trois versions, même gabarit (`cv.css`, `photo.jpg`) :
 
-- **`cv.html`** → `public/CV_Sebastien_Albert.pdf` — version **enseignement** (par défaut, cadrage
-  Gameplay & IA · Enseignant & Coordinateur académique).
+- **`cv.html`** → `public/CV_Sebastien_Albert.pdf` — version par défaut, téléchargée depuis la page
+  CV du site. Même contenu et même ordre que `src/content/page/resume.md`.
 - **`cv-industrie.html`** → `public/CV_Sebastien_Albert_Industrie.pdf` — version **industrie**,
   orientée logiciel / tech : mène avec le développement hands-on (Studio Albert, parcours dev
   LogSystem/PRESI/Gebo, projets techniques) et condense l'enseignement.
 - **`cv-en.html`** → `public/CV_Sebastien_Albert_EN.pdf` — version **anglaise** (anglais
-  britannique) de la variante enseignement, téléchargée depuis la page CV anglaise du site
+  britannique) de la version par défaut, téléchargée depuis la page CV anglaise du site
   (`/en/resume/`).
 
 ## Générer le PDF

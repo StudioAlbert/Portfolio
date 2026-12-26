@@ -15,15 +15,14 @@ I also teach games programming at SAE Institute Geneva.
 
 - **[Cowork Madness](/en/projects/cowork-madness/)** — management game prototype, autonomous NPCs · Unity 6, Unity Behavior, UI Toolkit, WebGL
 - **[UI Toolkit Bindings Browser](/en/projects/bindings-browser/)** — Unity editor tool that checks data bindings before Play · [code on GitHub](https://github.com/StudioAlbert/UIToolkitBidingControlWindow)
-- **[SNCF training simulator](/en/projects/simulateur-formation-sncf/)** — commissioned by SNCF · 3D replica of the braking system, validated with domain experts · Unity, C#
-- **[Savoirs en mouvement](/en/projects/savoirs-en-mouvement/)** — QIMEL association · AR app for an exhibition · Unity, AR Foundation
-- **[Spreads](/en/projects/spreads/)** — video / VJ installation with physical lights · Arduino, LEDs
-- Full selection: [Projects](/en/projects/)
+- **[Agentic code review for Unity](/en/posts/revue-unity-agentique/)** — seven axes, weighted grade, rules corrected through feedback · Claude, Unity
+- All projects: [Projects section](/en/projects/)
 
 ## Skills
 
 - **Game programming** — C#, C++ · gameplay, NPC programming, procedural generation, VR / AR / XR, real-time systems
 - **Unity Certified Expert — Programmer** _(Certiport, 2024)_
+- **Agentic AI** — Claude Code, skills, agents in GitHub Actions, agent-based code review
 - **Computer vision** — OpenCV (image processing, measurement)
 - **Other languages & frameworks** — WinDev, JavaScript / P5.js, Processing
 - **3D modelling** — Maya, Softimage XSI
@@ -42,7 +41,9 @@ I also teach games programming at SAE Institute Geneva.
 **SAE Institute Geneva** · Permanent · Aug 2021 — present
 
 - **C# / Unity** courses: gameplay, UI, procedural generation, **AI** (autonomous NPCs, behaviour trees)
-- **C++** courses: general programming, SFML
+- **Modern C++ (C++17 / 20 / 23)** courses, from first program to advanced curriculum: memory and object lifetime, STL, templates and concepts, ranges, error handling (`std::expected`), design patterns
+- Reference projects written in C++: [A* pathfinding](https://github.com/StudioAlbert/cpp_astar_course_companion) (`std::mdspan`), [binary serialization](https://github.com/StudioAlbert/CPlusPlus_Course_Serialization), [builder](https://github.com/StudioAlbert/cpp_builder_pattern_course_companion), [2D physics](https://github.com/StudioAlbert/GPR-CF-SBD-XX---Box2D-Examples) (Box2D, SFML 3)
+- Tooling: CMake, vcpkg, CLion, Git; code review of student projects
 - Coordination of masterclasses and workshops with guest speakers
 
 ### Unity & Creative Coding Lecturer — game and design schools

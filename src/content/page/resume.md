@@ -15,15 +15,14 @@ J'enseigne aussi la programmation de jeux à SAE Institute Genève.
 
 - **[Cowork Madness](/projects/cowork-madness/)** — prototype de jeu de gestion, PNJ autonomes · Unity 6, Unity Behavior, UI Toolkit, WebGL
 - **[UI Toolkit Bindings Browser](/projects/bindings-browser/)** — outil d'éditeur Unity qui vérifie les data bindings avant Play · [code sur GitHub](https://github.com/StudioAlbert/UIToolkitBidingControlWindow)
-- **[Simulateur de formation SNCF](/projects/simulateur-formation-sncf/)** — commande SNCF · réplique 3D du système de freinage, validée avec les experts métier · Unity, C#
-- **[Savoirs en mouvement](/projects/savoirs-en-mouvement/)** — association QIMEL · application AR pour exposition · Unity, AR Foundation
-- **[Spreads](/projects/spreads/)** — installation vidéo / VJ avec lumières physiques · Arduino, LEDs
-- Toute la sélection : [Projets](/projects/)
+- **[Revue de code Unity par un agent](/posts/revue-unity-agentique/)** — sept axes, note pondérée, règles corrigées au fil des retours · Claude, Unity
+- Tous les projets : [section Projets](/projects/)
 
 ## Compétences
 
 - **Game programming** — C#, C++ · gameplay, programmation de PNJ, génération procédurale, VR / AR / XR, systèmes temps réel
 - **Unity Certified Expert — Programmer** _(Certiport, 2024)_
+- **IA agentique** — Claude Code, skills, agents dans GitHub Actions, revue de code par agent
 - **Vision par ordinateur** — OpenCV (traitement d'image, mesure)
 - **Autres langages & frameworks** — WinDev, JavaScript / P5.js, Processing
 - **Modélisation 3D** — Maya, Softimage XSI
@@ -42,7 +41,9 @@ J'enseigne aussi la programmation de jeux à SAE Institute Genève.
 **SAE Institute Genève** · CDI · août 2021 — aujourd'hui
 
 - Cours **C# / Unity** : gameplay, UI, génération procédurale, **IA** (PNJ autonomes, behaviour trees)
-- Cours **C++** : programmation générale, SFML
+- Cours **C++ moderne (C++17 / 20 / 23)**, du premier programme au cursus avancé : mémoire et cycle de vie, STL, templates et concepts, ranges, gestion d'erreurs (`std::expected`), design patterns
+- Projets de référence écrits en C++ : [pathfinding A*](https://github.com/StudioAlbert/cpp_astar_course_companion) (`std::mdspan`), [sérialisation binaire](https://github.com/StudioAlbert/CPlusPlus_Course_Serialization), [builder](https://github.com/StudioAlbert/cpp_builder_pattern_course_companion), [physique 2D](https://github.com/StudioAlbert/GPR-CF-SBD-XX---Box2D-Examples) (Box2D, SFML 3)
+- Outillage : CMake, vcpkg, CLion, Git ; revue de code des projets étudiants
 - Coordination de masterclass et workshops avec des intervenants externes
 
 ### Enseignant Unity et code créatif — écoles de jeu vidéo et de design
