@@ -25,3 +25,9 @@ pnpm-debug.log*
 .astro
 .idea
 temp/
+
+# CV générés par `pnpm cv` depuis src/content/page/resume.md (voir cv/README.md)
+cv/cv.html
+cv/cv-en.html
+public/CV_Sebastien_Albert.pdf
+public/CV_Sebastien_Albert_EN.pdf

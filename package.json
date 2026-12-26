@@ -6,8 +6,11 @@
 	"private": true,
 	"packageManager": "pnpm@10.19.0",
 	"scripts": {
+		"cv": "node cv/build.mjs",
+		"predev": "node cv/build.mjs --optional",
 		"dev": "astro dev",
 		"start": "astro dev",
+		"prebuild": "node cv/build.mjs",
 		"build": "astro check && astro build",
 		"postbuild": "pagefind --site dist",
 		"preview": "astro preview",

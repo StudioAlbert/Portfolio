@@ -1,85 +1,45 @@
-# CV — source HTML
+# CV téléchargeables
 
-Source des CV PDF de Sébastien Albert. Édités à la main, exportés en PDF via Chrome/Edge.
+Les PDF derrière le bouton « Télécharger en PDF » sont **générés depuis les pages CV du site**.
+Pour changer le CV, modifier la page : le PDF suit à la publication.
 
-## Variantes
+| Texte à modifier | PDF généré |
+| --- | --- |
+| `src/content/page/resume.md` | `public/CV_Sebastien_Albert.pdf` |
+| `src/content/page/en/resume.md` | `public/CV_Sebastien_Albert_EN.pdf` |
 
-Trois versions, même gabarit (`cv.css`, `photo.jpg`) :
+Les coordonnées et les langues, absentes de la page web, sont dans `contact.json`.
 
-- **`cv.html`** → `public/CV_Sebastien_Albert.pdf` — version par défaut, téléchargée depuis la page
-  CV du site. Même contenu et même ordre que `src/content/page/resume.md`.
-- **`cv-industrie.html`** → `public/CV_Sebastien_Albert_Industrie.pdf` — version **industrie**,
-  orientée logiciel / tech : mène avec le développement hands-on (Studio Albert, parcours dev
-  LogSystem/PRESI/Gebo, projets techniques) et condense l'enseignement.
-- **`cv-en.html`** → `public/CV_Sebastien_Albert_EN.pdf` — version **anglaise** (anglais
-  britannique) de la version par défaut, téléchargée depuis la page CV anglaise du site
-  (`/en/resume/`).
+## Quand le PDF est généré
 
-## Générer le PDF
+- **À chaque build** (`pnpm build`), donc à chaque PR et à chaque publication du site.
+- **Au lancement de `pnpm dev`** : relancer `pnpm cv` après une modification du texte.
+- **À la main** : `pnpm cv`.
 
-### Automatique (recommandé)
+Il faut Chrome ou Edge. S'il n'est pas trouvé, indiquer son chemin dans `CHROME_PATH`.
 
-Depuis la racine du repo, une commande par variante via Edge headless (Chrome marche aussi).
-Edge récent s'installe sous `EdgeCore\<version>\`, pas sous `Edge\Application\` : on résout le
-chemin une fois plutôt que de le coder en dur.
+Les PDF et les fichiers `cv.html` / `cv-en.html` générés ne sont pas dans Git.
+
+## Règles
+
+- Chaque CV tient sur **une page A4** : l'échelle baisse au besoin jusqu'à 80 %. Au-delà, le build
+  s'arrête et demande de raccourcir le texte.
+- Garder la structure de `resume.md` : sections Projets, Compétences, Expérience, Formation ; pour une
+  expérience, un titre `###`, une ligne `**Employeur** · statut · dates · lieu`, puis des puces. Une
+  section absente arrête le build.
+- Le sous-titre reprend la première phrase de `description`, dans l'en-tête de la page.
+- Mise en page et couleurs : `cv.css`.
+
+## Variante industrie
+
+`cv-industrie.html` → `public/CV_Sebastien_Albert_Industrie.pdf` reste éditée et exportée **à la main**.
+Elle n'est pas derrière le bouton du site. Depuis la racine du repo, avec Edge :
 
 ```powershell
 $edge = (Get-ChildItem "C:\Program Files (x86)\Microsoft\EdgeCore" -Directory |
   Sort-Object Name -Descending | Select-Object -First 1).FullName + "\msedge.exe"
-```
-
-```powershell
-& $edge `
-  --headless=new --disable-gpu --no-pdf-header-footer `
-  --print-to-pdf="$PWD\public\CV_Sebastien_Albert.pdf" `
-  "file:///$($PWD -replace '\\','/')/cv/cv.html"
-```
-
-Le PDF est généré directement dans `public/` pour être téléchargeable depuis le bouton
-« Télécharger en PDF » sur la page CV du site (`/CV_Sebastien_Albert.pdf`).
-
-Pour la **variante industrie**, même commande en remplaçant les deux noms de fichier :
-
-```powershell
 & $edge `
   --headless=new --disable-gpu --no-pdf-header-footer `
   --print-to-pdf="$PWD\public\CV_Sebastien_Albert_Industrie.pdf" `
   "file:///$($PWD -replace '\\','/')/cv/cv-industrie.html"
 ```
-
-Et pour la **variante anglaise** :
-
-```powershell
-& $edge `
-  --headless=new --disable-gpu --no-pdf-header-footer `
-  --print-to-pdf="$PWD\public\CV_Sebastien_Albert_EN.pdf" `
-  "file:///$($PWD -replace '\\','/')/cv/cv-en.html"
-```
-
-### Manuel (fallback)
-
-1. Ouvrir `cv.html` dans Chrome.
-2. `Ctrl+P` → Destination : **Enregistrer au format PDF**, Format A4, Marges Aucune,
-   cocher **Graphiques d'arrière-plan**.
-3. Enregistrer sous `cv/CV_Sebastien_Albert.pdf` puis copier dans `public/`.
-
-## Mettre à jour le contenu
-
-- Toutes les données (expérience, formation, compétences) sont dans `cv.html` (et
-  `cv-industrie.html` / `cv-en.html` pour les autres variantes) — penser à reporter les
-  changements de faits dans les trois si besoin.
-- Mise en page et couleurs : `cv.css` (variable `--accent` pour la couleur d'accent), partagé
-  par les trois variantes.
-- Le contenu doit rester cohérent avec `src/content/page/resume.md` (version web du CV) et,
-  pour la variante anglaise, avec `src/content/page/en/resume.md`. En cas de divergence,
-  `resume.md` fait autorité pour les faits (dates, employeurs, clients).
-
-## Pour les futures sessions Claude
-
-Pour régénérer / mettre à jour le PDF :
-
-> Mets à jour `cv/cv.html` avec [changements]. Le PDF se régénère manuellement via Chrome
-> print-to-PDF (voir `cv/README.md`).
-
-La section « Photo[à insérer] » est volontairement vide — remplacer le bloc `.photo` dans
-`cv.html` par `<img src="photo.jpg" class="photo">` quand une photo sera disponible.
